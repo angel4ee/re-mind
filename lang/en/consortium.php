@@ -4,10 +4,31 @@ return [
     'eyebrow' => 'The people behind RE-MIND',
     'title' => 'CONSORTIUM',
     'contact_label' => 'Contact',
+    'link_labels' => [
+        'website' => 'Website',
+        'linkedin' => 'LinkedIn',
+        'facebook' => 'Facebook',
+        'instagram' => 'Instagram',
+        'tiktok' => 'TikTok',
+        'youtube' => 'YouTube',
+    ],
     'back_to_consortium' => 'Back to Consortium',
+    'aria_email' => 'Email :name',
+    'aria_website' => 'Visit the website of :name',
+    'aria_network' => ':network page of :name',
+    'aria_phone' => 'Call :name',
     'intro_title' => 'A STRONG EUROPEAN PARTNERSHIP',
     'intro_paragraph' => 'RE-MIND brings together 11 partner organizations from 7 European countries, united by a shared commitment to creating more mindful, inclusive, and engaging museum experiences. Through cross-border collaboration, partners from Serbia, Italy, Croatia, Poland, Slovenia, Bosnia and Herzegovina, and North Macedonia contribute their expertise, knowledge, and cultural perspectives to drive innovation and lasting impact across Europe\'s museum sector.',
 
+    'countries' => [
+        'rs' => 'Serbia',
+        'it' => 'Italy',
+        'hr' => 'Croatia',
+        'pl' => 'Poland',
+        'si' => 'Slovenia',
+        'ba' => 'Bosnia and Herzegovina',
+        'mk' => 'North Macedonia',
+    ],
     'partners' => [
         'mei' => [
             'name' => 'MEI – Minds Europe – Institute for Research Excellence and Technological Advancement',

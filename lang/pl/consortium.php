@@ -4,10 +4,31 @@ return [
     'eyebrow' => 'Ludzie stojący za RE-MIND',
     'title' => 'KONSORCJUM',
     'contact_label' => 'Kontakt',
+    'link_labels' => [
+        'website' => 'Strona internetowa',
+        'linkedin' => 'LinkedIn',
+        'facebook' => 'Facebook',
+        'instagram' => 'Instagram',
+        'tiktok' => 'TikTok',
+        'youtube' => 'YouTube',
+    ],
     'back_to_consortium' => 'Powrót do Konsorcjum',
+    'aria_email' => 'Napisz e-mail do :name',
+    'aria_website' => 'Odwiedź stronę internetową: :name',
+    'aria_network' => 'Strona :network: :name',
+    'aria_phone' => 'Zadzwoń: :name',
     'intro_title' => 'SILNE EUROPEJSKIE PARTNERSTWO',
     'intro_paragraph' => 'RE-MIND łączy 11 organizacji partnerskich z 7 krajów europejskich, zjednoczonych wspólnym zaangażowaniem w tworzenie bardziej świadomych, inkluzywnych i angażujących doświadczeń muzealnych. Dzięki transgranicznej współpracy partnerzy z Serbii, Włoch, Chorwacji, Polski, Słowenii, Bośni i Hercegowiny oraz Macedonii Północnej wnoszą swoją wiedzę, doświadczenie i perspektywy kulturowe, aby napędzać innowacje i trwały wpływ w europejskim sektorze muzealnym.',
 
+    'countries' => [
+        'rs' => 'Serbia',
+        'it' => 'Włochy',
+        'hr' => 'Chorwacja',
+        'pl' => 'Polska',
+        'si' => 'Słowenia',
+        'ba' => 'Bośnia i Hercegowina',
+        'mk' => 'Macedonia Północna',
+    ],
     'partners' => [
         'mei' => [
             'name' => 'MEI – Minds Europe – Institute for Research Excellence and Technological Advancement',

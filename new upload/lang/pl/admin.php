@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'title' => 'Tytuł',
+    'description' => 'Krótki opis',
+    'image' => 'Obraz (opcjonalnie)',
+    'link' => 'Link zewnętrzny (opcjonalnie)',
+    'link_help' => 'Pełny adres URL (https://…) lub ścieżka w serwisie, np. /pl/results/mindful-museum-blueprint. Może różnić się w zależności od języka.',
+    'file' => 'Plik do pobrania (opcjonalnie)',
+    'sort_order' => 'Kolejność',
+    'sort_help' => 'Mniejsze liczby wyświetlane są jako pierwsze.',
+    'sort_help_team' => 'Mniejsze liczby wyświetlane są jako pierwsze w obrębie partnera.',
+    'published' => 'Opublikowano',
+    'order' => 'Kolejność',
+    'partner' => 'Partner',
+    'name' => 'Imię i nazwisko',
+    'photo' => 'Zdjęcie',
+    'youtube_id' => 'Identyfikator filmu YouTube',
+    'youtube_help' => '11-znakowy identyfikator (np. dQw4w9WgXcQ). Można też wkleić pełny link do YouTube.',
+    'youtube_invalid' => 'To nie jest prawidłowy identyfikator ani link do filmu YouTube.',
+    'video_id' => 'Identyfikator filmu',
+    'result' => 'Rezultat',
+    'results' => 'Rezultaty',
+    'team_member' => 'Członek zespołu',
+    'team_members' => 'Członkowie zespołu',
+    'video' => 'Film',
+    'videos' => 'Filmy',
+];

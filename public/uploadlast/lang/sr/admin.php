@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'title' => 'Naslov',
+    'description' => 'Kratak opis',
+    'image' => 'Slika (opciono)',
+    'link' => 'Spoljašnja veza (opciono)',
+    'link_help' => 'Pun URL (https://…) ili putanja na sajtu, na primer /sr/results/mindful-museum-blueprint. Može se razlikovati po jeziku.',
+    'file' => 'Datoteka za preuzimanje (opciono)',
+    'sort_order' => 'Redosled',
+    'sort_help' => 'Manji brojevi se prikazuju prvi.',
+    'sort_help_team' => 'Manji brojevi se prikazuju prvi unutar partnera.',
+    'published' => 'Objavljeno',
+    'order' => 'Red',
+    'partner' => 'Partner',
+    'name' => 'Ime',
+    'photo' => 'Fotografija',
+    'youtube_id' => 'ID YouTube video-snimka',
+    'youtube_help' => 'ID od 11 znakova (npr. dQw4w9WgXcQ). Može se nalepiti i pun YouTube link.',
+    'youtube_invalid' => 'Ovo nije ispravan ID niti link YouTube video-snimka.',
+    'video_id' => 'ID video-snimka',
+    'result' => 'Rezultat',
+    'results' => 'Rezultati',
+    'team_member' => 'Član tima',
+    'team_members' => 'Članovi tima',
+    'video' => 'Video',
+    'videos' => 'Video-snimci',
+];

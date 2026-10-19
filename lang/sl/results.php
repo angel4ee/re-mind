@@ -2,14 +2,20 @@
 
 return [
     'eyebrow' => 'Zagotavljamo orodja, znanje in trajen učinek',
-    'title' => 'REZULTATI',
+    'title' => 'DEJAVNOSTI IN REZULTATI',
+    'intro' => 'V treh letih izvajanja bo RE-MIND razvil in validiral inovativen nabor orodij, metodologij in virov, ki muzejem po vsej Evropi omogočajo, da postanejo bolj vključujoči, čuječi in digitalno uravnoteženi kulturni prostori.',
     'intro_title' => 'REZULTATI PROJEKTA',
     'intro_paragraph' => 'V treh letih izvajanja bo RE-MIND razvil in validiral inovativen nabor orodij, metodologij in virov, ki muzejem po vsej Evropi omogočajo, da postanejo bolj vključujoči, čuječi in digitalno uravnoteženi kulturni prostori.',
 
+    'blueprint_status' => 'Zaključeno',
     'items' => [
+        'blueprint' => [
+            'title' => 'Mindful Museum Blueprint',
+            'body' => 'Zaključen. Blueprint postavlja konceptualne in praktične temelje pristopa RE-MIND na podlagi raziskav, analize politik, obstoječih muzejskih praks in potreb deležnikov. Je izhodišče za celoten model Mindful Museum, ki bo razvit in validiran kasneje v projektu.',
+        ],
         'model' => [
-            'title' => 'Model Mindful Museums',
-            'body' => 'Vodilni rezultat projekta bo Model Mindful Museum — inovativen, na dokazih temelječ okvir, ki v muzejsko izobraževanje in razvoj občinstva vključuje prakse čuječnosti, calm technology, digitalno dobrobit in medgeneracijsko vključevanje. Zasnovan kot prenosljiv in razširljiv, bo model muzejem zagotovil praktične smernice za ustvarjanje bolj smiselnih izkušenj obiskovalcev.',
+            'title' => 'Model Mindful Museum',
+            'body' => 'Osrednji rezultat projekta RE-MIND: na dokazih temelječ okvir, ki v muzejsko izobraževanje in razvoj občinstva vključuje prakse čuječnosti, calm technology, digitalno dobrobit in medgeneracijsko vključevanje. Gradi na dokončanem Blueprintu in je trenutno v razvoju; v partnerskih muzejih bo pilotno izveden in validiran kasneje v projektu.',
         ],
         'toolkit' => [
             'title' => 'Izobraževalni komplet RE-MIND',
@@ -57,5 +63,30 @@ return [
             'title' => 'Dolgoročni vpliv',
             'body' => 'Do konca projekta bo RE-MIND muzejem zagotovil validiran in trajnosten model za krepitev zmogljivosti, ki krepi vključevanje občinstva, podpira digitalno dobrobit, spodbuja medgeneracijski dialog in krepi vlogo muzejev kot prostorov za učenje, refleksijo in dobrobit skupnosti po vsej Evropi.',
         ],
+        'pilot' => [
+            'title' => 'Pilotno izvajanje in validacija',
+            'body' => 'Model Mindful Museum bo preizkušen in validiran prek pilotnih dejavnosti in dogodkov showroom v partnerskih muzejih po vsej Evropi. Te resnične predstavitve bodo zagotovile dragocene povratne informacije, izpopolnile metodologijo in prikazale njeno praktično uporabo v različnih kulturnih kontekstih.',
+        ],
+        'mmr' => [
+            'title' => 'Priznanje Mindful Museum',
+            'body' => 'Projekt bo uvedel program priznanj „Mindful Museum“, ki bo priznaval muzeje, ki uspešno sprejmejo metodologijo RE-MIND in izkazujejo odličnost pri spodbujanju digitalne dobrobiti, vključenosti in medgeneracijskega vključevanja.',
+        ],
+        'mmn' => [
+            'title' => 'Mreža Mindful Museums',
+            'body' => 'Za zagotovitev dolgoročne trajnosti projekta bo RE-MIND vzpostavil Mrežo Mindful Museums, ki bo združevala muzeje, kulturne organizacije, izobraževalce in deležnike, zavezane spodbujanju čuječe in vključujoče kulturne udeležbe. Mreža bo olajšala izmenjavo znanja, sodelovanje in nadaljnje razširjanje rezultatov projekta tudi po njegovem trajanju.',
+        ],
+        'preo' => [
+            'title' => 'Priporočila za politike in evropski doseg',
+            'body' => 'RE-MIND bo pripravil priporočila in praktične smernice za kulturne ustanove, muzejske mreže in oblikovalce politik ter tako prispeval k razvoju bolj vključujočih, digitalno odgovornih in na dobrobit usmerjenih kulturnih politik po vsej Evropi.',
+        ],
+        'lti' => [
+            'title' => 'Dolgoročni vpliv',
+            'body' => 'Do konca projekta bo RE-MIND muzejem zagotovil validiran in trajnosten model za krepitev zmogljivosti, ki krepi vključevanje občinstva, podpira digitalno dobrobit, spodbuja medgeneracijski dialog in krepi vlogo muzejev kot prostorov za učenje, refleksijo in dobrobit skupnosti po vsej Evropi.',
+        ],
     ],
+
+    'model_status' => 'V razvoju',
+
+    'none' => 'Rezultati še niso objavljeni. Vrnite se kmalu.',
+    'download' => 'Prenesi',
 ];

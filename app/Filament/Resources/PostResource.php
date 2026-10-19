@@ -8,6 +8,7 @@ use App\Filament\Resources\PostResource\Pages\EditPost;
 use App\Filament\Resources\PostResource\Pages\ListPosts;
 use App\Models\Post;
 use Closure;
+use Filament\Forms\Components\DatePicker;
 use Filament\Forms\Components\DateTimePicker;
 use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Repeater;
@@ -143,6 +144,7 @@ class PostResource extends Resource
                     Select::make('type')
                         ->label(__('posts.field_type'))
                         ->options(PostType::class)
+                        ->live()
                         ->required()
                         ->native(false),
 
@@ -161,6 +163,18 @@ class PostResource extends Resource
                         ->seconds(false)
                         ->helperText(__('posts.help_published_at'))
                         ->visible(fn (Get $get): bool => ! $get('is_draft')),
+
+                    DatePicker::make('event_date')
+                        ->label(__('posts.field_event_date'))
+                        ->helperText(__('posts.help_event_date'))
+                        ->native(false)
+                        ->visible(fn (Get $get): bool => $get('type') === PostType::Event->value || $get('type') === PostType::Event),
+
+                    DatePicker::make('event_end_date')
+                        ->label(__('posts.field_event_end_date'))
+                        ->native(false)
+                        ->afterOrEqual('event_date')
+                        ->visible(fn (Get $get): bool => $get('type') === PostType::Event->value || $get('type') === PostType::Event),
                 ]),
             ]),
         ]);

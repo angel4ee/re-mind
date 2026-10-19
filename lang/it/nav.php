@@ -2,11 +2,17 @@
 
 return [
     'home' => 'Home',
+    'about' => 'Chi siamo',
     'project' => 'Progetto',
     'consortium' => 'Consorzio',
     'objectives' => 'Obiettivi',
     'results' => 'Risultati',
     'news_events' => 'Notizie ed Eventi',
+    'our_team' => 'Il Nostro Team',
+    'smart_learning' => 'Smart Learning Ecosystem',
+    'key_activities' => 'Attività e Risultati',
+    'news_media' => 'Notizie e Media',
+    'blogs' => 'Blog',
     'all' => 'Tutti',
     'news' => 'Notizie',
     'events' => 'Eventi',
@@ -17,6 +23,9 @@ return [
     'instagram' => 'Instagram',
     'linkedin' => 'LinkedIn',
     'tiktok' => 'TikTok',
+    'youtube' => 'YouTube',
+    'newsletter' => 'Newsletter',
+    'media_kit' => 'Media Kit',
 
     'co_funded_by' => "Cofinanziato dall'Unione Europea",
     'funded_by' => "Finanziato dall'Unione Europea. Le opinioni espresse sono tuttavia esclusivamente quelle degli autori e non riflettono necessariamente quelle dell'Unione Europea o dell'Agenzia Esecutiva Europea per l'Istruzione e la Cultura (EACEA). Né l'Unione Europea né l'autorità che ha concesso il finanziamento possono essere ritenute responsabili.",
@@ -26,4 +35,8 @@ return [
     'project_number_label' => 'Numero del progetto:',
     'call_number_label' => 'Numero del bando:',
     'contact_email_label' => 'E-mail di contatto:',
+    'consent_title' => 'Consenso ai cookie',
+    'consent_text' => 'Vorremmo utilizzare cookie analitici per capire come viene utilizzato il sito. I cookie necessari sono sempre attivi.',
+    'consent_accept' => 'Accetta',
+    'consent_reject' => 'Rifiuta',
 ];

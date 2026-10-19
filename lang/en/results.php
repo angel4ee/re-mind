@@ -2,19 +2,21 @@
 
 return [
     'eyebrow' => 'Delivering tools, knowledge, and lasting impact',
-    'title' => 'RESULTS',
+    'title' => 'ACTIVITIES & RESULTS',
     'intro' => 'Over the course of its three-year implementation, RE-MIND will develop and validate an innovative set of tools, methodologies, and resources that will enable museums across Europe to become more inclusive, more mindful, and more digitally balanced cultural spaces.',
       'intro_title' => 'PROJECT RESULTS',
     'intro_paragraph' => 'Throughout its three-year implementation, RE-MIND will develop and validate an
 innovative set of tools, methodologies, and resources that enable museums across Europe to become more inclusive, mindful, and digitally balanced cultural spaces.',
 
+    'blueprint_status' => 'Completed',
     'items' => [
+        'blueprint' => [
+            'title' => 'Mindful Museum Blueprint',
+            'body' => 'Completed. The Blueprint sets out the conceptual and practical foundation of the RE-MIND approach, drawing on research, policy analysis, existing museum practice and stakeholder needs. It is the starting point for the full Mindful Museum Model, which will be developed and validated later in the project.',
+        ],
         'model' => [
-            'title' => 'Mindful Museums Model',
-            'body' => "The project’s flagship result will be the Mindful Museum Model - an innovative, evidence-based framework that integrates mindfulness practices, calm technology,
-digital wellbeing, and intergenerational engagement into museum education and
-audience development. Designed to be transferable and scalable, the model will provide museums with practical guidance for creating more meaningful visitor
-experiences.",
+            'title' => 'Mindful Museum Model',
+            'body' => 'The central result of RE-MIND: an evidence-based framework that brings mindfulness practices, calm technology, digital wellbeing and intergenerational engagement into museum education and audience development. It builds on the completed Blueprint and is currently in development; it will be piloted and validated in partner museums later in the project.',
             ],
         'toolkit' => [
             'title' => 'RE-MIND Training Toolkit',
@@ -82,4 +84,9 @@ museums as spaces for learning, reflection, and community wellbeing across
 Europe.'
         ]
     ],
+
+    'model_status' => 'In development',
+
+    'none' => 'No results have been published yet. Check back soon.',
+    'download' => 'Download',
 ];

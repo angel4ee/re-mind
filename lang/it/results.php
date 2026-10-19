@@ -2,14 +2,20 @@
 
 return [
     'eyebrow' => 'Offriamo strumenti, conoscenza e un impatto duraturo',
-    'title' => 'RISULTATI',
+    'title' => 'ATTIVITÀ E RISULTATI',
+    'intro' => "Nel corso della sua attuazione triennale, RE-MIND svilupperà e validerà un insieme innovativo di strumenti, metodologie e risorse che consentiranno ai musei di tutta Europa di diventare spazi culturali più inclusivi, più consapevoli e più equilibrati dal punto di vista digitale.",
     'intro_title' => 'RISULTATI DEL PROGETTO',
     'intro_paragraph' => "Nel corso della sua attuazione triennale, RE-MIND svilupperà e validerà un insieme innovativo di strumenti, metodologie e risorse che consentono ai musei di tutta Europa di diventare spazi culturali più inclusivi, consapevoli ed equilibrati dal punto di vista digitale.",
 
+    'blueprint_status' => 'Completato',
     'items' => [
+        'blueprint' => [
+            'title' => 'Mindful Museum Blueprint',
+            'body' => 'Completato. Il Blueprint definisce le basi concettuali e pratiche dell\'approccio RE-MIND, a partire da ricerca, analisi delle politiche, pratiche museali esistenti ed esigenze dei portatori di interesse. È il punto di partenza per il Modello Mindful Museum completo, che sarà sviluppato e validato più avanti nel corso del progetto.',
+        ],
         'model' => [
-            'title' => 'Modello Mindful Museums',
-            'body' => "Il risultato di punta del progetto sarà il Modello Mindful Museum — un framework innovativo, basato su evidenze, che integra pratiche di mindfulness, calm technology, benessere digitale e coinvolgimento intergenerazionale nell'educazione museale e nello sviluppo del pubblico. Progettato per essere trasferibile e scalabile, il modello fornirà ai musei indicazioni pratiche per creare esperienze dei visitatori più significative.",
+            'title' => 'Modello Mindful Museum',
+            'body' => "Il risultato centrale di RE-MIND: un framework basato su evidenze che integra pratiche di mindfulness, calm technology, benessere digitale e coinvolgimento intergenerazionale nell'educazione museale e nello sviluppo del pubblico. Si fonda sul Blueprint completato ed è attualmente in fase di sviluppo; sarà sperimentato e validato nei musei partner più avanti nel corso del progetto.",
         ],
         'toolkit' => [
             'title' => 'Toolkit Formativo RE-MIND',
@@ -53,9 +59,34 @@ return [
             'title' => 'Raccomandazioni politiche e diffusione europea',
             'body' => "RE-MIND produrrà raccomandazioni e indicazioni pratiche per istituzioni culturali, reti museali e decisori politici, contribuendo allo sviluppo di politiche culturali più inclusive, digitalmente responsabili e orientate al benessere in tutta Europa.",
         ],
+        'pilot' => [
+            'title' => 'Implementazione pilota e validazione',
+            'body' => 'Il Modello Mindful Museum sarà testato e validato attraverso attività pilota ed eventi showroom nei musei partner in tutta Europa. Queste dimostrazioni concrete forniranno feedback preziosi, perfezioneranno la metodologia e mostreranno la sua applicazione pratica in diversi contesti culturali.',
+        ],
+        'mmr' => [
+            'title' => 'Riconoscimento Mindful Museum',
+            'body' => "Il progetto introdurrà un programma di riconoscimento \"Mindful Museum\", che premia i musei che adottano con successo la metodologia RE-MIND e dimostrano eccellenza nella promozione del benessere digitale, dell'inclusione e del coinvolgimento intergenerazionale.",
+        ],
+        'mmn' => [
+            'title' => 'Rete Mindful Museums',
+            'body' => "Per garantire la sostenibilità a lungo termine del progetto, RE-MIND istituirà la Rete Mindful Museums, riunendo musei, organizzazioni culturali, educatori e portatori di interesse impegnati nella promozione di una partecipazione culturale consapevole e inclusiva. La rete faciliterà lo scambio di conoscenze, la collaborazione e la continua disseminazione dei risultati del progetto oltre la sua durata.",
+        ],
+        'preo' => [
+            'title' => 'Raccomandazioni politiche e diffusione europea',
+            'body' => "RE-MIND produrrà raccomandazioni e indicazioni pratiche per istituzioni culturali, reti museali e decisori politici, contribuendo allo sviluppo di politiche culturali più inclusive, digitalmente responsabili e orientate al benessere in tutta Europa.",
+        ],
+        'lti' => [
+            'title' => 'Impatto a lungo termine',
+            'body' => "Entro la fine del progetto, RE-MIND fornirà ai musei un modello di capacity-building validato e sostenibile che rafforza il coinvolgimento del pubblico, sostiene il benessere digitale, promuove il dialogo intergenerazionale e rafforza il ruolo dei musei come spazi di apprendimento, riflessione e benessere della comunità in tutta Europa.",
+        ],
         'long_term_impact' => [
             'title' => 'Impatto a lungo termine',
             'body' => "Entro la fine del progetto, RE-MIND fornirà ai musei un modello di capacity-building validato e sostenibile che rafforza il coinvolgimento del pubblico, sostiene il benessere digitale, promuove il dialogo intergenerazionale e rafforza il ruolo dei musei come spazi di apprendimento, riflessione e benessere della comunità in tutta Europa.",
         ],
     ],
+
+    'model_status' => 'In fase di sviluppo',
+
+    'none' => 'Nessun risultato è stato ancora pubblicato. Torna presto a trovarci.',
+    'download' => 'Scarica',
 ];

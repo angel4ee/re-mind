@@ -3,6 +3,8 @@
 return [
     'hero_eyebrow' => 'GET IN TOUCH WITH RE-MIND',
     'hero_title' => 'CONTACT US',
+    'coordination_title' => 'PROJECT COORDINATION',
+    'communication_title' => 'PROJECT COMMUNICATION',
     'form_name_label' => 'Name',
     'form_email_label' => 'E-mail Address',
     'form_message_label' => 'Message',

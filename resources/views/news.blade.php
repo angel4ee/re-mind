@@ -1,7 +1,7 @@
 @include('layout.header')
 <section class="bg-cover bg-center bg-no-repeat" style="background-image: url('{{ asset('images/allCover.png') }}')">
     <div class="mx-auto max-w-7xl px-6 py-16 sm:py-24 md:py-32">
-        <p class="flex items-center justify-start gap-2 text-sm text-custom-orange"><img src="{{ asset('images/lineOrange.png') }}" class="w-4 h-px shrink-0" alt="">{{ __('posts.eyebrow') }}</p>
+        <p class="flex items-center justify-start gap-2 text-sm uppercase text-custom-orange"><img src="{{ asset('images/lineOrange.png') }}" class="w-4 h-px shrink-0" alt="">{{ __('posts.eyebrow') }}</p>
         <h1 class="text-4xl sm:text-5xl md:text-6xl font-medium text-white">{{ __('posts.news_title') }}</h1>
     </div>
 </section>

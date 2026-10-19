@@ -2,7 +2,7 @@
 
 return [
     'title' => 'Politika privatnosti',
-    'last_updated' => 'Zadnje ažuriranje: 7. srpnja 2026.',
+    'last_updated' => 'Zadnje ažuriranje: 14. listopada 2026.',
     'intro' => 'Projekt RE-MIND posvećen je zaštiti vaše privatnosti i obradi osobnih podataka u skladu s Općom uredbom o zaštiti podataka (EU) 2016/679 (GDPR).',
 
     'sections' => [
@@ -10,7 +10,7 @@ return [
             'title' => '1. Podaci koje prikupljamo',
             'blocks' => [
                 'Web-stranica RE-MIND ne prikuplja automatski osobne podatke.',
-                'Vašu e-mail adresu prikupljamo samo ako je dobrovoljno dostavite putem kontakt obrasca na web-stranici ili ako nas izravno kontaktirate e-mailom.',
+                'Vašu e-mail adresu prikupljamo samo ako je dobrovoljno dostavite putem kontakt obrasca na web-stranici ili se pretplatite na newsletter projekta RE-MIND, odnosno ako nas izravno kontaktirate e-mailom. Za pretplate na newsletter pohranjujemo i jezik web-stranice s koje ste se pretplatili te datum pretplate ili odjave.',
             ],
         ],
         'purpose' => [
@@ -19,21 +19,22 @@ return [
                 'Vaša e-mail adresa obrađuje se isključivo u sljedeće svrhe:',
                 [
                     'radi odgovora na vaše pitanje ili zahtjev;',
+                    'radi slanja newslettera projekta RE-MIND, ako ste se na njega pretplatili;',
                     'radi komunikacije s vama o projektu RE-MIND, kada je to prikladno.',
                 ],
-                'Vaši osobni podaci neće se koristiti u marketinške svrhe niti će biti dijeljeni s trećim stranama bez vašeg pristanka, osim ako to zakon zahtijeva.',
+                'Pretplatnici na newsletter mogu se odjaviti u bilo kojem trenutku putem poveznice u svakom izdanju ili pisanjem na hello@remind-project.com. Vaši osobni podaci neće se koristiti u reklamne svrhe niti će biti dijeljeni s trećim stranama bez vašeg pristanka, osim ako to zakon zahtijeva.',
             ],
         ],
         'legal_basis' => [
             'title' => '3. Pravna osnova za obradu',
             'blocks' => [
-                'Vaši osobni podaci obrađuju se na temelju vašeg pristanka, danog dobrovoljnim dostavljanjem vaše e-mail adrese putem web-stranice.',
+                'Vaši osobni podaci obrađuju se na temelju vašeg pristanka, danog dobrovoljnim dostavljanjem vaše e-mail adrese putem kontakt obrasca na web-stranici ili obrasca za pretplatu na newsletter.',
             ],
         ],
         'retention' => [
             'title' => '4. Pohrana i razdoblje zadržavanja',
             'blocks' => [
-                'Vaša e-mail adresa sigurno se pohranjuje i dostupna je samo ovlaštenim članovima konzorcija projekta RE-MIND odgovornima za komunikaciju putem web-stranice.',
+                'Vaša e-mail adresa sigurno se pohranjuje i dostupna je samo ovlaštenim članovima konzorcija projekta RE-MIND odgovornima za komunikaciju putem kontakt obrasca na web-stranici ili obrasca za pretplatu na newsletter.',
                 'Osobni podaci čuvat će se samo onoliko dugo koliko je potrebno za odgovor na vaš zahtjev ili ispunjenje svrhe za koju su prikupljeni. Nakon što ta svrha bude ispunjena, podaci će biti sigurno izbrisani, osim ako je duže razdoblje zadržavanja propisano zakonom.',
             ],
         ],

@@ -23,6 +23,8 @@ class Post extends Model
         return [
             'type' => PostType::class,
             'published_at' => 'datetime',
+            'event_date' => 'date',
+            'event_end_date' => 'date',
         ];
     }
 
@@ -77,5 +79,29 @@ class Post extends Model
     public function getRouteKey(): string
     {
         return $this->getTranslation('slug', app()->getLocale());
+    }
+
+    /**
+     * The event's own date (or date range), formatted for display. This is
+     * deliberately separate from published_at, which only says when the
+     * post went live.
+     */
+    public function eventDateLabel(): ?string
+    {
+        if (! $this->event_date) {
+            return null;
+        }
+
+        $end = $this->event_end_date;
+
+        if (! $end || $end->isSameDay($this->event_date)) {
+            return $this->event_date->translatedFormat('j F Y');
+        }
+
+        if ($end->isSameMonth($this->event_date) && $end->isSameYear($this->event_date)) {
+            return $this->event_date->translatedFormat('j').'–'.$end->translatedFormat('j F Y');
+        }
+
+        return $this->event_date->translatedFormat('j F Y').' – '.$end->translatedFormat('j F Y');
     }
 }

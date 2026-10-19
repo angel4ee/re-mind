@@ -2,7 +2,7 @@
 
 return [
     'title' => 'Privacy Policy',
-    'last_updated' => 'Last updated: 7 July 2026',
+    'last_updated' => 'Last updated: 14 October 2026',
     'intro' => 'The RE-MIND project is committed to protecting your privacy and processing personal data in accordance with the General Data Protection Regulation (EU) 2016/679 (GDPR).',
 
     'sections' => [
@@ -10,7 +10,7 @@ return [
             'title' => '1. Data We Collect',
             'blocks' => [
                 'The RE-MIND website does not automatically collect personal data.',
-                'We collect your email address only if you voluntarily submit it through the website contact form, or if you contact us directly by email.',
+                'We collect your email address only if you voluntarily submit it through the website contact form, subscribe to the RE-MIND newsletter, or contact us directly by email. For newsletter subscriptions we also store the language of the website page you subscribed from and the date of subscription or unsubscription.',
             ],
         ],
         'purpose' => [
@@ -19,15 +19,16 @@ return [
                 'Your email address is processed exclusively for the following purposes:',
                 [
                     'to respond to your question or request;',
+                    'to send you the RE-MIND newsletter, if you have subscribed to it;',
                     'to communicate with you about the RE-MIND project, when appropriate.',
                 ],
-                'Your personal data will not be used for marketing purposes, nor will it be shared with third parties without your consent, unless required by law.',
+                'Newsletter subscribers can unsubscribe at any time using the link included in every issue, or by writing to hello@remind-project.com. Your personal data will not be used for advertising, nor will it be shared with third parties without your consent, unless required by law.',
             ],
         ],
         'legal_basis' => [
             'title' => '3. Legal Basis for Processing',
             'blocks' => [
-                'Your personal data is processed on the basis of your consent, given by voluntarily submitting your email address through the website.',
+                'Your personal data is processed on the basis of your consent, given by voluntarily submitting your email address through the website contact form or the newsletter subscription form.',
             ],
         ],
         'retention' => [

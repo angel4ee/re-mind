@@ -1,14 +1,16 @@
 <?php
 
 return [
-    'hero_eyebrow' => 'СТУПИТЕ У КОНТАКТ СА RE-MIND',
-    'hero_title' => 'КОНТАКТИРАЈТЕ НАС',
-    'form_name_label' => 'Име',
-    'form_email_label' => 'Имејл адреса',
-    'form_message_label' => 'Порука',
-    'form_agreement_label' => 'Сагласност',
-    'form_agreement_text' => 'Означавањем овога слажете се са нашом :link.',
-    'submit_button' => 'ПОШАЉИ',
-    'subtitle' => 'ВАША ПОРУКА ЈЕ ВАЖНА',
-    'paragraph' => 'Имате питање, предлог или желите да сазнате више о RE-MIND-у? Пошаљите нам поруку користећи овај образац, а наш тим ће размотрити ваш упит и одговорити вам у најкраћем могућем року. Захваљујемо се на интересовању и одговорићемо благовремено чим ваша порука буде примљена и обрађена.',
+    'hero_eyebrow' => 'STUPITE U KONTAKT SA RE-MIND',
+    'hero_title' => 'KONTAKTIRAJTE NAS',
+    'coordination_title' => 'KOORDINACIJA PROJEKTA',
+    'communication_title' => 'KOMUNIKACIJA PROJEKTA',
+    'form_name_label' => 'Ime',
+    'form_email_label' => 'Imejl adresa',
+    'form_message_label' => 'Poruka',
+    'form_agreement_label' => 'Saglasnost',
+    'form_agreement_text' => 'Označavanjem ovoga slažete se sa našom :link.',
+    'submit_button' => 'POŠALJI',
+    'subtitle' => 'VAŠA PORUKA JE VAŽNA',
+    'paragraph' => 'Imate pitanje, predlog ili želite da saznate više o RE-MIND-u? Pošaljite nam poruku koristeći ovaj obrazac, a naš tim će razmotriti vaš upit i odgovoriti vam u najkraćem mogućem roku. Zahvaljujemo se na interesovanju i odgovorićemo blagovremeno čim vaša poruka bude primljena i obrađena.',
 ];

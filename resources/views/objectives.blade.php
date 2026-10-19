@@ -3,7 +3,7 @@
     <div class="absolute inset-0 bg-black/50"></div>
     <div class="relative mx-auto flex max-w-7xl px-6 py-16 sm:py-24 md:py-32 lg:py-40">
         <div class="max-w-2xl space-y-6 text-white">
-            <p class="flex items-center justify-start gap-2 text-sm text-custom-orange"><img src="{{ asset('images/lineOrange.png') }}" class="w-4 h-px shrink-0" alt="">{{ __('objectives.eyebrow') }}</p>
+            <p class="flex items-center justify-start gap-2 text-sm uppercase text-custom-orange"><img src="{{ asset('images/lineOrange.png') }}" class="w-4 h-px shrink-0" alt="">{{ __('objectives.eyebrow') }}</p>
             <h1 class="text-4xl sm:text-5xl md:text-6xl font-medium text-white">{{ __('objectives.title') }}</h1>
         </div>
     </div>
@@ -25,7 +25,7 @@
                 </div>
                 <div class="md:w-1/2">
                     <img
-                        src="{{ asset('images/objectives/'.$key.'.png') }}"
+                        src="https://picsum.photos/seed/{{ $key }}/800/600"
                         alt=""
                         loading="lazy"
                         class="h-auto w-full object-cover"

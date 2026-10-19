@@ -2,7 +2,7 @@
 
 return [
     'title' => 'Informativa sulla Privacy',
-    'last_updated' => 'Ultimo aggiornamento: 7 luglio 2026',
+    'last_updated' => 'Ultimo aggiornamento: 14 ottobre 2026',
     'intro' => 'Il progetto RE-MIND si impegna a proteggere la tua privacy e a trattare i dati personali in conformità con il Regolamento Generale sulla Protezione dei Dati (UE) 2016/679 (GDPR).',
 
     'sections' => [
@@ -10,7 +10,7 @@ return [
             'title' => '1. Dati che raccogliamo',
             'blocks' => [
                 'Il sito web di RE-MIND non raccoglie automaticamente dati personali.',
-                'Raccogliamo il tuo indirizzo e-mail solo se lo invii volontariamente tramite il modulo di contatto del sito web, oppure se ci contatti direttamente via e-mail.',
+                'Raccogliamo il tuo indirizzo e-mail solo se lo invii volontariamente tramite il modulo di contatto del sito web, ti iscrivi alla newsletter di RE-MIND oppure ci contatti direttamente via e-mail. Per le iscrizioni alla newsletter conserviamo inoltre la lingua della pagina del sito web da cui ti sei iscritto e la data di iscrizione o di annullamento dell\'iscrizione.',
             ],
         ],
         'purpose' => [
@@ -19,15 +19,16 @@ return [
                 'Il tuo indirizzo e-mail viene trattato esclusivamente per le seguenti finalità:',
                 [
                     'rispondere alla tua domanda o richiesta;',
+                    'inviarti la newsletter di RE-MIND, se ti sei iscritto;',
                     'comunicare con te riguardo al progetto RE-MIND, quando opportuno.',
                 ],
-                "I tuoi dati personali non saranno utilizzati per scopi di marketing, né condivisi con terze parti senza il tuo consenso, salvo quanto richiesto dalla legge.",
+                "Gli iscritti alla newsletter possono annullare l'iscrizione in qualsiasi momento tramite il link incluso in ogni numero, oppure scrivendo a hello@remind-project.com. I tuoi dati personali non saranno utilizzati per scopi pubblicitari, né condivisi con terze parti senza il tuo consenso, salvo quanto richiesto dalla legge.",
             ],
         ],
         'legal_basis' => [
             'title' => '3. Base giuridica del trattamento',
             'blocks' => [
-                'I tuoi dati personali sono trattati sulla base del tuo consenso, prestato inviando volontariamente il tuo indirizzo e-mail tramite il sito web.',
+                'I tuoi dati personali sono trattati sulla base del tuo consenso, prestato inviando volontariamente il tuo indirizzo e-mail tramite il modulo di contatto del sito web o il modulo di iscrizione alla newsletter.',
             ],
         ],
         'retention' => [

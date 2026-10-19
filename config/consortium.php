@@ -14,8 +14,8 @@
 
 return [
     'mei' => [
+        'country' => 'rs',
         'logo' => 'images/logosSpon/MEI%20Color%20Vertial%201.png',
-        'collage' => 'Minds Europe (MEI)',
         'links' => [
             'website' => 'https://mindseurope.com',
             'linkedin' => 'https://www.linkedin.com/company/101657100',
@@ -25,8 +25,8 @@ return [
         ],
     ],
     'algebra' => [
+        'country' => 'hr',
         'logo' => 'images/logosSpon/University%20Algebra%20Bernays%20logo.pdf%201.png',
-        'collage' => 'Algebra University',
         'links' => [
             'website' => 'https://www.algebra.hr/sveuciliste/',
             'linkedin' => 'https://www.linkedin.com/school/algebra-university/',
@@ -37,8 +37,8 @@ return [
         ],
     ],
     'adm' => [
+        'country' => 'it',
         'logo' => 'images/logosSpon/AdM%201.png',
-        'collage' => 'Archivio della Memoria (AdM)',
         'links' => [
             'website' => 'https://www.archiviodellamemoria.it',
             'linkedin' => 'https://www.linkedin.com/company/archivio-della-memoria',
@@ -47,8 +47,8 @@ return [
         ],
     ],
     'bmn' => [
+        'country' => 'ba',
         'logo' => 'images/logosSpon/logo%20BMN-02%201.png',
-        'collage' => 'Balkan Museum Network (BMN)',
         'links' => [
             'website' => 'https://headleyseefund.org/',
             'facebook' => 'https://www.facebook.com/BalkanMuseumNetwork',
@@ -58,8 +58,8 @@ return [
         ],
     ],
     'cwep' => [
+        'country' => 'pl',
         'logo' => 'images/logosSpon/CWEP%201.png',
-        'collage' => 'CWEP',
         'links' => [
             'website' => 'https://cwep.eu/',
             'facebook' => 'https://www.facebook.com/CWEP.EU?locale=pl_PL',
@@ -69,8 +69,8 @@ return [
         ],
     ],
     'koda' => [
+        'country' => 'si',
         'logo' => 'images/logosSpon/1%201.png',
-        'collage' => 'ZAVOD KODA',
         'links' => [
             'website' => 'https://kodadigital.org/',
             'instagram' => 'https://www.instagram.com/zavodkoda/',
@@ -78,8 +78,8 @@ return [
         ],
     ],
     'mov' => [
+        'country' => 'rs',
         'logo' => 'images/logosSpon/Vektor%20logo%20MoV-1%201.png',
-        'collage' => 'Museum of Vojvodina (MoV)',
         'links' => [
             'website' => 'https://www.muzejvojvodine.org.rs/',
             'facebook' => 'https://www.facebook.com/MuseumofVojvodina/',
@@ -88,8 +88,8 @@ return [
         ],
     ],
     'nimb' => [
+        'country' => 'mk',
         'logo' => 'images/logosSpon/logo_muzej_bitola.pdf%201.png',
-        'collage' => 'National Institution Institute and Museum Bitola (NIMB)',
         'links' => [
             'website' => 'https://muzejbitola.mk/',
             'facebook' => 'https://www.facebook.com/MuzejBitolaMuseum',
@@ -99,8 +99,8 @@ return [
         ],
     ],
     'spac' => [
+        'country' => 'it',
         'logo' => 'images/logosSpon/SNPAC%201.png',
-        'collage' => 'SPAC-Scuola nazionale del patrimonio  e delle attività culturali',
         'links' => [
             'website' => 'https://www.fondazionescuolapatrimonio.it',
             'elearning' => 'https://fad.fondazionescuolapatrimonio.it',
@@ -108,8 +108,8 @@ return [
         ],
     ],
     'tmnt' => [
+        'country' => 'hr',
         'logo' => 'images/logosSpon/TMNT%201.png',
-        'collage' => 'TMNT',
         'links' => [
             'website' => 'http://tmnt.hr',
             'facebook' => 'https://www.facebook.com/profile.php?id=100064737703702',
@@ -118,8 +118,8 @@ return [
         ],
     ],
     'brainster' => [
+        'country' => 'mk',
         'logo' => 'images/logosSpon/Brainster.co_%20(1)%201.png',
-        'collage' => 'Brainster',
         'links' => [
             'website' => 'https://ai.brainster.co/',
             'facebook' => 'https://www.facebook.com/aiatworkai',

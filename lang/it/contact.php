@@ -3,6 +3,8 @@
 return [
     'hero_eyebrow' => 'METTITI IN CONTATTO CON RE-MIND',
     'hero_title' => 'CONTATTACI',
+    'coordination_title' => 'COORDINAMENTO DEL PROGETTO',
+    'communication_title' => 'COMUNICAZIONE DEL PROGETTO',
     'form_name_label' => 'Nome',
     'form_email_label' => 'Indirizzo e-mail',
     'form_message_label' => 'Messaggio',

@@ -2,11 +2,17 @@
 
 return [
     'home' => 'Početna',
+    'about' => 'O nama',
     'project' => 'Projekat',
     'consortium' => 'Konzorcij',
     'objectives' => 'Ciljevi',
     'results' => 'Rezultati',
     'news_events' => 'Vijesti i događaji',
+    'our_team' => 'Naš tim',
+    'smart_learning' => 'Smart Learning Ecosystem',
+    'key_activities' => 'Aktivnosti i rezultati',
+    'news_media' => 'Vijesti i mediji',
+    'blogs' => 'Blogovi',
     'all' => 'Sve',
     'news' => 'Vijesti',
     'events' => 'Događaji',
@@ -17,6 +23,9 @@ return [
     'instagram' => 'Instagram',
     'linkedin' => 'LinkedIn',
     'tiktok' => 'TikTok',
+    'youtube' => 'YouTube',
+    'newsletter' => 'Newsletter',
+    'media_kit' => 'Media Kit',
 
     'co_funded_by' => 'Sufinansirano od strane Evropske unije',
     'funded_by' => 'Finansirano od strane Evropske unije. Izraženi stavovi i mišljenja pripadaju isključivo autoru/autorima i ne moraju nužno odražavati stavove Evropske unije ili Evropske izvršne agencije za obrazovanje i kulturu (EACEA). Ni Evropska unija ni tijelo koje dodjeljuje sredstva ne mogu se smatrati odgovornim za njih.',
@@ -26,4 +35,8 @@ return [
     'project_number_label' => 'Broj projekta:',
     'call_number_label' => 'Broj poziva:',
     'contact_email_label' => 'Kontakt e-mail:',
+    'consent_title' => 'Saglasnost za kolačiće',
+    'consent_text' => 'Željeli bismo koristiti analitičke kolačiće kako bismo razumjeli kako se web stranica koristi. Neophodni kolačići su uvijek aktivni.',
+    'consent_accept' => 'Prihvati',
+    'consent_reject' => 'Odbij',
 ];

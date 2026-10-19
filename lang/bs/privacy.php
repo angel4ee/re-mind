@@ -2,7 +2,7 @@
 
 return [
     'title' => 'Politika privatnosti',
-    'last_updated' => 'Posljednje ažuriranje: 7. jula 2026.',
+    'last_updated' => 'Posljednje ažuriranje: 14. oktobar 2026.',
     'intro' => 'Projekat RE-MIND posvećen je zaštiti vaše privatnosti i obradi ličnih podataka u skladu sa Opštom uredbom o zaštiti podataka (EU) 2016/679 (GDPR).',
 
     'sections' => [
@@ -10,7 +10,7 @@ return [
             'title' => '1. Podaci koje prikupljamo',
             'blocks' => [
                 'Web stranica RE-MIND ne prikuplja automatski lične podatke.',
-                'Vašu e-mail adresu prikupljamo samo ako je dobrovoljno dostavite putem kontakt forme na web stranici ili ako nas direktno kontaktirate putem e-maila.',
+                'Vašu e-mail adresu prikupljamo samo ako je dobrovoljno dostavite putem kontakt forme na web stranici, ako se pretplatite na newsletter projekta RE-MIND ili nas direktno kontaktirate putem e-maila. Za pretplate na newsletter pohranjujemo i jezik web-stranice s koje ste se prijavili te datum prijave ili odjave.',
             ],
         ],
         'purpose' => [
@@ -19,15 +19,16 @@ return [
                 'Vaša e-mail adresa obrađuje se isključivo u sljedeće svrhe:',
                 [
                     'kako bismo odgovorili na vaše pitanje ili zahtjev;',
+                    'kako bismo vam slali newsletter projekta RE-MIND, ako ste se na njega pretplatili;',
                     'kako bismo komunicirali s vama o projektu RE-MIND, kada je to prikladno.',
                 ],
-                'Vaši lični podaci neće se koristiti u marketinške svrhe, niti će biti dijeljeni sa trećim stranama bez vašeg pristanka, osim ako to zakon zahtijeva.',
+                'Pretplatnici se mogu odjaviti u bilo kojem trenutku putem veze u svakom izdanju ili pisanjem na hello@remind-project.com. Vaši lični podaci neće se koristiti u reklamne svrhe, niti će biti dijeljeni s trećim stranama bez vašeg pristanka, osim ako to zakon zahtijeva.',
             ],
         ],
         'legal_basis' => [
             'title' => '3. Pravni osnov za obradu',
             'blocks' => [
-                'Vaši lični podaci obrađuju se na osnovu vašeg pristanka, datog dobrovoljnim dostavljanjem vaše e-mail adrese putem web stranice.',
+                'Vaši lični podaci obrađuju se na osnovu vašeg pristanka, datog dobrovoljnim dostavljanjem vaše e-mail adrese putem kontakt forme na web-stranici ili forme za pretplatu na newsletter.',
             ],
         ],
         'retention' => [

@@ -2,7 +2,7 @@
 
 return [
     'title' => 'Polityka prywatności',
-    'last_updated' => 'Ostatnia aktualizacja: 7 lipca 2026 r.',
+    'last_updated' => 'Ostatnia aktualizacja: 14 października 2026',
     'intro' => 'Projekt RE-MIND dokłada starań, aby chronić Twoją prywatność i przetwarzać dane osobowe zgodnie z Ogólnym rozporządzeniem o ochronie danych (UE) 2016/679 (RODO).',
 
     'sections' => [
@@ -10,7 +10,7 @@ return [
             'title' => '1. Dane, które zbieramy',
             'blocks' => [
                 'Strona internetowa RE-MIND nie zbiera automatycznie danych osobowych.',
-                'Zbieramy Twój adres e-mail tylko wtedy, gdy dobrowolnie podasz go za pośrednictwem formularza kontaktowego na stronie internetowej lub gdy skontaktujesz się z nami bezpośrednio drogą e-mailową.',
+                'Zbieramy Twój adres e-mail tylko wtedy, gdy dobrowolnie podasz go za pośrednictwem formularza kontaktowego na stronie internetowej, gdy zapiszesz się do newslettera RE-MIND lub gdy skontaktujesz się z nami bezpośrednio drogą e-mailową. W przypadku subskrypcji newslettera przechowujemy również język strony, z której dokonano zapisu, oraz datę zapisu lub rezygnacji z subskrypcji.',
             ],
         ],
         'purpose' => [
@@ -19,15 +19,16 @@ return [
                 'Twój adres e-mail jest przetwarzany wyłącznie w następujących celach:',
                 [
                     'udzielenia odpowiedzi na Twoje pytanie lub prośbę;',
+                    'wysyłania Ci newslettera RE-MIND, jeśli się na niego zapisano;',
                     'komunikowania się z Tobą w sprawie projektu RE-MIND, gdy jest to stosowne.',
                 ],
-                'Twoje dane osobowe nie będą wykorzystywane do celów marketingowych ani udostępniane osobom trzecim bez Twojej zgody, chyba że wymaga tego prawo.',
+                'Subskrybenci newslettera mogą zrezygnować z subskrypcji w dowolnym momencie, korzystając z odnośnika zawartego w każdym wydaniu lub pisząc na adres hello@remind-project.com. Twoje dane osobowe nie będą wykorzystywane do celów reklamowych ani udostępniane osobom trzecim bez Twojej zgody, chyba że wymaga tego prawo.',
             ],
         ],
         'legal_basis' => [
             'title' => '3. Podstawa prawna przetwarzania',
             'blocks' => [
-                'Twoje dane osobowe są przetwarzane na podstawie Twojej zgody, wyrażonej poprzez dobrowolne podanie adresu e-mail za pośrednictwem strony internetowej.',
+                'Twoje dane osobowe są przetwarzane na podstawie Twojej zgody, wyrażonej poprzez dobrowolne podanie adresu e-mail za pośrednictwem formularza kontaktowego na stronie internetowej lub formularza zapisu do newslettera.',
             ],
         ],
         'retention' => [

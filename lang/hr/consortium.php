@@ -4,17 +4,38 @@ return [
     'eyebrow' => 'Ljudi iza RE-MIND-a',
     'title' => 'KONZORCIJ',
     'contact_label' => 'Kontakt',
+    'link_labels' => [
+        'website' => 'Web-stranica',
+        'linkedin' => 'LinkedIn',
+        'facebook' => 'Facebook',
+        'instagram' => 'Instagram',
+        'tiktok' => 'TikTok',
+        'youtube' => 'YouTube',
+    ],
     'back_to_consortium' => 'Natrag na Konzorcij',
+    'aria_email' => 'Pošaljite e-poštu: :name',
+    'aria_website' => 'Posjetite web-stranicu: :name',
+    'aria_network' => 'Stranica :network: :name',
+    'aria_phone' => 'Nazovite :name',
     'intro_title' => 'SNAŽNO EUROPSKO PARTNERSTVO',
     'intro_paragraph' => 'RE-MIND okuplja 11 partnerskih organizacija iz 7 europskih zemalja, ujedinjenih zajedničkom predanošću stvaranju svjesnijih, inkluzivnijih i angažiranijih muzejskih iskustava. Kroz prekograničnu suradnju, partneri iz Srbije, Italije, Hrvatske, Poljske, Slovenije, Bosne i Hercegovine te Sjeverne Makedonije doprinose svojom stručnošću, znanjem i kulturnim perspektivama poticanju inovacija i trajnog utjecaja diljem europskog muzejskog sektora.',
 
+    'countries' => [
+        'rs' => 'Srbija',
+        'it' => 'Italija',
+        'hr' => 'Hrvatska',
+        'pl' => 'Poljska',
+        'si' => 'Slovenija',
+        'ba' => 'Bosna i Hercegovina',
+        'mk' => 'Sjeverna Makedonija',
+    ],
     'partners' => [
         'mei' => [
             'name' => 'MEI – Minds Europe – Institute for Research Excellence and Technological Advancement',
             'bio' => [
                 'Minds Europe – Institute for Research Excellence and Technological Advancement (MEI) je nevladina i neprofitna organizacija za istraživanje i razvoj sa sjedištem u Novom Sadu, Srbija, osnovana 2020. godine. Djelujući kroz četiri strateška stupa - Mind-set KULTURA, PRIRODA, LJUDI i AI - MEI povezuje akademsku izvrsnost s praktičnim društvenim inovacijama. Organizacija djeluje na sjecištu kulture, obrazovanja, digitalne transformacije, dobrobiti i inkluzivnog angažmana zajednice, razvijajući metodologije utemeljene na istraživanju, obrazovne programe i inovativna rješenja koja podržavaju održivi društveni razvoj i jačaju kapacitete kulturnih i obrazovnih institucija.',
                 'Kao koordinator projekta RE-MIND, MEI vodi Radni paket 1: Upravljanje projektom i koordinacija, osiguravajući učinkovitu provedbu, financijsko upravljanje, osiguranje kvalitete i cjelokupno strateško usmjeravanje projekta. MEI također vodi razvoj Nacrta svjesnog muzeja (Mindful Museum Blueprint) unutar Radnog paketa 2 te pridonosi dizajnu programa obuke, obrazovnih resursa, međugeneracijskih radionica, prezentacijskih događanja (Showroom Events) i Kulturnih krugova (Culture Circles). Organizacija ima središnju ulogu u integraciji rezultata istraživanja u praktične alate za muzeje diljem Europe.',
-                'MEI spaja ekspertizu u području usredotočene svjesnosti, digitalne dobrobiti, smirene tehnologije, sudjelovanja u kulturi, obrazovanja, ICT-a i interakcije čovjeka i računala. Organizacija razvija metodologije utemeljene na dokazima koje znanstvena istraživanja pretvaraju u praktična rješenja za kulturna i obrazovna okruženja. S opsežnim iskustvom u interdisciplinarnom istraživanju, izgradnji kapaciteta, digitalnom učenju i inovacijama, MEI podržava organizacije u stvaranju inkluzivnih, angažirajućih i digitalno uravnoteženih okruženja uz promicanje dobrobiti i cjeloživotnog učenja.',
+                'MEI spaja ekspertizu u području mindfulness, digitalne dobrobiti, smirene tehnologije, sudjelovanja u kulturi, obrazovanja, ICT-a i interakcije čovjeka i računala. Organizacija razvija metodologije utemeljene na dokazima koje znanstvena istraživanja pretvaraju u praktična rješenja za kulturna i obrazovna okruženja. S opsežnim iskustvom u interdisciplinarnom istraživanju, izgradnji kapaciteta, digitalnom učenju i inovacijama, MEI podržava organizacije u stvaranju inkluzivnih, angažirajućih i digitalno uravnoteženih okruženja uz promicanje dobrobiti i cjeloživotnog učenja.',
                 'MEI je koordinirao i sudjelovao u brojnim europskim projektima financiranim kroz programe Kreativna Europa, Obzor Europa, Erasmus+ i IPA. Njezino iskustvo uključuje izgradnju kapaciteta, digitalno obrazovanje, sudjelovanje u kulturi, angažman dionika, procjenu učinka i inovacije. Organizacija je također pridonijela velikim međunarodnim inicijativama evaluacije, uključujući Expo 2020 Dubai i Novi Sad – Europska prijestolnica kulture.',
             ],
         ],
@@ -49,9 +70,9 @@ return [
             'name' => 'CWEP',
             'bio' => [
                 'Centrum Wspierania Edukacji i Przedsiębiorczości (CWEP) je nevladina organizacija osnovana 2004. godine sa sjedištem u Rzeszówu, Poljska. CWEP je posvećen promicanju inovativnog obrazovanja, poduzetništva, znanstvenih istraživanja i održivog razvoja. Organizacija potiče cjeloživotno učenje, socijalnu inkluziju i inovacije stvaranjem pristupačnih obrazovnih prilika za ljude svih dobnih skupina. CWEP svojim radom osnažuje pojedince i zajednice znanjem i vještinama potrebnim za prihvaćanje digitalne transformacije, jačanje zapošljivosti, podršku odgovornom poduzetništvu i doprinos održivijem i inkluzivnijem društvu.',
-                'CWEP vodi Radni paket 4 unutar projekta RE-MIND: Obrazovanje i međugeneracijski angažman publike u svjesnim muzejskim iskustvima. Organizacija je odgovorna za razvoj smjernica za angažman publike (Audience Engagement Guidance), osmišljavanje edukativnih sesija prilagođenih različitim generacijama te koordinaciju međugeneracijskih krugova učenja. U suradnji sa svim projektnim partnerima, CWEP pridonosi jačanju digitalne dobrobiti, usredotočene svjesnosti i socijalne inkluzije stvaranjem angažirajućih iskustava učenja koja podržavaju implementaciju RE-MIND modela svjesnog muzeja.',
+                'CWEP vodi Radni paket 4 unutar projekta RE-MIND: Obrazovanje i međugeneracijski angažman publike u svjesnim muzejskim iskustvima. Organizacija je odgovorna za razvoj smjernica za angažman publike (Audience Engagement Guidance), osmišljavanje edukativnih sesija prilagođenih različitim generacijama te koordinaciju međugeneracijskih krugova učenja. U suradnji sa svim projektnim partnerima, CWEP pridonosi jačanju digitalne dobrobiti, mindfulness i socijalne inkluzije stvaranjem angažirajućih iskustava učenja koja podržavaju implementaciju RE-MIND modela svjesnog muzeja.',
                 'CWEP ima bogato iskustvo u razvoju obrazovnih programa, provođenju obuka i implementaciji europskih projekata usmjerenih na digitalne vještine, poduzetništvo, socijalnu inkluziju i održivost. Organizacija kombinira ekspertizu u istraživanju, razvoju kurikuluma, izdavaštvu i komunikaciji kako bi stvorila inovativne resurse za učenje za različite ciljne skupine. Kroz brojne nacionalne i međunarodne inicijative, CWEP se etablirao kao pouzdan partner u promicanju cjeloživotnog učenja, digitalnih inovacija i inkluzivnog obrazovanja uz podršku razvoju vještina za budućnost.',
-                'CWEP je sudjelovao u brojnim projektima financiranim od strane EU koji se bave digitalnim obrazovanjem, inkluzijom i cjeloživotnim učenjem. Njezino nedavno iskustvo uključuje projekte MYCo, DIST-SEED, Mindfulness for Integration i SOURCE, s fokusom na međugeneracijsku suradnju, digitalno pripovijedanje, obrazovanje temeljeno na usredotočenoj svjesnosti i inovativne metodologije poučavanja. Ovi projekti pokazuju snažnu stručnost CWEP-a u razvoju obrazovnih resursa, programa za izgradnju kapaciteta i inkluzivnih pristupa učenju.',
+                'CWEP je sudjelovao u brojnim projektima financiranim od strane EU koji se bave digitalnim obrazovanjem, inkluzijom i cjeloživotnim učenjem. Njezino nedavno iskustvo uključuje projekte MYCo, DIST-SEED, Mindfulness for Integration i SOURCE, s fokusom na međugeneracijsku suradnju, digitalno pripovijedanje, obrazovanje temeljeno na konceptu mindfulness i inovativne metodologije poučavanja. Ovi projekti pokazuju snažnu stručnost CWEP-a u razvoju obrazovnih resursa, programa za izgradnju kapaciteta i inkluzivnih pristupa učenju.',
             ],
         ],
         'koda' => [
@@ -76,7 +97,7 @@ return [
             'name' => 'Nacionalna ustanova Zavod i muzej Bitola (NIMB)',
             'bio' => [
                 'Nacionalna ustanova Zavod i muzej Bitola (NIMB) jedna je od vodećih institucija kulturne baštine u Sjevernoj Makedoniji, koja integrira zaštitu, istraživanje i prezentaciju materijalne i nematerijalne kulturne baštine. Sa sjedištem u Bitoli, institucija zapošljava multidisciplinarni tim arheologa, etnologa, povjesničara, povjesničara umjetnosti, konzervatora i muzejskih stručnjaka. Podržan od strane Ministarstva kulture Sjeverne Makedonije, NIMB svake godine provodi više od 50 nacionalnih i međunarodnih projekata, promovirajući očuvanje baštine, muzejsku edukaciju, pristupačnost i javni angažman za raznoliku publiku.',
-                'Unutar projekta RE-MIND, NIMB sudjeluje kao demonstracijski i pilot-partner, pridonoseći implementaciji i validaciji Modela svjesnog muzeja. Institucija sudjeluje u svim projektnim aktivnostima, podržavajući razvoj obrazovnih resursa, stručno usavršavanje i interaktivne inicijative za angažman publike. Pilotiranjem pristupa temeljenih na usredotočenoj svjesnosti u muzejskom okruženju, NIMB pomaže u procjeni učinkovitosti modela u poticanju digitalne dobrobiti, međugeneracijskog dijaloga i društveno odgovornih muzejskih iskustava.',
+                'Unutar projekta RE-MIND, NIMB sudjeluje kao demonstracijski i pilot-partner, pridonoseći implementaciji i validaciji Modela svjesnog muzeja. Institucija sudjeluje u svim projektnim aktivnostima, podržavajući razvoj obrazovnih resursa, stručno usavršavanje i interaktivne inicijative za angažman publike. Pilotiranjem pristupa temeljenih na konceptu mindfulness u muzejskom okruženju, NIMB pomaže u procjeni učinkovitosti modela u poticanju digitalne dobrobiti, međugeneracijskog dijaloga i društveno odgovornih muzejskih iskustava.',
                 'S više od 90 godina kontinuiranog rada, NIMB posjeduje veliku ekspertizu u muzejskoj edukaciji, pristupačnosti, interpretaciji kulturne baštine i međunarodnom upravljanju projektima. Institucija ima više od dva desetljeća iskustva u obrazovnom programiranju i više od deset godina predanog rada na poboljšanju pristupačnosti za raznoliku publiku. Svojim inkluzivnim izložbama, inovativnim edukativnim inicijativama i snažnim partnerstvima, NIMB promovira jednak pristup kulturnoj baštini uz unapređenje suvremenih muzejskih praksi i angažmana zajednice.',
                 'NIMB godišnje provodi više od 50 projekata o zaštiti baštine, muzejskoj interpretaciji, edukaciji i pristupačnosti. Institucija upravlja značajnim lokalitetima kulturne baštine, uključujući Heraclea Lyncestis, te je vodila inicijative za pristupačnost, razvila međunarodno izlagane taktilne izložbe i opsežno surađivala s europskim partnerima. Kao aktivni član međunarodnih muzejskih mreža, NIMB primjenjuje europske standarde u očuvanju baštine, inkluziji i održivom kulturnom turizmu.',
             ],

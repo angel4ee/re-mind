@@ -2,7 +2,7 @@
 
 return [
     'title' => 'Politika zasebnosti',
-    'last_updated' => 'Zadnja posodobitev: 7. julij 2026',
+    'last_updated' => 'Zadnja posodobitev: 14. oktober 2026',
     'intro' => 'Projekt RE-MIND je zavezan varovanju vaše zasebnosti in obdelavi osebnih podatkov v skladu s Splošno uredbo o varstvu podatkov (EU) 2016/679 (GDPR).',
 
     'sections' => [
@@ -10,7 +10,7 @@ return [
             'title' => '1. Podatki, ki jih zbiramo',
             'blocks' => [
                 'Spletna stran RE-MIND ne zbira samodejno osebnih podatkov.',
-                'Vaš e-poštni naslov zbiramo le, če ga prostovoljno posredujete prek kontaktnega obrazca na spletni strani ali če nas neposredno kontaktirate po e-pošti.',
+                'Vaš e-poštni naslov zbiramo le, če ga prostovoljno posredujete prek kontaktnega obrazca na spletni strani, se naročite na e-novice RE-MIND ali nas neposredno kontaktirate po e-pošti. Pri naročnini na e-novice shranimo tudi jezik strani, s katere ste se naročili, ter datum naročnine ali odjave.',
             ],
         ],
         'purpose' => [
@@ -19,15 +19,16 @@ return [
                 'Vaš e-poštni naslov obdelujemo izključno za naslednje namene:',
                 [
                     'za odgovor na vaše vprašanje ali zahtevo;',
+                    'za pošiljanje e-novic RE-MIND, če ste se nanje naročili;',
                     'za komunikacijo z vami o projektu RE-MIND, kadar je to primerno.',
                 ],
-                'Vaši osebni podatki ne bodo uporabljeni za trženjske namene niti ne bodo deljeni s tretjimi osebami brez vašega soglasja, razen če to zahteva zakon.',
+                'Naročniki na e-novice se lahko kadar koli odjavijo s povezavo v vsakem izidu ali s pisanjem na hello@remind-project.com. Vaši osebni podatki ne bodo uporabljeni za oglaševanje niti ne bodo deljeni s tretjimi osebami brez vašega soglasja, razen če to zahteva zakon.',
             ],
         ],
         'legal_basis' => [
             'title' => '3. Pravna podlaga za obdelavo',
             'blocks' => [
-                'Vaši osebni podatki se obdelujejo na podlagi vašega soglasja, danega s prostovoljno predložitvijo vašega e-poštnega naslova prek spletne strani.',
+                'Vaši osebni podatki se obdelujejo na podlagi vašega soglasja, danega s prostovoljno predložitvijo vašega e-poštnega naslova prek kontaktnega obrazca ali obrazca za naročnino na e-novice na spletni strani.',
             ],
         ],
         'retention' => [

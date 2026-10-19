@@ -4,10 +4,31 @@ return [
     'eyebrow' => 'Ljudje za RE-MIND',
     'title' => 'KONZORCIJ',
     'contact_label' => 'Kontakt',
+    'link_labels' => [
+        'website' => 'Spletna stran',
+        'linkedin' => 'LinkedIn',
+        'facebook' => 'Facebook',
+        'instagram' => 'Instagram',
+        'tiktok' => 'TikTok',
+        'youtube' => 'YouTube',
+    ],
     'back_to_consortium' => 'Nazaj na Konzorcij',
+    'aria_email' => 'Pošljite e-pošto: :name',
+    'aria_website' => 'Obiščite spletno stran: :name',
+    'aria_network' => 'Stran :network: :name',
+    'aria_phone' => 'Pokličite :name',
     'intro_title' => 'MOČNO EVROPSKO PARTNERSTVO',
     'intro_paragraph' => 'RE-MIND združuje 11 partnerskih organizacij iz 7 evropskih držav, ki jih povezuje skupna zavezanost ustvarjanju bolj čuječih, vključujočih in angažiranih muzejskih izkušenj. Partnerji iz Srbije, Italije, Hrvaške, Poljske, Slovenije, Bosne in Hercegovine ter Severne Makedonije s čezmejnim sodelovanjem prispevajo svoje strokovno znanje, izkušnje in kulturne perspektive za spodbujanje inovacij in trajnega vpliva v evropskem muzejskem sektorju.',
 
+    'countries' => [
+        'rs' => 'Srbija',
+        'it' => 'Italija',
+        'hr' => 'Hrvaška',
+        'pl' => 'Poljska',
+        'si' => 'Slovenija',
+        'ba' => 'Bosna in Hercegovina',
+        'mk' => 'Severna Makedonija',
+    ],
     'partners' => [
         'mei' => [
             'name' => 'MEI – Minds Europe – Institute for Research Excellence and Technological Advancement',

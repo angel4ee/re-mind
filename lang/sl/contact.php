@@ -3,6 +3,8 @@
 return [
     'hero_eyebrow' => 'STOPITE V STIK Z RE-MIND',
     'hero_title' => 'KONTAKTIRAJTE NAS',
+    'coordination_title' => 'KOORDINACIJA PROJEKTA',
+    'communication_title' => 'KOMUNIKACIJA PROJEKTA',
     'form_name_label' => 'Ime',
     'form_email_label' => 'E-poštni naslov',
     'form_message_label' => 'Sporočilo',

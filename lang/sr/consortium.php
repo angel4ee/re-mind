@@ -4,10 +4,31 @@ return [
     'eyebrow' => 'Ljudi iza RE-MIND-a',
     'title' => 'KONZORCIJUM',
     'contact_label' => 'Kontakt',
+    'link_labels' => [
+        'website' => 'Veb-sajt',
+        'linkedin' => 'LinkedIn',
+        'facebook' => 'Facebook',
+        'instagram' => 'Instagram',
+        'tiktok' => 'TikTok',
+        'youtube' => 'YouTube',
+    ],
     'back_to_consortium' => 'Nazad na konzorcijum',
+    'aria_email' => 'Pošaljite imejl: :name',
+    'aria_website' => 'Posetite veb-sajt: :name',
+    'aria_network' => ':network stranica: :name',
+    'aria_phone' => 'Pozovite :name',
     'intro_title' => 'SNAŽNO EVROPSKO PARTNERSTVO',
-    'intro_paragraph' => 'RE-MIND okuplja 11 partnerskih organizacija iz 7 evropskih zemalja, ujedinjenih zajedničkom posvećenošću stvaranju svesnijih, inkluzivnijih i angažovanijih muzejskih iskustava. Kroz prekograničnu saradnju, partneri iz Srbije, Italije, Hrvatske, Poljske, Slovenije, Bosne i Hercegovine i Severne Makedonije doprinose svojom stručnošću, znanjem i kulturnim perspektivama podsticanju inovacija i trajnog uticaja širom evropskog muzejskog sektora.',
+    'intro_paragraph' => 'RE-MIND okuplja 11 partnerskih organizacija iz 7 evropskih zemalja, ujedinjenih zajedničkom posvećenošću stvaranju inkluzivnijih i angažujućih muzejskih iskustava u duhu mindfulness. Kroz prekograničnu saradnju, partneri iz Srbije, Italije, Hrvatske, Poljske, Slovenije, Bosne i Hercegovine i Severne Makedonije doprinose svojom stručnošću, znanjem i kulturnim perspektivama podsticanju inovacija i trajnog uticaja širom evropskog muzejskog sektora.',
 
+    'countries' => [
+        'rs' => 'Srbija',
+        'it' => 'Italija',
+        'hr' => 'Hrvatska',
+        'pl' => 'Poljska',
+        'si' => 'Slovenija',
+        'ba' => 'Bosna i Hercegovina',
+        'mk' => 'Severna Makedonija',
+    ],
     'partners' => [
         'mei' => [
             'name' => 'MEI – Minds Europe – Institut za istraživačku izvrsnost i tehnološki napredak',

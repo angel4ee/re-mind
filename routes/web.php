@@ -1,9 +1,15 @@
 <?php
 
+use App\Models\Blog;
 use App\Models\Event;
 use App\Models\News;
+use App\Models\NewsletterIssue;
+use App\Models\NewsletterSubscriber;
 use App\Models\Post;
-use App\Support\Consortium;
+use App\Models\Result;
+use App\Models\TeamMember;
+use App\Models\Video;
+use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
 Route::redirect('/', '/'.config('app.locale'));
@@ -39,6 +45,10 @@ Route::prefix('{locale}')
         })->name('events.index');
 
         Route::get('/events/{event}', function ($locale, string $event) {
+            if ($filler = config("filler.$event") and $filler['type'] === 'event') {
+                return view('filler-show', ['item' => $filler, 'slug' => $event]);
+            }
+
             $event = Event::where('slug->'.app()->getLocale(), $event)->firstOrFail();
 
             abort_if(is_null($event->published_at) || $event->published_at->isFuture(), 404);
@@ -46,23 +56,82 @@ Route::prefix('{locale}')
             return view('events-show', ['post' => $event]);
         })->name('events.show');
 
+        Route::get('/blog', function () {
+            return view('blog', [
+                'posts' => Blog::published()->translatedIn()->orderByDesc('published_at')->paginate(9),
+            ]);
+        })->name('blog.index');
+
+        Route::get('/blog/{blog}', function ($locale, string $blog) {
+            if ($filler = config("filler.$blog") and $filler['type'] === 'blog') {
+                return view('filler-show', ['item' => $filler, 'slug' => $blog]);
+            }
+
+            $blog = Blog::where('slug->'.app()->getLocale(), $blog)->firstOrFail();
+
+            abort_if(is_null($blog->published_at) || $blog->published_at->isFuture(), 404);
+
+            return view('blog-show', ['post' => $blog]);
+        })->name('blog.show');
+
+        Route::get('/newsletter', function () {
+            return view('newsletter', ['issue' => NewsletterIssue::published()->first()]);
+        })->name('newsletter.index');
+
+        Route::post('/newsletter/subscribe', function (Request $request) {
+            $data = $request->validate(['email' => ['required', 'email:rfc', 'max:255']]);
+
+            NewsletterSubscriber::updateOrCreate(
+                ['email' => mb_strtolower($data['email'])],
+                ['locale' => app()->getLocale(), 'unsubscribed_at' => null],
+            );
+
+            return redirect()->to(url()->previous(route('newsletter.index')).'#newsletter')
+                ->with('newsletter_status', 'subscribed');
+        })->middleware('throttle:6,1')->name('newsletter.subscribe');
+
+        // Linked from every newsletter issue; the signature stops anyone unsubscribing someone else.
+        Route::get('/newsletter/unsubscribe/{subscriber}', function ($locale, NewsletterSubscriber $subscriber) {
+            $subscriber->update(['unsubscribed_at' => now()]);
+
+            return redirect()->route('newsletter.index')->with('newsletter_status', 'unsubscribed');
+        })->middleware('signed')->name('newsletter.unsubscribe');
+
+        Route::get('/media-kit', function () {
+            return view('media-kit', ['videos' => Video::published()->get()]);
+        })->name('media-kit');
+
         Route::get('/contact', function () {
             return view('contact');
         })->name('contact');
 
         Route::get('/results', function () {
-            return view('results');
+            return view('results', ['results' => Result::published()->get()]);
         })->name('results');
 
         Route::get('/all', function () {
             return view('all', [
                 'latestNews' => News::published()->translatedIn()->orderByDesc('published_at')->take(3)->get(),
                 'latestEvents' => Event::published()->translatedIn()->orderByDesc('published_at')->take(3)->get(),
+                'latestBlogs' => Blog::published()->translatedIn()->orderByDesc('published_at')->take(3)->get(),
             ]);
         })->name('all');
 
+        Route::get('/about', function () {
+            return view('about');
+        })->name('about');
+
+        Route::get('/results/mindful-museum-blueprint', function () {
+            return view('blueprint');
+        })->name('results.blueprint');
+
+        Route::get('/smart-learning-ecosystem', function () {
+            return view('smart-learning');
+        })->name('smart-learning');
+
+        // The objectives page was folded into About Us; the SO1–SO6 list is retired.
         Route::get('/objectives', function () {
-            return view('objectives');
+            return redirect()->route('about', [], 301);
         })->name('objectives');
 
         Route::get('/consortium', function () {
@@ -77,7 +146,7 @@ Route::prefix('{locale}')
             return view('consortium-show', [
                 'slug' => $id,
                 'partner' => $partner,
-                'collageImages' => Consortium::collageImages($partner['collage']),
+                'members' => TeamMember::where('partner', $id)->ordered()->get(),
             ]);
         })->name('consortium.show');
 
