@@ -33,6 +33,7 @@ return [
     'cookies_policy' => 'Politica sui Cookie',
     'accessibility_statement' => 'Dichiarazione di Accessibilità',
     'project_number_label' => 'Numero del progetto:',
+    'project_on_creative_europe' => 'Progetto su Creative Europe',
     'call_number_label' => 'Numero del bando:',
     'contact_email_label' => 'E-mail di contatto:',
     'consent_title' => 'Consenso ai cookie',

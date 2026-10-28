@@ -9,13 +9,14 @@ return [
     'logo_light' => 'Logotip RE-MIND, svijetli tekst',
     'materials_title' => 'Materijali projekta',
     'blueprint_link' => 'Mindful Museum Blueprint',
-    'presentation_link' => 'Kratka prezentacija projekta',
-    'brochure_link' => 'Brošura i vizuali',
-    'more_soon' => 'Kratka prezentacija projekta, brošura i vizuali bit će dodani ovdje kada budu odobreni.',
     'videos_title' => 'Video snimci',
     'youtube_link' => 'Pogledajte na YouTubeu',
     'videos_soon' => 'Video snimci projekta bit će objavljeni ovdje i na službenom YouTube kanalu projekta RE-MIND čim bude dostupan.',
     'contact_title' => 'Kontakt za štampu i medije',
     'contact_text' => 'Za intervjue, materijale ili bilo kakav medijski upit, pišite na',
-    'onepagers_title' => 'Sažeci projekta (one-pageri)',
+    'download' => 'Preuzmi',
+    'items' => [
+        'one-pager-1' => ['title' => 'One Pager v1', 'description' => 'Jednostranični pregled projekta RE-MIND (verzija 1).'],
+        'one-pager-2' => ['title' => 'One Pager v2', 'description' => 'Jednostranični pregled projekta RE-MIND (verzija 2).'],
+    ],
 ];

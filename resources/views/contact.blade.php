@@ -79,21 +79,30 @@
             <!-- Form -->
             <form action="#" method="POST" class="space-y-6">
                 <div>
-                    <label class="block text-xs font-bold uppercase mb-2 text-gray-700">{{ __('contact.form_name_label') }} <span class="text-red-500">*</span></label>
-                    <input type="text" required class="w-full border border-gray-400 px-4 py-2.5 focus:outline-none focus:border-orange-400 text-sm">
+                    <label for="contact-name" class="block text-xs font-bold uppercase mb-2 text-gray-700">{{ __('contact.form_name_label') }} <span class="text-red-500" aria-hidden="true">*</span></label>
+                    <input type="text" id="contact-name" name="name" @error('name') aria-invalid="true" aria-describedby="contact-name-error" @enderror value="{{ old('name') }}" required autocomplete="name" class="w-full border border-gray-400 px-4 py-2.5 focus:outline-none focus:border-orange-400 text-sm">
+                    @error('name')
+                        <p id="contact-name-error" role="alert" class="mt-2 text-sm font-semibold text-red-700">{{ $message }}</p>
+                    @enderror
                 </div>
                 <div>
-                    <label class="block text-xs font-bold uppercase mb-2 text-gray-700">{{ __('contact.form_email_label') }} <span class="text-red-500">*</span></label>
-                    <input type="email" required class="w-full border border-gray-400 px-4 py-2.5 focus:outline-none focus:border-orange-400 text-sm">
+                    <label for="contact-email" class="block text-xs font-bold uppercase mb-2 text-gray-700">{{ __('contact.form_email_label') }} <span class="text-red-500" aria-hidden="true">*</span></label>
+                    <input type="email" id="contact-email" name="email" @error('email') aria-invalid="true" aria-describedby="contact-email-error" @enderror value="{{ old('email') }}" required autocomplete="email" class="w-full border border-gray-400 px-4 py-2.5 focus:outline-none focus:border-orange-400 text-sm">
+                    @error('email')
+                        <p id="contact-email-error" role="alert" class="mt-2 text-sm font-semibold text-red-700">{{ $message }}</p>
+                    @enderror
                 </div>
                 <div>
-                    <label class="block text-xs font-bold uppercase mb-2 text-gray-700">{{ __('contact.form_message_label') }}</label>
-                    <textarea rows="5" class="w-full border border-gray-400 px-4 py-2.5 focus:outline-none focus:border-orange-400 text-sm resize-none"></textarea>
+                    <label for="contact-message" class="block text-xs font-bold uppercase mb-2 text-gray-700">{{ __('contact.form_message_label') }}</label>
+                    <textarea rows="5" id="contact-message" name="message" @error('message') aria-invalid="true" aria-describedby="contact-message-error" @enderror class="w-full border border-gray-400 px-4 py-2.5 focus:outline-none focus:border-orange-400 text-sm resize-none">{{ old('message') }}</textarea>
+                    @error('message')
+                        <p id="contact-message-error" role="alert" class="mt-2 text-sm font-semibold text-red-700">{{ $message }}</p>
+                    @enderror
                 </div>
                 <div class="flex items-start gap-3 pt-2">
                     <input type="checkbox" id="consent" required class="mt-1">
                     <label for="consent" class="text-base text-gray-600">
-                        {{ __('contact.form_agreement_label') }} <span class="text-red-500">*</span><br>
+                        {{ __('contact.form_agreement_label') }} <span class="text-red-500" aria-hidden="true">*</span><br>
                         {!! __('contact.form_agreement_text', ['link' => '<a href="'.route('privacy').'" class="underline hover:text-orange-400">'.__('nav.privacy_policy').'</a>']) !!}
                     </label>
                 </div>
@@ -128,7 +137,7 @@
                 <a href="{{ route('privacy') }}" class="font-bold transition-colors hover:text-custom-orange">{{ __('nav.privacy_policy') }}</a>
                 <a href="{{ route('cookies-policy') }}" class="font-bold transition-colors hover:text-custom-orange">{{ __('nav.cookies_policy') }}</a>
                 <a href="{{ route('accessibility-statement') }}" class="font-bold transition-colors hover:text-custom-orange">{{ __('nav.accessibility_statement') }}</a>
-                <a href="https://eacea.ec.europa.eu" target="_blank" rel="noopener" class="font-bold transition-colors hover:text-custom-orange">EACEA</a>
+                <a href="https://culture.ec.europa.eu/creative-europe/projects/search/details/101255799" target="_blank" rel="noopener" class="font-bold transition-colors hover:text-custom-orange">{{ __('nav.project_on_creative_europe') }}</a>
             </div>
         </div>
         <div class="flex flex-col md:items-end justify-between">
@@ -136,7 +145,7 @@
                 <img src="{{ asset('images/Primary Logo_White Typography_SVG.svg') }}" alt="{{ config('app.name', 'REMIND') }}" class="h-12 w-auto object-contain">
             </div>
             <div class="text-[10px] text-gray-400 text-right mt-12 md:mt-0">
-                <p>{{ __('nav.project_number_label') }} <span class="font-bold text-white">101255799</span></p>
+                <p>{{ __('nav.project_number_label') }} <a href="https://culture.ec.europa.eu/creative-europe/projects/search/details/101255799" target="_blank" rel="noopener" class="font-bold text-white hover:text-custom-orange">101255799</a></p>
                 <p class="mt-2">{{ __('nav.call_number_label') }} <span class="font-bold text-white">CREA-CULT-2025-COOP-2</span></p>
             </div>
         </div>

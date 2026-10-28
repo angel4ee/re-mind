@@ -111,9 +111,7 @@ Route::prefix('{locale}')
 
         Route::get('/all', function () {
             return view('all', [
-                'latestNews' => News::published()->translatedIn()->orderByDesc('published_at')->take(3)->get(),
-                'latestEvents' => Event::published()->translatedIn()->orderByDesc('published_at')->take(3)->get(),
-                'latestBlogs' => Blog::published()->translatedIn()->orderByDesc('published_at')->take(3)->get(),
+                'posts' => Post::published()->translatedIn()->orderByDesc('published_at')->paginate(9),
             ]);
         })->name('all');
 
@@ -131,7 +129,7 @@ Route::prefix('{locale}')
 
         // The objectives page was folded into About Us; the SO1–SO6 list is retired.
         Route::get('/objectives', function () {
-            return redirect()->route('about', [], 301);
+            return redirect()->to(route('about').'#our-objectives', 301);
         })->name('objectives');
 
         Route::get('/consortium', function () {

@@ -8,5 +8,5 @@
 return [
     're-mind-project-officially-launched' => ['type' => 'event', 'image' => 'images/filler/launch.jpg'],
     'the-mindful-museum-in-practice' => ['type' => 'event', 'image' => 'images/filler/practice.jpg'],
-    'seven-attitudes-of-mindfulness-in-the-museums' => ['type' => 'blog', 'image' => 'images/filler/practice.jpg'],
+    'seven-attitudes-of-mindfulness-in-the-museums' => ['type' => 'blog', 'image' => 'images/filler/seven-attitudes.jpg'],
 ];

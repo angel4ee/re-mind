@@ -33,6 +33,7 @@ return [
     'cookies_policy' => 'Politika piškotkov',
     'accessibility_statement' => 'Izjava o dostopnosti',
     'project_number_label' => 'Številka projekta:',
+    'project_on_creative_europe' => 'Projekt na Ustvarjalni Evropi',
     'call_number_label' => 'Številka razpisa:',
     'contact_email_label' => 'Kontaktni e-naslov:',
     'consent_title' => 'Soglasje za piškotke',

@@ -33,6 +33,7 @@ return [
     'cookies_policy' => 'Политика за колачиња',
     'accessibility_statement' => 'Изјава за пристапност',
     'project_number_label' => 'Број на проект:',
+    'project_on_creative_europe' => 'Проект на Креативна Европа',
     'call_number_label' => 'Број на повик:',
     'contact_email_label' => 'Контакт е-пошта:',
     'consent_title' => 'Согласност за колачиња',

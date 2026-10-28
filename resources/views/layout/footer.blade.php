@@ -10,7 +10,7 @@
                     <li><a href="{{ route('privacy') }}" class="font-bold text-custom-gray transition-colors hover:text-custom-orange">{{ __('nav.privacy_policy') }}</a></li>
                     <li><a href="{{ route('cookies-policy') }}" class="font-bold text-custom-gray transition-colors hover:text-custom-orange">{{ __('nav.cookies_policy') }}</a></li>
                     <li><a href="{{ route('accessibility-statement') }}" class="font-bold text-custom-gray transition-colors hover:text-custom-orange">{{ __('nav.accessibility_statement') }}</a></li>
-                    <li><a href="https://eacea.ec.europa.eu" target="_blank" rel="noopener" class="font-bold text-custom-gray transition-colors hover:text-custom-orange">EACEA</a></li>
+                    <li><a href="https://culture.ec.europa.eu/creative-europe/projects/search/details/101255799" target="_blank" rel="noopener" class="font-bold text-custom-gray transition-colors hover:text-custom-orange">{{ __('nav.project_on_creative_europe') }}</a></li>
                 </ul>
             </div>
 
@@ -18,7 +18,7 @@
                 <div class="flex flex-col gap-1 md:flex-row md:items-baseline md:justify-end md:gap-3">
                     <img src="{{ asset('images/Primary Logo_White Typography_SVG.svg') }}" alt="{{ config('app.name', 'REMIND') }}" class="h-10 w-auto md:ml-auto">
                 </div>
-                <p class="mt-4 text-sm text-custom-gray">{{ __('nav.project_number_label') }}<strong class=" text-white"> 101255799</strong></p>
+                <p class="mt-4 text-sm text-custom-gray">{{ __('nav.project_number_label') }}<strong class="text-white"> <a href="https://culture.ec.europa.eu/creative-europe/projects/search/details/101255799" target="_blank" rel="noopener" class="font-bold text-white hover:text-custom-orange">101255799</a></strong></p>
                 <p class="mt-2 text-sm text-custom-gray">{{ __('nav.call_number_label') }} <strong class=" text-white">CREA-CULT-2025-COOP-2</strong></p>
             </div>
         </div>
