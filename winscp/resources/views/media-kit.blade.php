@@ -24,7 +24,6 @@
             $files = fn (string $dir) => collect(glob(public_path("media-kit/$dir/*.*")) ?: [])
                 ->reject(fn ($p) => basename($p) === '.gitkeep')->sort()->values();
             $extraLogos = $files('logos');
-            $onePagers = $files('one-pagers');
         @endphp
         @if ($extraLogos->isNotEmpty())
             <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -38,31 +37,42 @@
         @endif
     </div>
 
-    @if ($onePagers->isNotEmpty())
-        <div>
-            <h2 class="text-2xl sm:text-3xl font-medium mb-6">{{ __('media-kit.onepagers_title') }}</h2>
-            <ul class="space-y-3">
-                @foreach ($onePagers as $p)
-                    <li><a href="{{ asset('media-kit/one-pagers/'.rawurlencode(basename($p))) }}" target="_blank" rel="noopener" class="font-semibold text-custom-orange">{{ pathinfo($p, PATHINFO_FILENAME) }} &darr;</a></li>
-                @endforeach
-            </ul>
-        </div>
-    @endif
-
     <div>
         <h2 class="text-2xl sm:text-3xl font-medium mb-6">{{ __('media-kit.materials_title') }}</h2>
         <ul class="space-y-3">
             <li><a href="{{ route('results.blueprint') }}" class="font-semibold text-custom-orange">{{ __('media-kit.blueprint_link') }} &rarr;</a></li>
-            @if (config('media-kit.presentation_url'))
-                <li><a href="{{ config('media-kit.presentation_url') }}" target="_blank" rel="noopener noreferrer" class="font-semibold text-custom-orange">{{ __('media-kit.presentation_link') }} &rarr;</a></li>
-            @endif
-            @if (config('media-kit.brochure_url'))
-                <li><a href="{{ config('media-kit.brochure_url') }}" target="_blank" rel="noopener noreferrer" class="font-semibold text-custom-orange">{{ __('media-kit.brochure_link') }} &rarr;</a></li>
-            @endif
         </ul>
-        @unless (config('media-kit.presentation_url') && config('media-kit.brochure_url'))
-            <p class="mt-4 text-sm text-gray-600">{{ __('media-kit.more_soon') }}</p>
-        @endunless
+        @php
+            $locales = array_keys(config('locales'));
+            $slots = collect(config('media-kit.slots'))->map(function ($slot, $name) use ($locales) {
+                $links = collect(glob(public_path("media-kit/$name/*.*")) ?: [])
+                    ->reject(fn ($p) => basename($p) === '.gitkeep')
+                    ->filter(function ($p) use ($locales) {
+                        $base = pathinfo($p, PATHINFO_FILENAME);
+                        return ! in_array($base, $locales, true) || $base === app()->getLocale();
+                    })->sort()->values()
+                    ->map(fn ($p) => ['url' => asset("media-kit/$name/".rawurlencode(basename($p))), 'ext' => strtoupper(pathinfo($p, PATHINFO_EXTENSION))]);
+                if ($links->isEmpty() && $slot['url']) {
+                    $links = collect([['url' => $slot['url'], 'ext' => null]]);
+                }
+                return $links;
+            })->filter(fn ($links) => $links->isNotEmpty());
+        @endphp
+        @if ($slots->isNotEmpty())
+            <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                @foreach ($slots as $name => $links)
+                    <div class="border border-gray-200 p-6">
+                        <h3 class="text-lg font-medium">{{ __("media-kit.items.$name.title") }}</h3>
+                        <p class="mt-2 text-sm text-gray-600">{{ __("media-kit.items.$name.description") }}</p>
+                        <div class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                            @foreach ($links as $link)
+                                <a href="{{ $link['url'] }}" target="_blank" rel="noopener noreferrer" @if ($link['ext']) download @endif class="text-sm font-semibold text-custom-orange">{{ __('media-kit.download') }}@if ($link['ext']) ({{ $link['ext'] }})@endif &darr;</a>
+                            @endforeach
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        @endif
     </div>
 
     <div>

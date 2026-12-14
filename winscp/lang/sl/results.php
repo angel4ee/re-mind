@@ -10,7 +10,7 @@ return [
     'blueprint_status' => 'Zaključeno',
     'items' => [
         'blueprint' => [
-            'title' => 'Mindful Museum Blueprint',
+            'title' => 'D2.2 Izobraževalni model in model dela z javnostmi Mindful muzeja: Načrt za Mindful muzej',
             'body' => 'Zaključen. Blueprint postavlja konceptualne in praktične temelje pristopa RE-MIND na podlagi raziskav, analize politik, obstoječih muzejskih praks in potreb deležnikov. Je izhodišče za celoten model Mindful Museum, ki bo razvit in validiran kasneje v projektu.',
         ],
         'model' => [

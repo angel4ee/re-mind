@@ -49,7 +49,12 @@ return [
     'download' => 'PRENESITE DOKUMENT',
     'status' => 'Zaključeno – celoten model Mindful Museum bo validiran kasneje v projektu',
     'figure' => 'Slika',
-    'module_card' => 'Kartica modula',
+    'figure_titles' => [
+        1 => 'Temeljna načela modela Čuječega muzeja',
+        2 => 'Model Čuječega muzeja: sestavni deli in arhitektura',
+        5 => 'Pet izobraževalnih modulov: Program krepitve zmogljivosti Čuječega muzeja',
+        6 => 'Struktura projekta RE-MIND: delovni sklopi in naloge',
+    ],
     'download_image' => 'Prenesite v polni ločljivosti',
     'headings' => [
         'summary' => 'Izvršni povzetek',

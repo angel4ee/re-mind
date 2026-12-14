@@ -7,7 +7,7 @@
     <div class="space-y-10">
         @foreach (['data_we_collect', 'purpose', 'legal_basis', 'retention', 'controller', 'your_rights', 'security', 'changes'] as $key)
             <div>
-                <h2 class="text-xl sm:text-2xl font-medium text-custom-orange mb-3">{{ __('privacy.sections.'.$key.'.title') }}</h2>
+                <h2 class="font-[family-name:var(--font-heading)] text-xl sm:text-2xl font-medium text-custom-orange mb-3">{{ __('privacy.sections.'.$key.'.title') }}</h2>
                 @foreach (__('privacy.sections.'.$key.'.blocks') as $block)
                     @if (is_array($block))
                         <ul class="list-disc pl-6 space-y-1 mb-4">

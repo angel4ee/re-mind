@@ -10,10 +10,6 @@
 </section>
 
 <section class="mx-auto max-w-7xl px-6 py-16 sm:py-24 md:py-32">
-    <div>
-        <h2 class="font-heading text-xl sm:text-2xl font-semibold uppercase mb-4 max-w-3xl">{{ __('results.intro_title') }}</h2>
-        <p class="max-w-3xl text-gray-600 mb-10 md:mb-16">{{ __('results.intro_paragraph') }}</p>
-    </div>
     @php
         // Icon filenames in public/images/resultsIcon/ are named after the
         // ENGLISH title, so the lookup always uses trans(..., 'en') while the
@@ -40,8 +36,8 @@
                 $iconPath = 'images/resultsIcon/'.$iconFilename;
                 $hasIcon = file_exists(public_path($iconPath));
             @endphp
-            <div class="shrink-0 grow-0 basis-full border border-black p-6 flex flex-col items-center text-center gap-4 sm:basis-[calc(50%-0.75rem)] lg:basis-[calc(33.333%-1.334rem)]">
-                <div class="flex h-24 w-full items-center justify-center">
+            <div class="shrink-0 grow-0 basis-full border border-black p-5 flex flex-col items-start text-left gap-3 sm:basis-[calc(50%-0.75rem)] lg:basis-[calc(33.333%-1.334rem)]">
+                <div class="flex h-16 w-full items-center justify-center">
                     @if ($hasIcon)
                         <img src="{{ asset($iconPath) }}" alt="" loading="lazy" class="max-h-full max-w-full object-contain">
                     @endif
@@ -56,7 +52,9 @@
                     </ul>
                 @endif
                 @if (isset($readMoreRoutes[$key]))
-                    <a href="{{ route($readMoreRoutes[$key]) }}" class="mt-auto bg-custom-orange text-black hover:bg-orange-300 transition-colors rounded-none px-5 py-3 flex items-center gap-2 text-[13px] whitespace-nowrap">{{ __('posts.read_more') }}<span>&rarr;</span></a>
+                    <div class="mt-auto w-full border-t border-gray-100 pt-4">
+                        <a href="{{ route($readMoreRoutes[$key]) }}" class="flex items-center gap-1 text-sm font-semibold text-custom-orange hover:text-orange-400 transition-colors">{{ __('posts.read_more') }}<span>&rarr;</span></a>
+                    </div>
                 @endif
             </div>
         @endforeach

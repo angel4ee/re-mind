@@ -12,14 +12,15 @@
             <a href="{{ route('results') }}" class="hover:text-orange-400 transition {{ request()->routeIs('results') ? 'text-orange-400' : '' }}">{{ __('nav.key_activities') }}</a>
 
             <div class="relative group py-2">
-                <button class="flex items-center hover:text-orange-400 transition uppercase tracking-wider focus:outline-none group-hover:text-orange-400 {{ request()->routeIs('news.*', 'events.*', 'blog.*', 'all') ? 'text-orange-400' : '' }}">
+                <button class="flex items-center hover:text-orange-400 transition uppercase tracking-wider focus:outline-none group-hover:text-orange-400 {{ request()->routeIs('news.*', 'events.*', 'blog.*', 'media-kit', 'all') ? 'text-orange-400' : '' }}">
                     {{ __('nav.news_media') }}
                     <svg class="w-2.5 h-2.5 ml-1.5 transition-transform duration-200 group-hover:-rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path></svg>
                 </button>
-                <div class="absolute left-0 mt-4 w-40 bg-orange-400 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 flex flex-col text-gray-900 divide-y divide-white/20 shadow-lg">
+                <div class="absolute left-0 mt-4 min-w-40 bg-orange-400 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50 flex flex-col text-gray-900 divide-y divide-white/20 shadow-lg">
                     <a href="{{ route('news.index') }}" class="px-4 py-2.5 hover:bg-orange-300 transition text-[10px] uppercase font-bold tracking-wider">{{ __('nav.news') }}</a>
                     <a href="{{ route('events.index') }}" class="px-4 py-2.5 hover:bg-orange-300 transition text-[10px] uppercase font-bold tracking-wider">{{ __('nav.events') }}</a>
                     <a href="{{ route('blog.index') }}" class="px-4 py-2.5 hover:bg-orange-300 transition text-[10px] uppercase font-bold tracking-wider">{{ __('nav.blogs') }}</a>
+                    <a href="{{ route('media-kit') }}" class="px-4 py-2.5 hover:bg-orange-300 transition text-[10px] uppercase font-bold tracking-wider">{{ __('nav.media_kit') }}</a>
                 </div>
             </div>
 
@@ -69,7 +70,7 @@
             <li><a href="{{ route('results') }}" class="block rounded-md px-3 py-2 hover:bg-gray-50 {{ request()->routeIs('results') ? 'text-custom-orange' : '' }}">{{ __('nav.key_activities') }}</a></li>
             <li>
                 <details class="group">
-                    <summary class="flex cursor-pointer list-none items-center justify-between rounded-md px-3 py-2 hover:bg-gray-50 {{ request()->routeIs('news.*', 'events.*', 'blog.*', 'all') ? 'text-custom-orange' : '' }}">
+                    <summary class="flex cursor-pointer list-none items-center justify-between rounded-md px-3 py-2 hover:bg-gray-50 {{ request()->routeIs('news.*', 'events.*', 'blog.*', 'media-kit', 'all') ? 'text-custom-orange' : '' }}">
                         {{ __('nav.news_media') }}
                         <svg class="h-3 w-3 text-gray-400 transition-transform duration-150 group-open:rotate-180" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                             <path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.17l3.71-3.94a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd" />
@@ -79,10 +80,18 @@
                         <li><a href="{{ route('news.index') }}" class="block rounded-md px-3 py-2 text-gray-700 hover:bg-gray-50">{{ __('nav.news') }}</a></li>
                         <li><a href="{{ route('events.index') }}" class="block rounded-md px-3 py-2 text-gray-700 hover:bg-gray-50">{{ __('nav.events') }}</a></li>
                         <li><a href="{{ route('blog.index') }}" class="block rounded-md px-3 py-2 text-gray-700 hover:bg-gray-50">{{ __('nav.blogs') }}</a></li>
+                        <li><a href="{{ route('media-kit') }}" class="block rounded-md px-3 py-2 text-gray-700 hover:bg-gray-50">{{ __('nav.media_kit') }}</a></li>
                     </ul>
                 </details>
             </li>
             <li><a href="{{ route('contact') }}" class="block rounded-md px-3 py-2 hover:bg-gray-50 {{ request()->routeIs('contact') ? 'text-custom-orange' : '' }}">{{ __('nav.contact') }}</a></li>
+            <li class="mt-2 flex items-center gap-5 border-t border-gray-100 px-3 pt-4 pb-2">
+                @foreach (['facebook' => 'fa-facebook-f', 'instagram' => 'fa-instagram', 'linkedin' => 'fa-linkedin-in', 'tiktok' => 'fa-tiktok', 'youtube' => 'fa-youtube'] as $network => $icon)
+                    @if (config('social.'.$network))
+                        <a href="{{ config('social.'.$network) }}" target="_blank" rel="noopener noreferrer" aria-label="{{ __('nav.'.$network) }}" class="text-lg text-[#885f9a] hover:text-orange-400 transition"><i class="fa-brands {{ $icon }}" aria-hidden="true"></i></a>
+                    @endif
+                @endforeach
+            </li>
             <li class="mt-2 border-t border-gray-100 pt-2">
                 <p class="px-3 pb-1 text-sm font-semibold text-gray-400">{{ __('nav.language') }}</p>
                 <ul class="flex flex-col gap-1">

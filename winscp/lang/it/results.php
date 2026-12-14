@@ -10,7 +10,7 @@ return [
     'blueprint_status' => 'Completato',
     'items' => [
         'blueprint' => [
-            'title' => 'Mindful Museum Blueprint',
+            'title' => 'D2.2 Modello educativo e di coinvolgimento del pubblico del museo Mindful: Piano per il museo Mindful',
             'body' => 'Completato. Il Blueprint definisce le basi concettuali e pratiche dell\'approccio RE-MIND, a partire da ricerca, analisi delle politiche, pratiche museali esistenti ed esigenze dei portatori di interesse. È il punto di partenza per il Modello Mindful Museum completo, che sarà sviluppato e validato più avanti nel corso del progetto.',
         ],
         'model' => [

@@ -8,8 +8,7 @@ return [
 
     'about_eyebrow' => 'O PROJEKTU',
     'about_title' => 'PROJEKT',
-    'about_paragraph_1' => "RE-MIND je projekt sodelovanja v okviru programa Ustvarjalna Evropa, namenjen ponovnemu premisleku o vlogi muzejev v današnjem digitalno povezanem svetu. Ker kulturne ustanove vse bolj sprejemajo tehnologijo, obiskovalci pogosto doživljajo digitalno utrujenost, senzorno preobremenjenost in vse večji občutek odklopljenosti. RE-MIND se na te izzive odziva s spodbujanjem čuječnosti, dobrobiti in smiselnega vključevanja v muzejskem okolju. Projekt si prizadeva muzeje spremeniti v gostoljubne prostore, kjer lahko obiskovalci upočasnijo tempo, se globlje povežejo s kulturo in uživajo v obogatitvenih izkušnjah, ki podpirajo tako čustveno dobrobit kot vseživljenjsko učenje.",
-    'about_paragraph_2' => 'S sodelovanjem partnerjev iz Severne Makedonije, Srbije, Italije, Hrvaške, Poljske, Slovenije ter Bosne in Hercegovine RE-MIND razvija inovativne pristope k medgeneracijskemu vključevanju občinstva. Projekt združuje muzejske strokovnjake, izobraževalce, otroke, mlade in starejše, da bi skupaj ustvarili nov model Mindful Museum, ki spodbuja vključenost, empatijo, radovednost in povezanost. S ponujanjem usposabljanj, praktičnih orodij, delavnic in trajnostne mreže sodelujočih ustanov si RE-MIND prizadeva pomagati muzejem postati bolj dostopni, podporni in relevantni za raznolika občinstva po vsej Evropi. Projekt traja tri leta, začenši 1. marca 2026 in konča se 28. februarja 2029. Skupni znesek dodeljenih sredstev EU za projekt znaša 781.743,28 EUR.',
+    'about_paragraph_1' => 'RE-MIND muzeje spreminja v vključujoče, čustveno podporne in digitalno uravnotežene prostore. Projekt krepi muzejske strokovnjake z usposabljanji za krepitev zmogljivosti, praktičnimi kompleti orodij, večpredstavnostnimi viri, Smart Learning Ecosystem in mikro-poverilnicami. Z uporabo modela Mindful Museum pomaga kulturnim ustanovam ustvarjati smiselne, dostopne izkušnje za raznolika občinstva, vključno z otroki, mladimi in starejšimi – s podporo 11 partnerjev iz sedmih evropskih držav.',
     'learn_more_button' => 'PREBERITE VEČ',
 
     'touch_eyebrow' => 'STOPITE V STIK',
@@ -23,13 +22,16 @@ return [
     'newsletter_email_label' => 'E-poštni naslov',
     'newsletter_subscribe_button' => 'NAROČITE SE',
     'mediakit_title' => 'OGLEJTE SI NAŠ MEDIJSKI PAKET',
-    'mediakit_text' => 'Z prenosom našega medijskega paketa boste našli vse odobrene različice logotipa in obe različici našega dokumenta One Pager.',
+    'mediakit_text' => 'Prenesite odobrene logotipe RE-MIND in enostranske predstavitve ter poiščite naš kontakt za medije.',
     'mediakit_button' => 'PRENESI MEDIJSKI PAKET',
 
     'about_short' => 'RE-MIND pomaga muzejskim strokovnjakom, izobraževalcem in kulturnim organizacijam, da muzeje spremenijo v bolj umirjene, vključujoče in digitalno uravnotežene prostore, in sicer s čuječnostjo, calm technology in medgeneracijskim vključevanjem.',
     'fact_programme_label' => 'Program financiranja',
     'fact_duration_label' => 'Trajanje',
-    'fact_funding_label' => 'Prispevek EU',
+    'fact_funding_label' => 'Sredstva EU',
+    'fact_programme_value' => 'Ustvarjalna Evropa',
+    'fact_duration_value' => 'marec 2026 – februar 2029',
+    'fact_funding_value' => '781.743,28 €',
     'blueprint_eyebrow' => 'PRVI REZULTAT',
     'blueprint_title' => 'Mindful Museum Blueprint je pripravljen',
     'blueprint_text' => 'Konceptualna in praktična osnova pristopa RE-MIND: tri razsežnosti, temeljna načela in pet modulov usposabljanja za muzejske strokovnjake.',

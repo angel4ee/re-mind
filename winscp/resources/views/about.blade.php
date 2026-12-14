@@ -134,15 +134,15 @@
     </section>
 
     <!-- ================= OUR OBJECTIVES ================= -->
-    <section class="w-full py-20 bg-white border-t border-gray-100">
+    <section id="our-objectives" class="scroll-mt-24 w-full py-20 bg-white border-t border-gray-100">
         <div class="max-w-7xl mx-auto px-6">
             <h2 class="text-4xl font-serif-custom uppercase text-center mb-16">{{ __('about.objectives_title') }}</h2>
             
-            <div class="grid grid-cols-1 md:grid-flow-col md:grid-rows-3 gap-12 max-w-5xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 md:grid-flow-col md:grid-rows-3 gap-x-12 gap-y-10 max-w-5xl mx-auto">
                 @foreach (range(1, 6) as $n)
                     <div class="flex items-start">
-                        <span class="text-[#885f9a] text-6xl font-serif-custom mr-6 leading-none">{{ $n }}</span>
-                        <p class="text-sm text-gray-600 mt-2">{{ __('objectives.items.so'.$n) }}</p>
+                        <span class="shrink-0 w-10 text-[#885f9a] text-6xl font-serif-custom mr-6 leading-none">{{ $n }}</span>
+                        <p class="min-w-0 flex-1 text-sm text-gray-600 mt-2">{{ __('objectives.items.so'.$n) }}</p>
                     </div>
                 @endforeach
             </div>
@@ -165,7 +165,7 @@
                 <a href="{{ route('privacy') }}" class="hover:text-white">{{ __('nav.privacy_policy') }}</a>
                 <a href="{{ route('cookies-policy') }}" class="hover:text-white">{{ __('nav.cookies_policy') }}</a>
                 <a href="{{ route('accessibility-statement') }}" class="hover:text-white">{{ __('nav.accessibility_statement') }}</a>
-                <a href="https://eacea.ec.europa.eu" target="_blank" rel="noopener" class="hover:text-white">EACEA</a>
+                <a href="https://culture.ec.europa.eu/creative-europe/projects/search/details/101255799" target="_blank" rel="noopener" class="hover:text-white">{{ __('nav.project_on_creative_europe') }}</a>
             </div>
         </div>
         <div class="flex flex-col md:items-end justify-between">
@@ -173,7 +173,7 @@
                 <img src="{{ asset('images/Primary Logo_White Typography_SVG.svg') }}" alt="{{ config('app.name', 'REMIND') }}" class="h-12 w-auto object-contain">
             </div>
             <div class="text-[10px] text-gray-400 text-right mt-12 md:mt-0">
-                <p>{{ __('nav.project_number_label') }} <span class="font-bold text-white">101255799</span></p>
+                <p>{{ __('nav.project_number_label') }} <a href="https://culture.ec.europa.eu/creative-europe/projects/search/details/101255799" target="_blank" rel="noopener" class="font-bold text-white hover:text-custom-orange">101255799</a></p>
                 <p class="mt-1">{{ __('nav.call_number_label') }} <span class="font-bold text-white">CREA-CULT-2025-COOP-2</span></p>
             </div>
         </div>

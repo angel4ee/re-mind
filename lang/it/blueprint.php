@@ -49,7 +49,12 @@ return [
     'download' => 'SCARICA IL DOCUMENTO',
     'status' => 'Completato – il Modello Mindful Museum completo sarà validato più avanti nel corso del progetto',
     'figure' => 'Figura',
-    'module_card' => 'Scheda del modulo',
+    'figure_titles' => [
+        1 => 'Principi fondamentali del modello di Museo Consapevole',
+        2 => 'Il modello di Museo Consapevole: componenti e architettura',
+        5 => 'Cinque moduli di formazione: Programma di sviluppo delle capacità del Museo Consapevole',
+        6 => 'Struttura del progetto RE-MIND: pacchetti di lavoro e attività',
+    ],
     'download_image' => 'Scarica alla massima risoluzione',
     'headings' => [
         'summary' => 'Sintesi',

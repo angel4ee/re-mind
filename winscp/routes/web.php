@@ -1,10 +1,10 @@
 <?php
 
+use App\Http\Controllers\NewsletterController;
 use App\Models\Blog;
 use App\Models\Event;
 use App\Models\News;
 use App\Models\NewsletterIssue;
-use App\Models\NewsletterSubscriber;
 use App\Models\Post;
 use App\Models\Result;
 use App\Models\TeamMember;
@@ -78,24 +78,11 @@ Route::prefix('{locale}')
             return view('newsletter', ['issue' => NewsletterIssue::published()->first()]);
         })->name('newsletter.index');
 
-        Route::post('/newsletter/subscribe', function (Request $request) {
-            $data = $request->validate(['email' => ['required', 'email:rfc', 'max:255']]);
-
-            NewsletterSubscriber::updateOrCreate(
-                ['email' => mb_strtolower($data['email'])],
-                ['locale' => app()->getLocale(), 'unsubscribed_at' => null],
-            );
-
-            return redirect()->to(url()->previous(route('newsletter.index')).'#newsletter')
-                ->with('newsletter_status', 'subscribed');
-        })->middleware('throttle:6,1')->name('newsletter.subscribe');
-
-        // Linked from every newsletter issue; the signature stops anyone unsubscribing someone else.
-        Route::get('/newsletter/unsubscribe/{subscriber}', function ($locale, NewsletterSubscriber $subscriber) {
-            $subscriber->update(['unsubscribed_at' => now()]);
-
-            return redirect()->route('newsletter.index')->with('newsletter_status', 'unsubscribed');
-        })->middleware('signed')->name('newsletter.unsubscribe');
+        Route::post('/newsletter/subscribe', [NewsletterController::class, 'subscribe'])->name('newsletter.subscribe');
+        Route::get('/newsletter/unsubscribe', [NewsletterController::class, 'unsubscribeRequest'])->name('newsletter.unsubscribe.request');
+        Route::post('/newsletter/unsubscribe', [NewsletterController::class, 'sendUnsubscribeLink'])->name('newsletter.unsubscribe.send');
+        Route::get('/newsletter/unsubscribe/{token}', [NewsletterController::class, 'unsubscribeShow'])->name('newsletter.unsubscribe');
+        Route::post('/newsletter/unsubscribe/{token}', [NewsletterController::class, 'unsubscribeConfirm'])->name('newsletter.unsubscribe.confirm');
 
         Route::get('/media-kit', function () {
             return view('media-kit', ['videos' => Video::published()->get()]);
@@ -111,9 +98,7 @@ Route::prefix('{locale}')
 
         Route::get('/all', function () {
             return view('all', [
-                'latestNews' => News::published()->translatedIn()->orderByDesc('published_at')->take(3)->get(),
-                'latestEvents' => Event::published()->translatedIn()->orderByDesc('published_at')->take(3)->get(),
-                'latestBlogs' => Blog::published()->translatedIn()->orderByDesc('published_at')->take(3)->get(),
+                'posts' => Post::published()->translatedIn()->orderByDesc('published_at')->paginate(9),
             ]);
         })->name('all');
 
@@ -131,7 +116,7 @@ Route::prefix('{locale}')
 
         // The objectives page was folded into About Us; the SO1–SO6 list is retired.
         Route::get('/objectives', function () {
-            return redirect()->route('about', [], 301);
+            return redirect()->to(route('about').'#our-objectives', 301);
         })->name('objectives');
 
         Route::get('/consortium', function () {

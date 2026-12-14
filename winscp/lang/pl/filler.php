@@ -82,4 +82,26 @@ HTML,
 </ul>
 HTML,
     ],
+
+    're-mind-at-creative-europe-grant-holders-meeting-brussels' => [
+        'title' => 'RE-MIND na spotkaniu beneficjentów dotacji Creative Europe Cooperation w Brukseli',
+        'category' => 'WYDARZENIE PARTNERSKIE',
+        'date' => 'Czerwiec 2026',
+        'excerpt' => 'Dr Milica Solarević, koordynatorka projektu RE-MIND, uczestniczyła w spotkaniu beneficjentów dotacji Creative Europe Cooperation, które odbyło się w Brukseli w czerwcu 2026 roku. Wydarzenie zgromadziło profesjonalistów z sektora kultury, koordynatorów projektów i przedstawicieli organizacji kreatywnych z całej Europy, aby wymieniać doświadczenia, wzmacniać współpracę i dyskutować o przyszłości europejskich inicjatyw kulturalnych.',
+        'body' => <<<'HTML'
+<p>Dr Milica Solarević, koordynatorka projektu RE-MIND, uczestniczyła w spotkaniu beneficjentów dotacji Creative Europe Cooperation, które odbyło się w Brukseli w czerwcu 2026 roku. Wydarzenie zgromadziło profesjonalistów z sektora kultury, koordynatorów projektów i przedstawicieli organizacji kreatywnych z całej Europy, aby wymieniać doświadczenia, wzmacniać współpracę i dyskutować o przyszłości europejskich inicjatyw kulturalnych.</p>
+<p>Przez dwa dni uczestnicy brali udział w dyskusjach, działaniach opartych na wzajemnym uczeniu się i wymianie poglądów na temat polityk, prowadzonych w formule Open Space Technology, tematycznych sesjach klastrowych oraz w bezpośrednim dialogu z Europejską Agencją Wykonawczą ds. Edukacji i Kultury (EACEA).</p>
+<p>Spotkanie dało cenne możliwości zbadania wspólnych wyzwań i dzielenia się dobrymi praktykami dotyczącymi trwałości projektów, upowszechniania rezultatów, zarządzania partnerstwami oraz transgranicznej współpracy kulturalnej.</p>
+<p>Najważniejsze punkty spotkania:</p>
+<ul>
+<li>Mapowanie europejskiego ekosystemu kreatywnego i identyfikowanie powiązań między projektami współpracy Creative Europe.</li>
+<li>Wymiana doświadczeń i praktycznych podejść do trwałości, upowszechniania i zarządzania partnerstwami.</li>
+<li>Dyskusja o zmianach w politykach i priorytetach dla kolejnej generacji programu Creative Europe.</li>
+<li>Poszukiwanie możliwości nawiązywania kontaktów i współpracy z sieciami i platformami Creative Europe.</li>
+</ul>
+<p>Dla RE-MIND udział w spotkaniu był okazją do nawiązania kontaktu z innymi inicjatywami europejskimi i wymiany perspektyw istotnych dla celów projektu. Dyskusje potwierdziły znaczenie rozwijania innowacyjnych, włączających i zrównoważonych podejść do uczestnictwa w kulturze i angażowania odbiorców.</p>
+<p>Doświadczenie to uwidoczniło również rolę kultury w budowaniu więzi ponad pokoleniami, dyscyplinami i granicami państw, co odpowiada zaangażowaniu RE-MIND w promowanie uważności, cyfrowego dobrostanu i zaangażowania międzypokoleniowego w muzeach.</p>
+<p>Dzięki dalszemu udziałowi w europejskich sieciach kulturalnych i inicjatywach wymiany wiedzy RE-MIND dąży do wzmacniania współpracy, wymiany dobrych praktyk i wspierania bardziej włączającego i połączonego europejskiego sektora kultury.</p>
+HTML,
+    ],
 ];

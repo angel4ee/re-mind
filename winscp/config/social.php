@@ -10,5 +10,5 @@ return [
     'instagram' => env('SOCIAL_INSTAGRAM'),
     'linkedin' => env('SOCIAL_LINKEDIN'),
     'tiktok' => env('SOCIAL_TIKTOK'),
-    'youtube' => env('SOCIAL_YOUTUBE'),
+    'youtube' => 'https://www.youtube.com/@re-mind-project',
 ];

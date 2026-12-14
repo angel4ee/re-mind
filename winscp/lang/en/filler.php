@@ -82,4 +82,26 @@ HTML,
 </ul>
 HTML,
     ],
+
+    're-mind-at-creative-europe-grant-holders-meeting-brussels' => [
+        'title' => 'RE-MIND at the Creative Europe Cooperation Grant Holders Meeting in Brussels',
+        'category' => 'PARTNER EVENT',
+        'date' => 'June 2026',
+        'excerpt' => 'Dr. Milica Solarević, Project Coordinator of RE-MIND, participated in the Creative Europe Cooperation Grant Holders Meeting held in Brussels in June 2026. The event brought together cultural professionals, project coordinators and representatives of creative organisations from across Europe to exchange experiences, strengthen cooperation and discuss the future of European cultural initiatives.',
+        'body' => <<<'HTML'
+<p>Dr. Milica Solarević, Project Coordinator of RE-MIND, participated in the Creative Europe Cooperation Grant Holders Meeting held in Brussels in June 2026. The event brought together cultural professionals, project coordinators and representatives of creative organisations from across Europe to exchange experiences, strengthen cooperation and discuss the future of European cultural initiatives.</p>
+<p>Over two days, participants engaged in discussions, peer-learning activities and policy exchanges facilitated through Open Space Technology, thematic cluster sessions and direct dialogue with the European Education and Culture Executive Agency (EACEA).</p>
+<p>The meeting provided valuable opportunities to explore common challenges and share good practices related to project sustainability, dissemination, partnership management and cross-border cultural cooperation.</p>
+<p>Key highlights of the meeting included:</p>
+<ul>
+<li>Mapping the European creative ecosystem and identifying connections among Creative Europe Cooperation Projects.</li>
+<li>Exchanging experiences and practical approaches to sustainability, dissemination and partnership management.</li>
+<li>Discussing policy developments and priorities for the next generation of the Creative Europe programme.</li>
+<li>Exploring networking and collaboration opportunities with Creative Europe Networks and Platforms.</li>
+</ul>
+<p>For RE-MIND, participation in the meeting offered an opportunity to connect with other European initiatives and exchange perspectives relevant to the project's objectives. The discussions reinforced the importance of developing innovative, inclusive and sustainable approaches to cultural participation and audience engagement.</p>
+<p>The experience also highlighted the role of culture in fostering connections across generations, disciplines and national borders, reflecting RE-MIND's commitment to promoting mindfulness, digital wellbeing and intergenerational engagement in museums.</p>
+<p>Through continued participation in European cultural networks and knowledge-sharing initiatives, RE-MIND aims to strengthen cooperation, exchange good practices and contribute to a more inclusive and connected European cultural sector.</p>
+HTML,
+    ],
 ];

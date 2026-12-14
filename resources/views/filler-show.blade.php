@@ -17,10 +17,20 @@
     </p>
     <h1 class="mt-4 text-4xl font-medium text-gray-900 sm:text-5xl md:text-6xl">{{ __('filler.'.$slug.'.title') }}</h1>
 
-    <img src="{{ asset($item['image']) }}" alt="{{ __('filler.'.$slug.'.title') }}" class="mt-10 w-full rounded-lg object-cover">
+    <img src="{{ asset($item['image']) }}" alt="{{ __('filler.'.$slug.'.title') }}" class="mt-10 w-full rounded-lg object-cover {{ ! empty($item['gallery']) ? 'max-h-[40rem]' : '' }}">
 
     <div class="prose mt-10 max-w-none">
         {!! __('filler.'.$slug.'.body') !!}
     </div>
+
+    @if (! empty($item['gallery']))
+        <div class="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3 md:gap-6">
+            @foreach ($item['gallery'] as $photo)
+                <a href="{{ asset($photo) }}" target="_blank" rel="noopener" class="block overflow-hidden rounded-lg">
+                    <img src="{{ asset($photo) }}" alt="{{ __('filler.'.$slug.'.title') }}" loading="lazy" class="aspect-3/4 w-full object-cover transition duration-200 hover:scale-105">
+                </a>
+            @endforeach
+        </div>
+    @endif
 </article>
 @include('layout.footer')

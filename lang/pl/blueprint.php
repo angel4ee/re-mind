@@ -49,7 +49,12 @@ return [
     'download' => 'POBIERZ DOKUMENT',
     'status' => 'Ukończono – pełny Model Mindful Museum zostanie zwalidowany w dalszej fazie projektu',
     'figure' => 'Rysunek',
-    'module_card' => 'Karta modułu',
+    'figure_titles' => [
+        1 => 'Podstawowe zasady modelu Uważnego Muzeum',
+        2 => 'Model Uważnego Muzeum: komponenty i architektura',
+        5 => 'Pięć modułów szkoleniowych: Program budowania kompetencji Uważnego Muzeum',
+        6 => 'Struktura projektu RE-MIND: pakiety robocze i zadania',
+    ],
     'download_image' => 'Pobierz w pełnej rozdzielczości',
     'headings' => [
         'summary' => 'Streszczenie',

@@ -82,4 +82,26 @@ HTML,
 </ul>
 HTML,
     ],
+
+    're-mind-at-creative-europe-grant-holders-meeting-brussels' => [
+        'title' => 'RE-MIND na sastanku korisnika bespovratnih sredstava Creative Europe Cooperation u Bruxellesu',
+        'category' => 'PARTNERSKO DOGAĐANJE',
+        'date' => 'Lipanj 2026.',
+        'excerpt' => 'Dr. Milica Solarević, koordinatorica projekta RE-MIND, sudjelovala je na sastanku korisnika bespovratnih sredstava Creative Europe Cooperation održanom u Bruxellesu u lipnju 2026. Događanje je okupilo kulturne profesionalce, koordinatore projekata i predstavnike kreativnih organizacija iz cijele Europe radi razmjene iskustava, jačanja suradnje i rasprave o budućnosti europskih kulturnih inicijativa.',
+        'body' => <<<'HTML'
+<p>Dr. Milica Solarević, koordinatorica projekta RE-MIND, sudjelovala je na sastanku korisnika bespovratnih sredstava Creative Europe Cooperation održanom u Bruxellesu u lipnju 2026. Događanje je okupilo kulturne profesionalce, koordinatore projekata i predstavnike kreativnih organizacija iz cijele Europe radi razmjene iskustava, jačanja suradnje i rasprave o budućnosti europskih kulturnih inicijativa.</p>
+<p>Tijekom dva dana sudionici su sudjelovali u raspravama, aktivnostima učenja među kolegama i razmjenama o politikama koje su se odvijale kroz Open Space Technology, tematske klaster sesije i izravan dijalog s Europskom izvršnom agencijom za obrazovanje i kulturu (EACEA).</p>
+<p>Sastanak je pružio vrijedne prilike za istraživanje zajedničkih izazova i razmjenu dobrih praksi povezanih s održivošću projekata, diseminacijom, upravljanjem partnerstvima i prekograničnom kulturnom suradnjom.</p>
+<p>Ključne točke sastanka uključivale su:</p>
+<ul>
+<li>Mapiranje europskog kreativnog ekosustava i prepoznavanje poveznica među projektima suradnje Creative Europe.</li>
+<li>Razmjenu iskustava i praktičnih pristupa održivosti, diseminaciji i upravljanju partnerstvima.</li>
+<li>Raspravu o razvoju politika i prioritetima sljedeće generacije programa Creative Europe.</li>
+<li>Istraživanje mogućnosti umrežavanja i suradnje s mrežama i platformama Creative Europe.</li>
+</ul>
+<p>Za RE-MIND je sudjelovanje na sastanku bilo prilika za povezivanje s drugim europskim inicijativama i razmjenu perspektiva relevantnih za ciljeve projekta. Rasprave su potvrdile važnost razvoja inovativnih, uključivih i održivih pristupa kulturnoj participaciji i angažmanu publike.</p>
+<p>Iskustvo je također istaknulo ulogu kulture u povezivanju generacija, disciplina i državnih granica, što odražava predanost projekta RE-MIND promicanju svjesnosti, digitalne dobrobiti i međugeneracijskog angažmana u muzejima.</p>
+<p>Kontinuiranim sudjelovanjem u europskim kulturnim mrežama i inicijativama za razmjenu znanja RE-MIND nastoji ojačati suradnju, razmjenjivati dobre prakse i doprinijeti uključivijem i povezanijem europskom kulturnom sektoru.</p>
+HTML,
+    ],
 ];

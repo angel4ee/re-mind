@@ -49,7 +49,12 @@ return [
     'download' => 'PREUZMITE DOKUMENT',
     'status' => 'Završeno – potpuni model Mindful Museum biće validiran kasnije u projektu',
     'figure' => 'Slika',
-    'module_card' => 'Kartica modula',
+    'figure_titles' => [
+        1 => 'Osnovni principi modela Svesnog muzeja',
+        2 => 'Model Svesnog muzeja: komponente i arhitektura',
+        5 => 'Pet modula obuke: Program izgradnje kapaciteta Svesnog muzeja',
+        6 => 'Struktura projekta RE-MIND: radni paketi i zadaci',
+    ],
     'download_image' => 'Preuzmite u punoj rezoluciji',
     'headings' => [
         'summary' => 'Rezime',

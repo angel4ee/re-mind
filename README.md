@@ -172,19 +172,13 @@ At the bottom of the Newsletter page and on the home page there is the grey **"S
 ### Subscribers
 
 - The form posts to `/<lang>/newsletter/subscribe` (limited to 6 requests per minute) and saves the e-mail in the table `newsletter_subscribers` with the visitor's language. Signing up again re-activates an unsubscribed address.
-- A signed unsubscribe address exists (`newsletter.unsubscribe` route), which sets `unsubscribed_at`.
-- **There is no admin screen for subscribers yet.** To read them use a database tool, or `php artisan tinker`:
-  ```php
-  App\Models\NewsletterSubscriber::whereNull('unsubscribed_at')->pluck('email', 'locale');
-  ```
+- Unsubscribing: `/<lang>/newsletter/unsubscribe/<token>` shows a confirmation page; `/<lang>/newsletter/unsubscribe` lets someone request the link by e-mail. In code use `$subscriber->unsubscribeUrl()` in every newsletter e-mail.
+- Admin: **Subscribers** in the admin panel (search, filters, unsubscribe/resubscribe, bulk delete, CSV export - subscribed only by default).
+- Each new subscription e-mails `NEWSLETTER_NOTIFY_EMAIL` (hello@remind-project.com) and sends the subscriber a confirmation in their language. These mails are **queued**: run `php artisan queue:work` on the server (or set `QUEUE_CONNECTION=sync`) and configure real `MAIL_*` settings, otherwise nothing leaves the site.
 
-### Important: sending is not built
+### Sending newsletter issues
 
-The site **does not send newsletters**. No code generates the unsubscribe links or sends mail. To send an issue you need to:
-
-1. Configure real `MAIL_*` settings, or use a service such as Mailchimp, Brevo or MailerLite.
-2. Export the active subscribers (with their language) and send each language its own version.
-3. Include an unsubscribe link in every mail (legally required). Use `URL::signedRoute('newsletter.unsubscribe', ['locale' => ..., 'subscriber' => ...])`, or the unsubscribe feature of your mail service.
+The site does not send the issues themselves. Export the subscribed list (admin > Subscribers > Export CSV) to Mailchimp, Brevo or MailerLite, or send with `$subscriber->unsubscribeUrl()` in the footer of every mail (legally required).
 
 ## 7. Editing fixed text and translations
 

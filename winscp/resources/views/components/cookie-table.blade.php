@@ -12,7 +12,7 @@
     }
 @endphp
 <div class="mt-6">
-    <h3 class="text-lg font-medium mb-2">{{ __('cookies.table.title') }}</h3>
+    <h3 class="font-[family-name:var(--font-heading)] text-lg font-medium mb-2">{{ __('cookies.table.title') }}</h3>
     <p class="mb-4">{{ __('cookies.table.intro') }}</p>
     <div class="overflow-x-auto">
         <table class="w-full border-collapse text-left text-sm">
@@ -36,7 +36,7 @@
             </tbody>
         </table>
     </div>
-    <h3 class="text-lg font-medium mt-8 mb-2">{{ __('cookies.table.external_title') }}</h3>
+    <h3 class="font-[family-name:var(--font-heading)] text-lg font-medium mt-8 mb-2">{{ __('cookies.table.external_title') }}</h3>
     <ul class="list-disc pl-6 space-y-1 mb-4">
         @foreach (__('cookies.table.external') as $point)
             <li>{{ $point }}</li>

@@ -9,13 +9,14 @@ return [
     'logo_light' => 'RE-MIND logo, light text',
     'materials_title' => 'Project materials',
     'blueprint_link' => 'Mindful Museum Blueprint',
-    'presentation_link' => 'Short project presentation',
-    'brochure_link' => 'Brochure and visuals',
-    'more_soon' => 'The short project presentation, brochure and visuals will be added here once they are approved.',
     'videos_title' => 'Videos',
     'youtube_link' => 'Watch on YouTube',
     'videos_soon' => 'Project videos will be published here and on the official RE-MIND YouTube channel once it is available.',
     'contact_title' => 'Press and media contact',
     'contact_text' => 'For interviews, materials or any media request, please write to',
-    'onepagers_title' => 'Project one-pagers',
+    'download' => 'Download',
+    'items' => [
+        'one-pager-1' => ['title' => 'One Pager v1', 'description' => 'A one-page overview of the RE-MIND project (version 1).'],
+        'one-pager-2' => ['title' => 'One Pager v2', 'description' => 'A one-page overview of the RE-MIND project (version 2).'],
+    ],
 ];

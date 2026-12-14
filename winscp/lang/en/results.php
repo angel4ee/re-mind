@@ -11,7 +11,7 @@ innovative set of tools, methodologies, and resources that enable museums across
     'blueprint_status' => 'Completed',
     'items' => [
         'blueprint' => [
-            'title' => 'Mindful Museum Blueprint',
+            'title' => 'D2.2 Mindful Museum educational and outreach model: Blueprint for the Mindful Museum',
             'body' => 'Completed. The Blueprint sets out the conceptual and practical foundation of the RE-MIND approach, drawing on research, policy analysis, existing museum practice and stakeholder needs. It is the starting point for the full Mindful Museum Model, which will be developed and validated later in the project.',
         ],
         'model' => [

@@ -8,7 +8,7 @@
     $localePdf = 'documents/mindful-museum-blueprint-'.app()->getLocale().'.pdf';
     $downloadUrl = file_exists(public_path($localePdf)) ? '/'.$localePdf : config('blueprint.download_url');
     $graphicsDir = 'images/blueprint/'.app()->getLocale();
-    $graphics = collect(glob(public_path($graphicsDir.'/*.{png,jpg,jpeg,webp}'), GLOB_BRACE) ?: [])->sort()->values();
+    $graphics = collect(glob(public_path($graphicsDir.'/figure-*.{png,jpg,jpeg,webp}'), GLOB_BRACE) ?: [])->sort()->values();
 @endphp
 <section class="mx-auto max-w-4xl px-6 py-16 sm:py-24 md:py-32">
     <h1 class="text-2xl sm:text-3xl md:text-4xl font-medium mb-4">{{ __('blueprint.title') }}</h1>
@@ -68,8 +68,8 @@
             @foreach ($graphics as $graphic)
                 @php
                     $url = asset($graphicsDir.'/'.rawurlencode(basename($graphic)));
-                    preg_match('/^(figure|module-card)-(\d+)$/', pathinfo($graphic, PATHINFO_FILENAME), $m);
-                    $caption = $m ? __('blueprint.'.str_replace('-', '_', $m[1])).' '.$m[2] : pathinfo($graphic, PATHINFO_FILENAME);
+                    preg_match('/^figure-(\d+)$/', pathinfo($graphic, PATHINFO_FILENAME), $m);
+                    $titles = __('blueprint.figure_titles'); $caption = $m ? ((is_array($titles) ? ($titles[(int) $m[1]] ?? null) : null) ?? __('blueprint.figure').' '.$m[1]) : pathinfo($graphic, PATHINFO_FILENAME);
                 @endphp
                 <figure class="border border-gray-200 p-3">
                     <a href="{{ $url }}" target="_blank" rel="noopener"><img src="{{ $url }}" alt="{{ __('blueprint.title') }} – {{ $caption }}" loading="lazy" class="w-full h-auto"></a>

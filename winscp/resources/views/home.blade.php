@@ -21,7 +21,11 @@
     <p class="flex items-center justify-start gap-2 text-sm uppercase text-custom-orange"><img src="{{ asset('images/lineOrange.png') }}" class="w-4 h-px shrink-0" alt="">{{ __('home.about_eyebrow') }}</p>
     <h1 class="text-3xl sm:text-4xl font-medium mt-6 mb-6 min-[950px]:mt-10 min-[950px]:mb-10">{{ __('home.about_title') }}</h1>
     <p class="mb-6 min-[950px]:mb-10">{{ __('home.about_paragraph_1') }}</p>
-    <p class="mb-10 min-[950px]:mb-20">{{ __('home.about_paragraph_2') }}</p>
+    <dl class="mb-10 min-[950px]:mb-20 space-y-2">
+        @foreach (['programme', 'duration', 'funding'] as $fact)
+            <div><dt class="inline font-bold">{{ __('home.fact_'.$fact.'_label') }}:</dt> <dd class="inline">{{ __('home.fact_'.$fact.'_value') }}</dd></div>
+        @endforeach
+    </dl>
     <div>
         <a href="{{ route('about') }}" class="bg-custom-orange text-black hover:bg-orange-300 transition-colors rounded-none px-5 py-3 flex items-center gap-2 text-[13px] whitespace-nowrap w-fit">{{ __('home.learn_more_button') }}<span>&rarr;</span></a>
     </div>
@@ -80,7 +84,7 @@
 </section>
 <section class="mb-20">
     <div class="mx-auto max-w-7xl px-6">
-        <h2 class="text-3xl sm:text-4xl md:text-5xl font-medium text-black">{{ __('home.mediakit_title') }}</h2>
+        <h1 class="text-3xl sm:text-4xl md:text-6xl font-medium text-black">{{ __('home.mediakit_title') }}</h1>
         <p class="mt-6 max-w-md text-sm text-gray-600">{{ __('home.mediakit_text') }}</p>
         <a href="{{ route('media-kit') }}" class="mt-6 bg-custom-orange text-black hover:bg-orange-300 transition-colors rounded-none px-5 sm:px-7 py-3 inline-flex items-center gap-2 text-[13px] whitespace-nowrap">{{ __('home.mediakit_button') }}<span>&rarr;</span></a>
     </div>

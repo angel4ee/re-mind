@@ -49,7 +49,12 @@ return [
     'download' => 'DOWNLOAD THE DOCUMENT',
     'status' => 'Completed – the full Mindful Museum Model will be validated later in the project',
     'figure' => 'Figure',
-    'module_card' => 'Module card',
+    'figure_titles' => [
+        1 => 'Core Principles of the Mindful Museum Model',
+        2 => 'The Mindful Museum Model: Components and Architecture',
+        5 => 'Five Training Modules: The Mindful Museum Capacity-Building Programme',
+        6 => 'RE-MIND Project Structure: Work Packages and Tasks',
+    ],
     'download_image' => 'Download full resolution',
     'headings' => [
         'overview' => 'Overview',

@@ -8,8 +8,7 @@ return [
 
     'about_eyebrow' => 'ABOUT',
     'about_title' => 'THE PROJECT',
-    'about_paragraph_1' => "RE-MIND is a Creative Europe Cooperation Project dedicated to reimagining the role of museums in today's digitally connected world. As cultural institutions increasingly embrace technology, visitors often experience digital fatigue, sensory overload, and a growing sense of disconnection. RE-MIND responds to these challenges by promoting mindfulness, wellbeing, and meaningful engagement within museum environments. The project seeks to transform museums into welcoming spaces where visitors can slow down, connect with culture more deeply, and enjoy enriching experiences that support both emotional wellbeing and lifelong learning.",
-    'about_paragraph_2' => 'Through collaboration between partners from North Macedonia, Serbia, Italy, Croatia, Poland, Slovenia, and Bosnia and Herzegovina, RE-MIND develops innovative approaches to intergenerational audience engagement. The project brings together museum professionals, educators, children, young people, and older adults to co-create a new Mindful Museum model that fosters inclusion, empathy, curiosity, and connection. By providing training, practical tools, workshops, and a sustainable network of participating institutions, RE-MIND aims to help museums become more accessible, supportive, and relevant for diverse audiences across Europe. The project has a duration of three years, commencing on 1 March 2026 and concluding on 28 February 2029. The total EU grant awarded for the project amounts to EUR 781,743.28.',
+    'about_paragraph_1' => 'RE-MIND is transforming museums into inclusive, emotionally supportive, and digitally balanced spaces. The project empowers museum professionals with capacity-building training, practical toolkits, multimedia resources, a Smart Learning Ecosystem, and micro-credentials. By applying the Mindful Museum model, it helps cultural institutions create meaningful, accessible experiences for diverse audiences, including children, youth, and older adults—backed by 11 partners across seven European countries.',
     'learn_more_button' => 'LEARN MORE',
 
     'touch_eyebrow' => 'GET IN TOUCH',
@@ -23,13 +22,16 @@ return [
     'newsletter_email_label' => 'E-mail Address',
     'newsletter_subscribe_button' => 'SUBSCRIBE',
     'mediakit_title' => 'CHECK OUR MEDIA KIT',
-    'mediakit_text' => 'With downloading our media kit, you can find all the approved logo versions and both versions of our One Pager Document.',
+    'mediakit_text' => 'Download the approved RE-MIND logos and one pagers, and find our press and media contact.',
     'mediakit_button' => 'DOWNLOAD MEDIA KIT',
 
     'about_short' => 'RE-MIND helps museum professionals, educators and cultural organisations make museums calmer, more inclusive and digitally balanced places, using mindfulness, calm technology and intergenerational engagement.',
     'fact_programme_label' => 'Funding programme',
     'fact_duration_label' => 'Duration',
-    'fact_funding_label' => 'EU contribution',
+    'fact_funding_label' => 'EU grant',
+    'fact_programme_value' => 'Creative Europe',
+    'fact_duration_value' => 'March 2026–February 2029',
+    'fact_funding_value' => '€781,743.28',
     'blueprint_eyebrow' => 'FIRST RESULT',
     'blueprint_title' => 'The Mindful Museum Blueprint is ready',
     'blueprint_text' => 'The conceptual and practical foundation of the RE-MIND approach: three dimensions, core principles and five training modules for museum professionals.',
