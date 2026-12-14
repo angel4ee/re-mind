@@ -8,7 +8,7 @@ return [
     'back_to_news' => 'Nazaj na Novice',
     'back_to_events' => 'Nazaj na Dogodke',
     'back_to_blogs' => 'Nazaj na Blog',
-    'no_news' => 'Trenutno ni novic. Kmalu spet preverite.',
+    'no_news' => 'Še ni novic. Kmalu znova preverite.',
     'no_events' => 'Trenutno ni dogodkov. Kmalu spet preverite.',
     'no_news_events' => 'Trenutno ni novic in dogodkov. Kmalu spet preverite.',
     'no_blogs' => 'Trenutno ni blog objav. Kmalu spet preverite.',

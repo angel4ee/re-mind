@@ -1,73 +1,73 @@
 <?php
 
 return [
-    'title' => 'Deklaracja dostępności',
+    'title' => 'Oświadczenie dotyczące dostępności',
     'last_updated' => 'Ostatnia aktualizacja: 14 października 2026',
     'intro' => '',
 
     'sections' => [
         'commitment' => [
-            'title' => '1. Nasze zobowiązanie do dostępności',
+            'title' => '1. Nasze zaangażowanie na rzecz dostępności',
             'blocks' => [
-                'Projekt RE-MIND dokłada starań, aby jego strona internetowa była dostępna i inkluzywna dla wszystkich odwiedzających, niezależnie od wieku, sprawności, niepełnosprawności czy doświadczenia technologicznego.',
-                'Dostępność jest kluczowa dla misji projektu, jaką jest promowanie uważności (mindfulness), dobrostanu cyfrowego i znaczącego zaangażowania międzypokoleniowego w muzeach i przestrzeniach kultury.',
-                'Dążymy do stworzenia środowiska online, w którym każdy może jak najłatwiej i najwygodniej uzyskać informacje, poznawać działania projektu i korzystać z zasobów edukacyjnych.',
+                'Projekt RE-MIND dąży do tego, by jego strona internetowa była dostępna i przyjazna dla wszystkich odwiedzających, niezależnie od wieku, sprawności, niepełnosprawności czy doświadczenia w korzystaniu z technologii.',
+                'Dostępność ma kluczowe znaczenie dla misji projektu, polegającej na promowaniu uważności, cyfrowego dobrostanu oraz znaczącego zaangażowania międzypokoleniowego w muzeach i przestrzeniach kulturalnych.',
+                'Naszym celem jest stworzenie środowiska internetowego, w którym każdy będzie mógł uzyskać dostęp do informacji, zapoznać się z działaniami projektu oraz korzystać z zasobów edukacyjnych w sposób jak najłatwiejszy i jak najbardziej komfortowy.',
             ],
         ],
         'standards' => [
             'title' => '2. Standardy dostępności',
             'blocks' => [
-                'Strona internetowa RE-MIND dąży do zgodności z wytycznymi Web Content Accessibility Guidelines (WCAG) 2.2, poziom AA, opracowanymi przez World Wide Web Consortium (W3C).',
-                'Wytyczne te zawierają uznawane międzynarodowo zalecenia dotyczące zwiększania dostępności treści cyfrowych dla osób z niepełnosprawnościami wzroku, słuchu, ruchu, poznawczymi i innymi.',
-                'Formalny poziom zgodności strony nie został jeszcze określony w drodze kompleksowej oceny dostępności.',
+                'Strona internetowa RE-MIND dąży do przestrzegania Wytycznych dotyczących dostępności treści internetowych (WCAG) 2.2, poziom AA, opracowanych przez Konsorcjum World Wide Web (W3C).',
+                'Wytyczne te zawierają uznane na całym świecie zalecenia dotyczące zwiększania dostępności treści cyfrowych dla osób z niepełnosprawnościami wzrokowymi, słuchowymi, fizycznymi, poznawczymi i innymi.',
+                'Formalny poziom zgodności strony internetowej nie został jeszcze ustalony w drodze kompleksowej oceny dostępności.',
             ],
         ],
         'features' => [
-            'title' => '3. Funkcje dostępności i priorytety',
+            'title' => '3. Funkcje ułatwień dostępu i priorytety',
             'blocks' => [
-                'Podczas tworzenia i utrzymywania strony internetowej RE-MIND staramy się zapewnić:',
+                'Tworząc i utrzymując stronę internetową RE-MIND, dążymy do zapewnienia:',
                 [
-                    'Jasne i zrozumiałe treści: informacje przedstawiane prostym językiem, ze znaczącymi nagłówkami i spójną strukturą.',
-                    'Czytelny tekst: odpowiednie rozmiary czcionek, odstępy i kontrast kolorów, ułatwiające komfortowe czytanie.',
-                    'Dostępność z poziomu klawiatury: nawigację i elementy interaktywne, które można obsługiwać bez wyłącznego użycia myszy.',
-                    'Zgodność z technologiami asystującymi: treści zorganizowane tak, aby wspierać czytniki ekranu i inne narzędzia dostępności.',
-                    'Responsywny projekt: treści dostosowujące się do różnych rozmiarów ekranu, w tym telefonów, tabletów i komputerów stacjonarnych.',
-                    'Tekst alternatywny i dostępność multimediów: opisy istotnych obrazów oraz dostępne alternatywy dla treści wideo lub audio, w stosownych przypadkach.',
-                    'Dostęp wielojęzyczny: informacje udostępniane w kilku językach projektu, aby wspierać udział zróżnicowanych odbiorców europejskich.',
+                    'Przejrzystej i zrozumiałej treści: informacji przedstawionych prostym językiem, z trafnymi nagłówkami i spójną strukturą.',
+                    'Czytelności tekstu: odpowiednich rozmiarów czcionek, odstępów i kontrastu kolorów, zapewniających komfort czytania.',
+                    'Dostępności za pomocą klawiatury: nawigacji i elementów interaktywnych, z których można korzystać bez konieczności polegania wyłącznie na myszce.',
+                    'Kompatybilności z technologiami wspomagającymi: treści strony internetowej zorganizowanej w sposób umożliwiający obsługę przez czytniki ekranu i innych narzędzi ułatwiających dostęp.',
+                    'Projektowania responsywnego: treści dostosowujących się do różnych rozmiarów ekranów, w tym telefonów komórkowych, tabletów i komputerów stacjonarnych.',
+                    'Tekstu alternatywnego i dostępności multimediów: opisów obrazów o znaczeniu merytorycznym oraz dostępnych alternatyw dla treści wideo lub audio, tam gdzie ma to zastosowanie.',
+                    'Dostępności wielojęzycznej: informacji udostępnianych w kilku językach projektu, aby wspierać udział różnorodnych europejskich odbiorców.',
                 ],
-                'Są to zasady dostępności, którymi kierujemy się przy rozwoju i ulepszaniu strony internetowej.',
+                'Są to zasady dostępności, którymi kierujemy się podczas tworzenia i ulepszania strony internetowej.',
             ],
         ],
         'limitations' => [
-            'title' => '4. Znane ograniczenia i bieżące usprawnienia',
+            'title' => '4. Znane ograniczenia i bieżące ulepszenia',
             'blocks' => [
-                'Zdajemy sobie sprawę, że niektóre części strony mogą nie być jeszcze w pełni dostępne dla każdego odwiedzającego.',
-                'Potencjalne ograniczenia mogą obejmować treści podmiotów trzecich, osadzone multimedia, dokumenty do pobrania lub funkcje interaktywne, które nie w pełni wspierają niektóre technologie asystujące.',
-                'Zobowiązujemy się do przeglądu tych ograniczeń i poprawy dostępności w miarę rozwoju strony oraz pojawiania się nowych materiałów projektowych.',
-                'Tam, gdzie to możliwe, na prośbę zapewnimy alternatywne formaty lub pomoc.',
+                'Zdajemy sobie sprawę, że niektóre części strony internetowej mogą nie być jeszcze w pełni dostępne dla wszystkich odwiedzających.',
+                'Potencjalne ograniczenia mogą dotyczyć treści pochodzących od stron trzecich, osadzonych elementów multimedialnych, dokumentów do pobrania lub funkcji interaktywnych, które nie obsługują w pełni niektórych technologii wspomagających.',
+                'Zobowiązujemy się do analizowania tych ograniczeń i poprawiania dostępności w miarę rozwoju strony internetowej oraz pojawiania się nowych materiałów projektowych.',
+                'W miarę możliwości na żądanie zapewnimy alternatywne formaty lub pomoc.',
             ],
         ],
         'feedback' => [
-            'title' => '5. Opinie i pomoc',
+            'title' => '5. Informacje zwrotne i pomoc',
             'blocks' => [
-                'Z zadowoleniem przyjmujemy opinie odwiedzających, którzy napotkali bariery w dostępności lub mają sugestie dotyczące poprawy ich doświadczeń.',
-                'Jeśli masz trudności z dostępem do jakiejkolwiek części strony, skontaktuj się z zespołem projektu RE-MIND za pośrednictwem danych kontaktowych podanych na stronie internetowej.',
-                'Zgłaszając problem z dostępnością, warto podać adres strony, krótki opis problemu oraz, jeśli to istotne, używane urządzenie lub technologię asystującą.',
-                'Rozpatrzymy zgłoszenia dotyczące dostępności i dołożymy rozsądnych starań, aby zapewnić potrzebne informacje lub pomoc.',
+                'Z chęcią przyjmujemy informacje zwrotne od użytkowników, którzy napotykają przeszkody w dostępności lub mają sugestie dotyczące poprawy komfortu korzystania ze strony.',
+                'Jeśli napotkasz trudności w dostępie do jakiejkolwiek części strony internetowej, skontaktuj się z zespołem projektu RE-MIND, korzystając z danych kontaktowych podanych na stronie.',
+                'Zgłaszając problem z dostępnością, warto podać adres strony internetowej, krótki opis problemu oraz, jeśli to istotne, rodzaj używanego urządzenia lub technologii wspomagającej.',
+                'Rozpatrzymy zgłoszenia dotyczące dostępności i dołożymy wszelkich starań, aby zapewnić potrzebne informacje lub pomoc.',
             ],
         ],
         'improvement' => [
-            'title' => '6. Ciągłe doskonalenie',
+            'title' => '6. Ciągłe ulepszanie',
             'blocks' => [
                 'Dostępność jest procesem ciągłym.',
-                'W miarę jak projekt RE-MIND tworzy nowe materiały edukacyjne, zasoby cyfrowe i działania komunikacyjne, będziemy nadal dążyć do bardziej inkluzywnego i dostępnego doświadczenia online.',
+                'W miarę jak w ramach projektu RE-MIND powstają nowe materiały edukacyjne, zasoby cyfrowe i działania komunikacyjne, będziemy nadal dążyć do zapewnienia bardziej inkluzywnego i dostępnego środowiska internetowego.',
                 'Naszym celem jest, aby cyfrowa obecność projektu odzwierciedlała te same zasady uczestnictwa, dobrostanu, włączenia i znaczącego zaangażowania, którymi kieruje się model Mindful Museum.',
             ],
         ],
         'contact' => [
             'title' => '7. Kontakt',
             'blocks' => [
-                'W przypadku pytań dotyczących dostępności, opinii lub próśb o alternatywne formaty prosimy o kontakt z zespołem projektu RE-MIND za pośrednictwem danych kontaktowych dostępnych na stronie internetowej.',
+                'W przypadku pytań dotyczących dostępności, uwag lub próśb o udostępnienie treści w alternatywnych formatach prosimy o kontakt z zespołem projektu RE-MIND, korzystając z danych kontaktowych podanych na stronie internetowej.',
                 'Projekt RE-MIND',
                 'Numer projektu: 101255799',
                 'Strona internetowa: https://remind-project.com',

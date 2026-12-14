@@ -2,75 +2,75 @@
 
 return [
     're-mind-project-officially-launched' => [
-        'title' => 'Oficjalny start projektu RE-MIND: kształtujemy przyszłość uważnych doświadczeń muzealnych',
-        'category' => 'START PROJEKTU',
-        'date' => '16–17 kwietnia 2026',
-        'excerpt' => 'Z radością ogłaszamy oficjalny start projektu RE-MIND – Modelu budowania potencjału opartego na uważności (mindfulness) na rzecz dobrostanu cyfrowego i międzypokoleniowego zaangażowania odbiorców w muzeach.',
+        'title' => 'Oficjalne rozpoczęcie projektu RE-MIND: Kształtowanie przyszłości świadomych doświadczeń muzealnych',
+        'category' => 'ROZPOCZĘCIE PROJEKTU',
+        'date' => '16–17 kwietnia 2026 r.',
+        'excerpt' => 'Z radością ogłaszamy oficjalne rozpoczęcie projektu RE-MIND – modelu budowania kompetencji opartego na uważności, mającego na celu cyfrowe dobre samopoczucie oraz międzypokoleniowe zaangażowanie odbiorców w muzeach.',
         'body' => <<<'HTML'
-<p>Z radością ogłaszamy oficjalny start projektu RE-MIND – Modelu budowania potencjału opartego na uważności (mindfulness) na rzecz dobrostanu cyfrowego i międzypokoleniowego zaangażowania odbiorców w muzeach.</p>
-<p>Projekt oficjalnie rozpoczął się spotkaniem inauguracyjnym, które odbyło się w Rzymie we Włoszech w dniach 16–17 kwietnia i zgromadziło przedstawicieli 11 organizacji partnerskich z Włoch, Serbii, Słowenii, Chorwacji, Macedonii Północnej, Bośni i Hercegowiny oraz Polski. Spotkanie zainaugurowało europejską inicjatywę współpracy, której celem jest nowe spojrzenie na to, jak muzea angażują odbiorców w coraz bardziej cyfrowym świecie.</p>
-<p>Podczas dwudniowego spotkania partnerzy projektu omówili wizję, cele, planowane działania, oczekiwane rezultaty i harmonogram realizacji projektu. Konsorcjum określiło również role i zakres odpowiedzialności poszczególnych partnerów oraz wyznaczyło pierwsze kroki prowadzące do skutecznej realizacji projektu.</p>
-<p>RE-MIND ma na celu opracowanie innowacyjnego modelu „Mindful Museum” (Uważne Muzeum), który łączy praktyki uważności, spokojną technologię (calm technology) i międzypokoleniowe współtworzenie, aby wzmacniać dobrostan cyfrowy oraz sprzyjać bardziej znaczącym, inkluzywnym i angażującym doświadczeniom muzealnym. Wyposażając muzea w nowe metodologie i narzędzia, projekt dąży do wzmocnienia ich potencjału w zakresie docierania do zróżnicowanych odbiorców, a jednocześnie promuje zdrowsze i bardziej uważne korzystanie z technologii cyfrowych.</p>
-<p>W miarę postępów projektu partnerstwo będzie ściśle współpracować nad opracowaniem praktycznych zasobów, pilotażem innowacyjnych podejść i dzieleniem się wiedzą w całej Europie, przyczyniając się do powstania bardziej inkluzywnego, dostępnego i zrównoważonego cyfrowo sektora kultury.</p>
-<p>Cieszymy się na czekającą nas drogę i z niecierpliwością czekamy, by w nadchodzących miesiącach dzielić się postępami, osiągnięciami i wpływem projektu. Śledźcie nas, aby być na bieżąco, gdy RE-MIND zacznie kształtować przyszłość uważnych i angażujących doświadczeń muzealnych w całej Europie.</p>
+<p>Z wielką radością ogłaszamy oficjalne rozpoczęcie projektu RE-MIND – modelu budowania kompetencji opartego na uważności, mającego na celu poprawę cyfrowego dobrostanu oraz angażowanie odbiorców z różnych pokoleń w muzeach.</p>
+<p>Projekt oficjalnie rozpoczął się spotkaniem inauguracyjnym, które odbyło się w Rzymie we Włoszech w dniach 16–17 kwietnia i zgromadziło przedstawicieli 11 organizacji partnerskich z Włoch, Serbii, Słowenii, Chorwacji, Macedonii Północnej, Bośni i Hercegowiny oraz Polski. Spotkanie to zapoczątkowało wspólną europejską inicjatywę mającą na celu nowe podejście do sposobu, w jaki muzea nawiązują kontakt z odbiorcami w coraz bardziej cyfrowym świecie.</p>
+<p>W trakcie dwudniowego spotkania partnerzy projektu omówili wizję projektu, jego cele, planowane działania, oczekiwane wyniki oraz harmonogram realizacji. Konsorcjum określiło również role i obowiązki każdego z partnerów oraz ustaliło pierwsze kroki niezbędne do pomyślnej realizacji projektu.</p>
+<p>Projekt RE-MIND ma na celu opracowanie innowacyjnego modelu „Mindful Museum”, łączącego praktyki uważności, technologie sprzyjające wyciszeniu oraz międzypokoleniowe współtworzenie, aby poprawić cyfrowe samopoczucie oraz zapewnić bardziej znaczące, inkluzywne i angażujące doświadczenia muzealne. Wyposażając muzea w nowe metody i narzędzia, projekt dąży do wzmocnienia ich zdolności do nawiązywania kontaktu z różnorodnymi odbiorcami, promując jednocześnie zdrowsze i bardziej świadome interakcje z technologiami cyfrowymi.</p>
+<p>W miarę postępów projektu partnerzy będą ściśle współpracować w celu opracowania praktycznych materiałów, wdrożenia pilotażowych innowacyjnych rozwiązań oraz dzielenia się wiedzą w całej Europie, przyczyniając się tym samym do stworzenia sektora kultury bardziej sprzyjającego włączeniu społecznemu, dostępnego i zrównoważonego pod względem cyfrowym.</p>
+<p>Z niecierpliwością czekamy na tę podróż i z radością będziemy dzielić się postępami, osiągnięciami oraz wpływem projektu w nadchodzących miesiącach. Śledźcie aktualności, ponieważ RE-MIND zaczyna kształtować przyszłość świadomych i angażujących doświadczeń muzealnych w całej Europie.</p>
 HTML,
     ],
 
     'the-mindful-museum-in-practice' => [
-        'title' => 'Uważne Muzeum w praktyce',
+        'title' => '„Mindful Museum” w praktyce',
         'category' => 'WYDARZENIE PARTNERSKIE',
-        'date' => 'Lipiec 2026',
-        'excerpt' => 'Czym może stać się muzeum, gdy zaprosimy odwiedzających nie tylko do oglądania i uczenia się, ale także do zatrzymania się, refleksji, uczestnictwa i nawiązywania więzi?',
+        'date' => 'Lipiec 2026 r.',
+        'excerpt' => 'Czym może stać się muzeum, gdy zwiedzający są zachęcani nie tylko do oglądania i uczenia się, ale także do zatrzymania się, refleksji, uczestnictwa i nawiązywania kontaktów?',
         'body' => <<<'HTML'
-<p>Czym może stać się muzeum, gdy zaprosimy odwiedzających nie tylko do oglądania i uczenia się, ale także do zatrzymania się, refleksji, uczestnictwa i nawiązywania więzi?</p>
-<p>To pytanie leży u podstaw podejścia Mindful Museum RE-MIND. Model bada, jak muzea mogą stawać się bardziej inkluzywnymi, angażującymi i wspierającymi przestrzeniami, łącząc uważność, dobrostan cyfrowy i międzypokoleniowe zaangażowanie.</p>
-<p>Jeden z przykładów tego podejścia przedstawiono w Sarajewie, gdzie w lipcu 2026 roku projekt RE-MIND zaprezentowano w Galerii Narodowej Bośni i Hercegowiny. Wydarzenie zgromadziło pracowników muzeów, edukatorów, studentów, artystów, osoby pracujące w kulturze i turystyce oraz innych interesariuszy, aby wspólnie zbadać potencjał uważności w praktyce muzealnej.</p>
-<p>Ważną częścią dyskusji był teatr muzealny i jego potencjał w budowaniu bardziej aktywnych i znaczących relacji między odwiedzającymi a dziedzictwem kulturowym. Zamiast pozostawać biernymi obserwatorami, odwiedzający mogą stać się uczestnikami interpretowania zbiorów, tworzenia znaczeń i łączenia dziedzictwa z własnymi doświadczeniami.</p>
-<p>Szczególnie trafnym przykładem był program Youth Museum Theatre w Galerii Narodowej Bośni i Hercegowiny. Łącząc dzieła ze zbiorów muzeum ze współczesnymi tematami ważnymi dla młodych ludzi, uczestnicy przygotowali własne przedstawienia. Dzięki uczeniu się poprzez ciało, pracy z głosem oraz technikom oddechowym i koncentracji muzeum stało się przestrzenią osobistej refleksji, kreatywności, dialogu i wspólnej ekspresji.</p>
-<p>Ten przykład ilustruje ważną zasadę Uważnego Muzeum: uważność nie musi oznaczać siedzenia w ciszy ani medytowania w muzeum. Może wyrażać się także w tym, jak ludzie się poruszają, obserwują, interpretują, komunikują, tworzą i nawiązują relacje ze sobą.</p>
-<p>RE-MIND opiera się na dwóch uzupełniających się podejściach do uważności – medytacyjnym i społeczno-poznawczym. Razem zachęcają one do świadomej obecności i uwagi, a jednocześnie wspierają ciekawość, interpretację, refleksję i nadawanie znaczeń. Zasady te można włączać do edukacji muzealnej, angażowania odbiorców, działań outreachowych, doświadczeń zwiedzających i zrównoważonych cyfrowo interakcji.</p>
-<p>W trakcie projektu model Mindful Museum będzie dalej rozwijany, testowany i walidowany w różnych europejskich kontekstach muzealnych. Dzięki szkoleniom, eksperymentowaniu, działaniom międzypokoleniowym i wymianie wiedzy RE-MIND ma zapewnić pracownikom muzeów praktyczne podejścia do tworzenia doświadczeń bardziej refleksyjnych, partycypacyjnych, inkluzywnych i powiązanych z dobrostanem odbiorców.</p>
+<p>Czym może stać się muzeum, gdy zwiedzający są zachęcani nie tylko do oglądania i zdobywania wiedzy, ale także do zatrzymania się, refleksji, aktywnego udziału i nawiązywania więzi?</p>
+<p>To pytanie stanowi sedno podejścia „RE-MIND Mindful Museum”. Model ten bada, w jaki sposób muzea mogą stać się przestrzeniami bardziej inkluzywnymi, angażującymi i sprzyjającymi rozwojowi poprzez połączenie uważności, cyfrowego dobrostanu oraz współpracy międzypokoleniowej.</p>
+<p>Jeden z przykładów tego podejścia został zaprezentowany w Sarajewie, gdzie w lipcu 2026 roku w Narodowej Galerii Bośni i Hercegowiny odbyła się prezentacja projektu RE-MIND. Wydarzenie zgromadziło specjalistów z branży muzealnej, pedagogów, studentów, artystów, pracowników sektora kultury i turystyki oraz inne zainteresowane strony, aby wspólnie zbadać potencjał uważności w praktyce muzealnej.</p>
+<p>Głównym tematem dyskusji był teatr muzealny i jego potencjał w zakresie budowania bardziej aktywnych i znaczących relacji między zwiedzającymi a dziedzictwem kulturowym. Zwiedzający, zamiast pozostawać biernymi obserwatorami, mogą stać się uczestnikami procesu interpretacji zbiorów, nadawania im znaczenia oraz łączenia dziedzictwa z własnymi doświadczeniami.</p>
+<p>Szczególnie trafnym przykładem był program „Muzeum Młodzieży” w Narodowej Galerii Bośni i Hercegowiny. Łącząc dzieła sztuki z kolekcji muzeum z aktualnymi zagadnieniami ważnymi dla młodych ludzi, uczestnicy tworzyli własne przedstawienia. Dzięki nauce poprzez doświadczenie, ćwiczeniom głosowym, oddechowym oraz technikom koncentracji muzeum stało się przestrzenią osobistej refleksji, kreatywności, dialogu i zbiorowej ekspresji.</p>
+<p>Ten przykład ilustruje ważną zasadę „Mindful Museum”: uważność nie musi oznaczać siedzenia w ciszy ani medytacji w muzeum. Można ją również wyrazić poprzez sposób, w jaki ludzie poruszają się, obserwują, interpretują, komunikują się, tworzą i nawiązują relacje między sobą.</p>
+<p>Program RE-MIND opiera się na dwóch uzupełniających się podejściach do uważności — uważności medytacyjnej i społeczno-poznawczej. Razem sprzyjają one świadomej obecności i skupieniu, a jednocześnie wspierają ciekawość, interpretację, refleksję i nadawanie znaczenia. Zasady te można włączyć do edukacji muzealnej, angażowania odbiorców, działań popularyzatorskich, doświadczeń zwiedzających oraz interakcji opartych na równowadze cyfrowej.</p>
+<p>W trakcie realizacji projektu model „Mindful Museum” będzie dalej rozwijany, testowany i weryfikowany w różnych kontekstach muzealnych w Europie. Poprzez szkolenia, eksperymenty, działania międzypokoleniowe oraz wymianę wiedzy projekt RE-MIND ma na celu dostarczenie pracownikom muzeów praktycznych rozwiązań pozwalających tworzyć doświadczenia, które będą bardziej sprzyjające refleksji, oparte na uczestnictwie, integracyjne oraz powiązane z dobrym samopoczuciem odbiorców.</p>
 HTML,
     ],
 
     'seven-attitudes-of-mindfulness-in-the-museums' => [
-        'title' => 'Postawy uważności',
+        'title' => 'Postawy związane z uważnością',
         'category' => 'UWAŻNOŚĆ',
         'date' => 'RE-MIND',
-        'excerpt' => 'Jak długo patrzymy na obraz? W badaniu w Metropolitan Museum of Art Smith i Smith (2001) obserwowali 150 odwiedzających oglądających sześć obrazów. Mediana czasu oglądania wynosiła 17 sekund.',
+        'excerpt' => 'Ile czasu poświęcamy na oglądanie obrazu? W ramach badania przeprowadzonego w Metropolitan Museum of Art Smith i Smith (2001) obserwowali 150 zwiedzających oglądających sześć obrazów. Mediana czasu oglądania wyniosła 17 sekund.',
         'body' => <<<'HTML'
-<p>Jak długo patrzymy na obraz? W badaniu w Metropolitan Museum of Art Smith i Smith (2001) obserwowali 150 odwiedzających oglądających sześć obrazów. Mediana czasu oglądania wynosiła 17 sekund. Ten wynik dotyczy konkretnego badania, ale nasuwa pytanie przydatne przy każdej wizycie w muzeum: co moglibyśmy zauważyć, gdybyśmy zostali nieco dłużej?</p>
-<p>Uważność polega na świadomym kierowaniu uwagi na bieżące doświadczenie z otwartością wobec tego, co się pojawia (Kabat-Zinn, 1994). W książce Full Catastrophe Living Kabat-Zinn (2013) opisuje siedem postaw wspierających tę praktykę. Poniższe przykłady muzealne są naszym zastosowaniem tych postaw do spotkań ze sztuką.</p>
+<p>Ile czasu spędzamy przy obrazie? W badaniu przeprowadzonym w Metropolitan Museum of Art Smith i Smith (2001) obserwowali 150 zwiedzających oglądających sześć obrazów. Mediana czasu oglądania wyniosła 17 sekund. Wynik ten dotyczy konkretnego badania, ale rodzi przydatne pytanie dotyczące każdej wizyty w muzeum: co moglibyśmy dostrzec, gdybyśmy zostali nieco dłużej?</p>
+<p>Uważność polega na świadomym skupianiu się na obecnym doświadczeniu z otwartością na to, co się pojawia (Kabat-Zinn, 1994). W książce „Życie w obliczu katastrofy” Kabat-Zinn (2013) opisuje siedem postaw, które wspierają tę praktykę. Poniższe przykłady z muzeum stanowią nasze zastosowanie tych postaw podczas spotkań ze sztuką.</p>
 
-<h2>1. Brak oceniania</h2>
-<p>Zauważ pierwszą reakcję, nie pozwalając jej przesądzić o całym spotkaniu. Możesz pomyśleć: „Nie rozumiem sztuki współczesnej”. Dostrzeżenie tej myśli daje szansę, by spojrzeć ponownie. Jakie kolory przyciągają Twoją uwagę? Dokąd prowadzi linia? Możesz zgłębiać dzieło, jednocześnie przyznając, że szczególnie Ci się nie podoba.</p>
+<h2>1. Nieocenianie</h2>
+<p>Zwróć uwagę na swoją pierwszą reakcję, nie pozwalając jednak, by zadecydowała ona o całym odbiorze dzieła. Być może złapiesz się na myśli: „Nie rozumiem sztuki współczesnej”. Uświadomienie sobie tej myśli daje ci szansę na ponowne przyjrzenie się dziełu. Jakie kolory przyciągają twoją uwagę? Dokąd prowadzi ta linia? Możesz zgłębiać dzieło, jednocześnie przyznając, że niekoniecznie ci się podoba.</p>
 
 <h2>2. Cierpliwość</h2>
-<p>Daj doświadczeniu czas na rozwój, nie oczekując natychmiastowego efektu. Obraz może z początku niewiele oferować, a potem zwrócić Twoją uwagę na pominięty szczegół. Pozostanie przy nim kilka minut daje taką możliwość. Nie istnieje idealny czas oglądania; zaproszenie polega na tym, by pozwolić spotkaniu rozwijać się w wygodnym tempie.</p>
+<p>Daj doświadczeniu czas na rozwinięcie się, nie oczekując natychmiastowego rezultatu. Obraz może na pierwszy rzut oka wydawać się mało interesujący, by potem zwrócić twoją uwagę na szczegół, który wcześniej przeoczyłeś. Pozostanie przy nim przez kilka minut daje taką możliwość. Nie ma idealnego czasu na oglądanie; chodzi o to, by pozwolić, by twoje spotkanie z dziełem rozwijało się w komfortowym tempie.</p>
 
 <h2>3. Umysł początkującego</h2>
-<p>Podchodź do tego, co znane, z ciekawością wystarczającą, by odkryć coś nieoczekiwanego. Nawet obraz znany z reprodukcji może wyglądać inaczej w galerii: zaskoczyć może jego skala, faktura czy relacja z sąsiednimi dziełami. Pracownicy muzeum mogą spróbować tego z obiektem, który mijają codziennie, pytając, czego przestali dostrzegać przez przyzwyczajenie.</p>
+<p>Podchodź do tego, co znane, z wystarczającą ciekawością, by odkryć coś nieoczekiwanego. Nawet obraz, który znasz z reprodukcji, może wyglądać inaczej w galerii: jego rozmiar, powierzchnia lub relacja z sąsiednimi dziełami mogą cię zaskoczyć. Pracownicy muzeum mogą spróbować tego z przedmiotem, obok którego przechodzą codziennie, zadając sobie pytanie, czego przestali dostrzegać z powodu zbytniej znajomości.</p>
 
 <h2>4. Zaufanie</h2>
-<p>Traktuj własne wrażenia i reakcje jako uprawniony punkt wyjścia. Zanim sięgniesz po wyjaśnienie, możesz zauważyć, gdzie zatrzymuje się Twój wzrok i czy dzieło daje Ci poczucie spokoju. Opisy i opinie ekspertów mogą pogłębiać zrozumienie. Zaufanie oznacza zrobienie miejsca na własną reakcję obok nich, bez zakładania, że musi być taka sama jak cudza.</p>
+<p>Traktuj własne odczucia i reakcje jako uzasadniony punkt wyjścia. Zanim zaczniesz szukać wyjaśnienia, zwróć uwagę na to, gdzie kieruje się twój wzrok i czy dzieło wywołuje w tobie poczucie spokoju. Etykiety i opinie ekspertów mogą pogłębić zrozumienie. Zaufanie oznacza pozostawienie miejsca na własną reakcję obok nich, bez zakładania, że musi ona pokrywać się z reakcją kogoś innego.</p>
 
-<h2>5. Niedążenie do celu</h2>
-<p>Zluzuj presję wywołania określonego uczucia lub olśnienia. Wizyta w muzeum może stać się kolejnym zadaniem, gdy czujesz obowiązek obejrzenia każdej sali, zrozumienia każdego dzieła lub wyjścia zrelaksowanym. Przez pewien czas pozwól sobie po prostu patrzeć. Twoja reakcja emocjonalna nie musi spełniać żadnego standardu, a zwykłego spotkania nie trzeba przekształcać w głębokie przeżycie.</p>
+<h2>5. Brak oczekiwań</h2>
+<p>Nie wywieraj na sobie presji, by wywołać określone uczucie lub dojść do jakiegoś wniosku. Wizyta w muzeum może stać się kolejnym obowiązkiem, gdy czujesz się zobowiązany do obejrzenia każdej sali, zrozumienia każdego dzieła lub wyjścia z muzeum w stanie relaksu. Przez chwilę pozwól sobie po prostu patrzeć. Twoja reakcja emocjonalna nie musi spełniać żadnych standardów, a zwykłe spotkanie nie musi zamieniać się w doświadczenie o głębokim znaczeniu.</p>
 
 <h2>6. Akceptacja</h2>
-<p>Przyjmij reakcję, którą masz, nawet jeśli różni się od tej, na którą liczyłeś(-aś). Dzieło może Cię zainteresować, znudzić lub poruszyć. Uświadomienie sobie tego może pomóc zdecydować, czy zostać, spojrzeć inaczej, czy iść dalej. Akceptacja nie wymaga aprobaty dla przesłania dzieła ani nie zobowiązuje do pozostawania w sytuacji, która budzi dyskomfort.</p>
+<p>Uświadom sobie swoją reakcję, nawet jeśli różni się ona od tego, na co liczyłeś. Dzieło może wzbudzić w tobie zainteresowanie, znudzenie lub niepokój. Uświadomienie sobie tego może pomóc ci zdecydować, czy zostać, spojrzeć na nie z innej perspektywy, czy też odejść. Akceptacja nie wymaga poparcia przesłania dzieła, ani nie zobowiązuje cię do pozostania w sytuacji, w której czujesz się niekomfortowo.</p>
 
-<h2>7. Puszczanie</h2>
-<p>Pozwól myślom i uczuciom się zmieniać, bez trzymania się ich i bez odpychania. Stojąc przed obrazem, możesz odpłynąć myślami do niedokończonego e-maila. Gdy to zauważysz, możesz wrócić do szczegółu dzieła. To samo dotyczy przyjemnej chwili: można ją docenić, nie oczekując, że reszta wizyty ją powtórzy.</p>
+<h2>7. Odpuszczanie</h2>
+<p>Pozwól myślom i uczuciom zmieniać się, nie trzymając się ich ani nie próbując ich na siłę odgonić. Stojąc przed obrazem, twój umysł może błądzić w kierunku niedokończonego e-maila. Gdy to zauważysz, możesz ponownie skupić się na jakimś szczególe dzieła. To samo dotyczy przyjemnej chwili: można ją docenić, nie oczekując, że reszta wizyty będzie jej powtórką.</p>
 
-<h2>Room to Breathe w Manchester Art Gallery</h2>
-<p>Room to Breathe to praktyczny przykład przestrzeni zaprojektowanej tak, by zachęcać do wolniejszego obcowania ze sztuką. Powstała przy udziale konsultantki ds. muzeów i dobrostanu Louise Thompson oraz starszej kuratorki Fiony Corridan; ma domowy charakter, z miejscami do siedzenia, ciemnymi ścianami i niewielkim wyborem obrazów. W ekspozycji opisanej przez Goldsmiths dzieła prezentowano bez opisów obok nich (Burakowski, 2025).</p>
-<p>Te decyzje można interpretować przez pryzmat postaw Kabat-Zinna. Miejsca do siedzenia mogą ułatwiać ćwiczenie cierpliwości, a mniejsza ekspozycja może zmniejszać presję obejrzenia wszystkiego. Pierwsze spotkanie bez opisu może zachęcać do osobistej obserwacji i świeżego spojrzenia. Te powiązania są naszą interpretacją, a nie dowodem, że przestrzeń zaprojektowano wokół wszystkich siedmiu postaw lub że testowano ją pod ich kątem. W innych muzeach interpretacja powinna pozostawać dostępna w formach odpowiadających potrzebom odwiedzających.</p>
-<p>Igdalova, Humphries i Chamberlain (2025) zbadali uważne oddychanie i projektowanie galerii w dwóch eksperymentach. W pierwszym, z udziałem 202 uczestników w Room to Breathe, krótki film o uważnym oddychaniu nie miał statystycznie istotnego wpływu na nastrój ani doświadczenie estetyczne. Drugi eksperyment w konwencjonalnej galerii umożliwił porównanie obu miejsc. Odwiedzający w Room to Breathe zgłaszali przyjemniejsze uczucia, niższe pobudzenie, większe zaangażowanie w cechy wizualne i dłuższy czas oglądania niż osoby w przestrzeni konwencjonalnej.</p>
-<p>Wyniki sugerują, że otoczeniu warto poświęcić uwagę przy planowaniu muzealnych działań opartych na uważnym oglądaniu. Nie wskazują, która cecha projektu wywołała różnice, ani nie dowodzą trwałej poprawy zdrowia psychicznego. Brak istotnego efektu dla tego konkretnego ćwiczenia oddechowego nie dowodzi też, że praktyki oddechowe są nieskuteczne w ogóle.</p>
+<h2>„Room to Breathe” w Manchester Art Gallery</h2>
+<p>„Room to Breathe” stanowi praktyczny przykład przestrzeni zaprojektowanej z myślą o zachęcaniu do spokojniejszego obcowania ze sztuką. Powstała ona w wyniku współpracy z Louise Thompson, konsultantką ds. muzeów i dobrego samopoczucia, oraz starszą kuratorką Fioną Corridan. Charakteryzuje się domową atmosferą, z miejscami do siedzenia, ciemnymi ścianami i niewielkim wyborem obrazów. W ekspozycji opisanej przez Goldsmiths dzieła sztuki były prezentowane bez przylegających do nich opisów (Burakowski, 2025).</p>
+<p>Wybory te można interpretować w świetle postaw sformułowanych przez Kabata-Zinna. Siedząca pozycja może ułatwić praktykowanie cierpliwości, natomiast mniejszy eksponat może zmniejszyć presję, by wszystko obejrzeć. Pierwsze spotkanie bez etykiety może zachęcić do osobistej obserwacji i spojrzenia z nowej perspektywy. Te powiązania są raczej naszą interpretacją, a nie dowodem na to, że przestrzeń została zaprojektowana w oparciu o wszystkie siedem postaw lub sprawdzona pod kątem ich zastosowania. W przypadku innych muzeów interpretacja powinna być nadal dostępna w formach odpowiadających potrzebom zwiedzających.</p>
+<p>Igdalova, Humphries i Chamberlain (2025) zbadali wpływ świadomego oddychania i aranżacji galerii w ramach dwóch eksperymentów. W pierwszym z nich, z udziałem 202 uczestników w przestrzeni „Room to Breathe”, krótki film przedstawiający świadome oddychanie nie wywarł statystycznie istotnego wpływu na nastrój ani wrażenia estetyczne. Drugi eksperyment, przeprowadzony w tradycyjnej galerii, umożliwił porównanie obu środowisk. Zwiedzający w przestrzeni „Room to Breathe” zgłaszali przyjemniejsze odczucia, niższy poziom pobudzenia, większe zaangażowanie w elementy wizualne oraz dłuższy czas oglądania niż osoby przebywające w konwencjonalnym otoczeniu.</p>
+<p>Wyniki badań sugerują, że przy planowaniu zajęć z zakresu świadomego oglądania muzea powinny zwrócić uwagę na otoczenie. Nie wskazują one jednak, który konkretny element aranżacji spowodował te różnice, ani nie wykazują trwałej poprawy zdrowia psychicznego. Brak istotnego efektu w przypadku tego konkretnego ćwiczenia oddechowego nie oznacza również, że praktyki oddechowe są ogólnie nieskuteczne.</p>
 
-<h2>Wypróbuj podczas następnej wizyty</h2>
-<p>Wybierz jedno dzieło i znajdź wygodne miejsce, by się zatrzymać. Jeśli Ci to odpowiada, poświęć kilka minut na oglądanie, zanim przeczytasz opis. Zauważ szczegół, swoją reakcję na niego i ewentualną chęć, by iść dalej. Gdy uwaga odpłynie, delikatnie wróć do dzieła. Czytaj dalej lub odejdź, gdy poczujesz, że jesteś gotów(-owa).</p>
+<h2>Wypróbuj to podczas następnej wizyty</h2>
+<p>Wybierz jedno dzieło i znajdź wygodne miejsce, w którym możesz się zatrzymać. Jeśli czujesz się na siłach, poświęć kilka minut na oglądanie dzieła, zanim przeczytasz opis. Zwróć uwagę na jakiś szczegół, swoją reakcję na niego oraz ewentualną chęć przejścia dalej. Gdy twoja uwaga zacznie błądzić, delikatnie wróć do dzieła. Czytaj dalej lub odejdź, gdy będziesz gotowy.</p>
 
 <h2>Źródła</h2>
 <ul>
@@ -84,24 +84,24 @@ HTML,
     ],
 
     're-mind-at-creative-europe-grant-holders-meeting-brussels' => [
-        'title' => 'RE-MIND na spotkaniu beneficjentów dotacji Creative Europe Cooperation w Brukseli',
+        'title' => 'RE-MIND na spotkaniu beneficjentów grantów w ramach programu „Kreatywna Europa” w Brukseli',
         'category' => 'WYDARZENIE PARTNERSKIE',
-        'date' => 'Czerwiec 2026',
-        'excerpt' => 'Dr Milica Solarević, koordynatorka projektu RE-MIND, uczestniczyła w spotkaniu beneficjentów dotacji Creative Europe Cooperation, które odbyło się w Brukseli w czerwcu 2026 roku. Wydarzenie zgromadziło profesjonalistów z sektora kultury, koordynatorów projektów i przedstawicieli organizacji kreatywnych z całej Europy, aby wymieniać doświadczenia, wzmacniać współpracę i dyskutować o przyszłości europejskich inicjatyw kulturalnych.',
+        'date' => 'Czerwiec 2026 r.',
+        'excerpt' => 'Dr Milica Solarević, koordynatorka projektu RE-MIND, wzięła udział w spotkaniu beneficjentów grantów w ramach programu „Kreatywna Europa: Współpraca”, które odbyło się w Brukseli w czerwcu 2026 r. Wydarzenie to zgromadziło przedstawicieli sektora kultury, koordynatorów projektów oraz przedstawicieli organizacji kreatywnych z całej Europy w celu wymiany doświadczeń, zacieśnienia współpracy oraz omówienia przyszłości europejskich inicjatyw kulturalnych.',
         'body' => <<<'HTML'
-<p>Dr Milica Solarević, koordynatorka projektu RE-MIND, uczestniczyła w spotkaniu beneficjentów dotacji Creative Europe Cooperation, które odbyło się w Brukseli w czerwcu 2026 roku. Wydarzenie zgromadziło profesjonalistów z sektora kultury, koordynatorów projektów i przedstawicieli organizacji kreatywnych z całej Europy, aby wymieniać doświadczenia, wzmacniać współpracę i dyskutować o przyszłości europejskich inicjatyw kulturalnych.</p>
-<p>Przez dwa dni uczestnicy brali udział w dyskusjach, działaniach opartych na wzajemnym uczeniu się i wymianie poglądów na temat polityk, prowadzonych w formule Open Space Technology, tematycznych sesjach klastrowych oraz w bezpośrednim dialogu z Europejską Agencją Wykonawczą ds. Edukacji i Kultury (EACEA).</p>
-<p>Spotkanie dało cenne możliwości zbadania wspólnych wyzwań i dzielenia się dobrymi praktykami dotyczącymi trwałości projektów, upowszechniania rezultatów, zarządzania partnerstwami oraz transgranicznej współpracy kulturalnej.</p>
-<p>Najważniejsze punkty spotkania:</p>
+<p>Dr Milica Solarević, koordynatorka projektu RE-MIND, wzięła udział w spotkaniu beneficjentów grantów w ramach programu „Kreatywna Europa: Współpraca”, które odbyło się w Brukseli w czerwcu 2026 r. Wydarzenie to zgromadziło przedstawicieli sektora kultury, koordynatorów projektów oraz przedstawicieli organizacji kreatywnych z całej Europy w celu wymiany doświadczeń, zacieśnienia współpracy oraz omówienia przyszłości europejskich inicjatyw kulturalnych.</p>
+<p>W ciągu dwóch dni uczestnicy brali udział w dyskusjach, zajęciach opartych na wzajemnym uczeniu się oraz wymianie poglądów na temat polityki, które odbywały się w ramach techniki „Open Space”, sesji tematycznych oraz bezpośredniego dialogu z Europejską Agencją Wykonawczą ds. Edukacji i Kultury (EACEA).</p>
+<p>Spotkanie stanowiło cenną okazję do omówienia wspólnych wyzwań oraz wymiany dobrych praktyk dotyczących trwałości projektów, upowszechniania wyników, zarządzania partnerstwami oraz transgranicznej współpracy kulturalnej.</p>
+<p>Do najważniejszych punktów spotkania należały:</p>
 <ul>
-<li>Mapowanie europejskiego ekosystemu kreatywnego i identyfikowanie powiązań między projektami współpracy Creative Europe.</li>
-<li>Wymiana doświadczeń i praktycznych podejść do trwałości, upowszechniania i zarządzania partnerstwami.</li>
-<li>Dyskusja o zmianach w politykach i priorytetach dla kolejnej generacji programu Creative Europe.</li>
-<li>Poszukiwanie możliwości nawiązywania kontaktów i współpracy z sieciami i platformami Creative Europe.</li>
+<li>Opracowanie mapy europejskiego ekosystemu kreatywnego oraz zidentyfikowanie powiązań między projektami współpracy w ramach programu „Kreatywna Europa”.</li>
+<li>Wymiana doświadczeń i praktycznych podejść w zakresie zrównoważonego rozwoju, upowszechniania wyników oraz zarządzania partnerstwami.</li>
+<li>Omówienie zmian w polityce oraz priorytetów dla kolejnej edycji programu „Kreatywna Europa”.</li>
+<li>Zbadanie możliwości nawiązywania kontaktów i współpracy z sieciami i platformami programu „Kreatywna Europa”.</li>
 </ul>
-<p>Dla RE-MIND udział w spotkaniu był okazją do nawiązania kontaktu z innymi inicjatywami europejskimi i wymiany perspektyw istotnych dla celów projektu. Dyskusje potwierdziły znaczenie rozwijania innowacyjnych, włączających i zrównoważonych podejść do uczestnictwa w kulturze i angażowania odbiorców.</p>
-<p>Doświadczenie to uwidoczniło również rolę kultury w budowaniu więzi ponad pokoleniami, dyscyplinami i granicami państw, co odpowiada zaangażowaniu RE-MIND w promowanie uważności, cyfrowego dobrostanu i zaangażowania międzypokoleniowego w muzeach.</p>
-<p>Dzięki dalszemu udziałowi w europejskich sieciach kulturalnych i inicjatywach wymiany wiedzy RE-MIND dąży do wzmacniania współpracy, wymiany dobrych praktyk i wspierania bardziej włączającego i połączonego europejskiego sektora kultury.</p>
+<p>W przypadku projektu RE-MIND udział w spotkaniu stanowił okazję do nawiązania kontaktów z innymi europejskimi inicjatywami oraz wymiany poglądów związanych z celami projektu. Dyskusje potwierdziły znaczenie opracowywania innowacyjnych, integracyjnych i zrównoważonych podejść do uczestnictwa w kulturze oraz angażowania odbiorców.</p>
+<p>Doświadczenie to podkreśliło również rolę kultury w budowaniu więzi międzypokoleniowych, między różnymi dyscyplinami oraz ponad granicami państwowymi, odzwierciedlając zaangażowanie projektu RE-MIND w promowanie uważności, cyfrowego dobrostanu oraz współpracy międzypokoleniowej w muzeach.</p>
+<p>Poprzez stały udział w europejskich sieciach kulturalnych i inicjatywach służących wymianie wiedzy projekt RE-MIND dąży do zacieśnienia współpracy, wymiany dobrych praktyk oraz przyczynienia się do tworzenia bardziej inkluzywnego i zintegrowanego europejskiego sektora kultury.</p>
 HTML,
     ],
 ];

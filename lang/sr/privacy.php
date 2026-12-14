@@ -3,68 +3,68 @@
 return [
     'title' => 'Politika privatnosti',
     'last_updated' => 'Poslednje ažuriranje: 14. oktobar 2026.',
-    'intro' => 'Projekat RE-MIND posvećen je zaštiti vaše privatnosti i obradi ličnih podataka u skladu sa Opštom uredbom o zaštiti podataka (EU) 2016/679 (GDPR).',
+    'intro' => 'Projekat RE-MIND posvećen je zaštiti vaše privatnosti i obradi podataka o ličnosti u skladu sa Opštom uredbom o zaštiti podataka (EU) 2016/679 (GDPR).',
 
     'sections' => [
         'data_we_collect' => [
             'title' => '1. Podaci koje prikupljamo',
             'blocks' => [
-                'Vebsajt RE-MIND ne prikuplja automatski lične podatke.',
-                'Vašu imejl adresu prikupljamo samo ako je dobrovoljno dostavite putem kontakt forme na vebsajtu, prijavite se na RE-MIND newsletter ili nas direktno kontaktirate putem imejla. Za prijave na newsletter čuvamo i jezik stranice vebsajta sa koje ste se prijavili, kao i datum prijave ili odjave.',
+                'Veb-sajt projekta RE-MIND ne prikuplja automatski podatke o ličnosti.',
+                'Vašu adresu e-pošte prikupljamo samo ako je dobrovoljno dostavite putem kontakt-obrasca na veb-sajtu, ako se prijavite na bilten projekta RE-MIND ili ako nas direktno kontaktirate e-poštom. Pri prijavi na bilten beležimo i podatak o jeziku stranice sa koje ste se prijavili, kao i datum prijave ili odjave.',
             ],
         ],
         'purpose' => [
             'title' => '2. Svrha obrade',
             'blocks' => [
-                'Vaša imejl adresa obrađuje se isključivo u sledeće svrhe:',
+                'Vaša adresa e-pošte obrađuje se isključivo u sledeće svrhe:',
                 [
-                    'kako bismo odgovorili na vaše pitanje ili zahtev;',
-                    'kako bismo vam poslali RE-MIND newsletter, ako ste se na njega prijavili;',
-                    'kako bismo komunicirali sa vama o projektu RE-MIND, kada je to prikladno.',
+                    'da bismo odgovorili na vaše pitanje ili zahtev;',
+                    'da bismo vam slali bilten projekta RE-MIND, ako ste se na njega prijavili;',
+                    'da bismo komunicirali sa vama o projektu RE-MIND, kada je to primereno.',
                 ],
-                'Pretplatnici na newsletter mogu se odjaviti u bilo kom trenutku putem linka u svakom broju ili pisanjem na hello@remind-project.com. Vaši lični podaci neće se koristiti u reklamne svrhe, niti će biti deljeni sa trećim stranama bez vašeg pristanka, osim ako to zakon zahteva.',
+                'Pretplatnici na bilten mogu se odjaviti u bilo kom trenutku putem veze koja se nalazi u svakom broju ili pisanjem na hello@remind-project.com. Vaši podaci o ličnosti neće se koristiti u reklamne svrhe niti će se dostavljati trećim licima bez vašeg pristanka, osim ako to zakon ne nalaže.',
             ],
         ],
         'legal_basis' => [
-            'title' => '3. Pravni osnov za obradu',
+            'title' => '3. Pravni osnov obrade',
             'blocks' => [
-                'Vaši lični podaci obrađuju se na osnovu vašeg pristanka, datog dobrovoljnim dostavljanjem vaše imejl adrese putem kontakt forme na vebsajtu ili forme za prijavu na newsletter.',
+                'Vaši podaci o ličnosti obrađuju se na osnovu vašeg pristanka, datog dobrovoljnim dostavljanjem adrese e-pošte putem kontakt-obrasca na veb-sajtu ili obrasca za prijavu na bilten.',
             ],
         ],
         'retention' => [
-            'title' => '4. Čuvanje i period zadržavanja podataka',
+            'title' => '4. Čuvanje i rok čuvanja podataka',
             'blocks' => [
-                'Vaša imejl adresa se bezbedno čuva i dostupna je samo ovlašćenim članovima konzorcijuma projekta RE-MIND odgovornim za komunikaciju putem vebsajta.',
-                'Lični podaci će se čuvati samo onoliko dugo koliko je neophodno da se odgovori na vaš zahtev ili ispuni svrha za koju su prikupljeni. Nakon što ta svrha bude ispunjena, podaci će biti bezbedno obrisani, osim ako je duži period zadržavanja propisan zakonom.',
+                'Vaša adresa e-pošte čuva se na bezbedan način i dostupna je samo ovlašćenim članovima konzorcijuma projekta RE-MIND odgovornim za komunikaciju putem veb-sajta.',
+                'Podaci o ličnosti čuvaće se samo onoliko dugo koliko je potrebno da se odgovori na vaš zahtev ili ispuni svrha zbog koje su prikupljeni. Kada se ta svrha ispuni, podaci će biti bezbedno izbrisani, osim ako zakon ne nalaže duži rok čuvanja.',
             ],
         ],
         'controller' => [
-            'title' => '5. Kontrolor podataka',
+            'title' => '5. Rukovalac podacima',
             'blocks' => [
-                'Vebsajtom projekta RE-MIND upravlja Brainster CBC Collective DOO Skopje, partner odgovoran za komunikaciju i diseminaciju u okviru projekta RE-MIND, u ime konzorcijuma projekta.',
-                'Za sva pitanja vezana za obradu vaših ličnih podataka, molimo kontaktirajte nas na: hello@remind-project.com',
+                'Veb-sajtom projekta RE-MIND upravlja Brainster CBC Collective DOO Skopje, partner odgovoran za komunikaciju i diseminaciju u okviru projekta RE-MIND, u ime konzorcijuma projekta.',
+                'Za sva pitanja u vezi sa obradom vaših podataka o ličnosti pišite nam na adresu: hello@remind-project.com',
             ],
         ],
         'your_rights' => [
             'title' => '6. Vaša prava',
             'blocks' => [
-                'U skladu sa GDPR-om, imate pravo na:',
+                'U skladu sa GDPR-om, imate pravo da:',
                 [
-                    'pristup vašim ličnim podacima;',
-                    'ispravku netačnih ili nepotpunih podataka;',
-                    'brisanje vaših ličnih podataka ("pravo na zaborav");',
-                    'ograničenje obrade vaših podataka;',
-                    'prigovor na obradu vaših ličnih podataka, gde je to primenjivo;',
-                    'povlačenje vašeg pristanka u bilo kom trenutku, bez uticaja na zakonitost obrade izvršene pre povlačenja pristanka;',
-                    'podnošenje pritužbe nadležnom telu za zaštitu podataka.',
+                    'zatražite pristup svojim podacima o ličnosti;',
+                    'zatražite ispravku netačnih ili nepotpunih podataka;',
+                    'zatražite brisanje svojih podataka o ličnosti („pravo na zaborav“);',
+                    'zatražite ograničenje obrade svojih podataka;',
+                    'uložite prigovor na obradu svojih podataka o ličnosti, kada je to primenljivo;',
+                    'povučete svoj pristanak u bilo kom trenutku, što ne utiče na zakonitost obrade sprovedene pre povlačenja pristanka;',
+                    'podnesete pritužbu nadležnom organu za zaštitu podataka o ličnosti.',
                 ],
-                'Za ostvarivanje bilo kog od ovih prava, molimo kontaktirajte nas na gore navedenu imejl adresu.',
+                'Da biste ostvarili bilo koje od ovih prava, pišite nam na navedenu adresu e-pošte.',
             ],
         ],
         'security' => [
             'title' => '7. Bezbednost podataka',
             'blocks' => [
-                'Primenjuju se odgovarajuće tehničke i organizacione mere radi zaštite vaših ličnih podataka od neovlašćenog pristupa, otkrivanja, izmene ili uništenja.',
+                'Primenjuju se odgovarajuće tehničke i organizacione mere radi zaštite vaših podataka o ličnosti od neovlašćenog pristupa, otkrivanja, izmene ili uništenja.',
             ],
         ],
         'changes' => [

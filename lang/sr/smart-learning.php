@@ -1,15 +1,15 @@
 <?php
 
 return [
-    'title' => 'SMART LEARNING ECOSYSTEM',
+    'title' => 'PAMETNI EKOSISTEM UČENJA',
     'welcome' => 'O PLATFORMI',
     'paragraphs' => [
-        'RE-MIND Smart Learning Ecosystem je digitalno okruženje za učenje osmišljeno da ojača veštine i kapacitete muzejskih profesionalaca u oblastima angažmana u duhu mindfulness, digitalne dobrobiti i razvoja međugeneracijske publike.',
-        'Ekosistem će pružati besplatne, personalizovane i dostupne mogućnosti učenja putem interaktivne onlajn platforme. Objediniće pet modula za učenje sopstvenim tempom, multimedijalne resurse, interaktivne aktivnosti, procene znanja i praćenje napretka, stvarajući fleksibilno iskustvo učenja koje može da odgovori na različite profesionalne uloge i individualne potrebe. Platforma će uključivati video snimke, audio vodiče, kvizove, simulacije i druge interaktivne elemente, sa pristupačnošću i višejezičnošću u svojoj osnovi.',
-        'Program učenja obuhvata ključne oblasti pristupa Mindful Museum, uključujući osnovne principe Mindful Museum, mindfulness tehnike u edukativnim programima, digitalno uravnotežena iskustva posetilaca, komunikaciju u duhu mindfulness sa raznolikom publikom i liderstvo za inovacije u duhu mindfulness u muzejima.',
-        'Središnja odlika Ekosistema je okvir mikro-kvalifikacija i institucionalne potvrde. Muzejski profesionalci koji uspešno završe obuku moći će da steknu mikro-kvalifikacije i individualne značke, dok organizacije koje uspešno integrišu prakse RE-MIND u svoje poslovanje i razvoj osoblja mogu dobiti institucionalno priznanje kroz oznaku Mindful Museum.',
-        'Kroz ovu kombinaciju učenja, procene, priznavanja i institucionalne potvrde, RE-MIND Smart Learning Ecosystem teži da nove profesionalne kompetencije učini prenosivim, prepoznatljivim i primenljivim u stvarnom muzejskom okruženju.',
+        'Pametni ekosistem učenja projekta RE-MIND čini digitalno okruženje za učenje osmišljeno da unapredi znanja i veštine muzejskih stručnjaka u oblasti mindful angažovanja, digitalnog blagostanja i razvoja publike koji povezuje različite generacije.',
+        'Ekosistem će pružati besplatne, personalizovane i pristupačne mogućnosti za učenje putem interaktivne onlajn platforme. Objediniće pet modula za samostalno učenje sopstvenim tempom, multimedijalne resurse, interaktivne aktivnosti, provere znanja i praćenje napretka, omogućavajući fleksibilno učenje prilagođeno različitim stručnim ulogama i individualnim potrebama polaznika. Platforma će uključivati video-zapise, audio-vodiče, kvizove, simulacije i druge interaktivne elemente, uz naglasak na pristupačnosti i korišćenju na više jezika.',
+        'Program učenja obuhvata ključne oblasti pristupa Mindful muzeja, uključujući osnovne principe Mindful muzeja, mindfulness tehnike u kreiranju obrazovnih programa, digitalno uravnotežene putanje posetilaca, mindful komunikaciju za raznovrsnu publiku i liderstvo za mindful inovacije u muzejima.',
+        'Centralna odlika Ekosistema jeste njegov okvir za mikrokredencijale i institucionalnu potvrdu. Muzejski stručnjaci koji uspešno završe obuku moći će da steknu mikrokredencijale i pojedinačne bedževe, dok organizacije koje uspešno primenjuju prakse projekta RE-MIND u svom radu i stručnom usavršavanju zaposlenih mogu dobiti institucionalno priznanje kroz oznaku „Mindful muzej“.',
+        'Kroz ovaj spoj učenja, procene, priznavanja i institucionalne potvrde, Pametni ekosistem učenja projekta RE-MIND ima za cilj da nove profesionalne kompetencije učini prenosivim, prepoznatljivim i primenljivim u muzejskoj praksi.',
     ],
-    'status' => 'U izradi: platforma još nije otvorena. Dodatne informacije biće objavljene ovde kako se budu završavali prvi moduli za učenje, a dugme za pristup pojaviće se čim platforma postane dostupna.',
+    'status' => 'U izradi: platforma još nije otvorena. Dodatne informacije biće objavljene ovde po završetku prvih modula za učenje, a dugme za pristup pojaviće se čim platforma bude dostupna.',
     'access_button' => 'Pristupite platformi',
 ];

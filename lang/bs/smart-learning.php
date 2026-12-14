@@ -1,15 +1,15 @@
 <?php
 
 return [
-    'title' => 'SMART LEARNING ECOSYSTEM',
+    'title' => 'PAMETNI EKOSISTEM ZA UČENJE',
     'welcome' => 'O PLATFORMI',
     'paragraphs' => [
-        'RE-MIND Smart Learning Ecosystem je digitalno okruženje za učenje osmišljeno da ojača vještine i kapacitete muzejskih profesionalaca u oblasti svjesnog uključivanja, digitalne dobrobiti i međugeneracijskog razvoja publike.',
-        'Ekosistem će putem interaktivne online platforme pružati besplatne, personalizovane i pristupačne mogućnosti učenja. Objediniće pet modula za učenje vlastitim tempom, multimedijalne resurse, interaktivne aktivnosti, procjene i praćenje napretka, stvarajući fleksibilno iskustvo učenja koje može odgovoriti različitim profesionalnim ulogama i individualnim potrebama. Platforma će uključivati video snimke, audio vodiče, kvizove, simulacije i druge interaktivne elemente, a pristupačnost i višejezičnost biće u njenom središtu.',
-        'Program učenja obuhvata ključne oblasti pristupa Mindful Museum, uključujući temeljne principe Mindful Museuma, tehnike svjesnosti u edukativnim programima, digitalno uravnotežena putovanja posjetilaca, svjesnu komunikaciju za raznoliku publiku i liderstvo za svjesne inovacije u muzejima.',
-        'Središnja karakteristika Ekosistema je okvir mikro-kvalifikacija i institucionalne potvrde. Muzejski profesionalci koji uspješno završe obuku moći će steći mikro-kvalifikacije i individualne značke, dok organizacije koje uspješno integrišu prakse RE-MIND-a u svoje poslovanje i razvoj osoblja mogu dobiti institucionalno priznanje kroz oznaku Mindful Museum.',
-        'Kroz ovu kombinaciju učenja, procjene, priznanja i institucionalne potvrde, RE-MIND Smart Learning Ecosystem nastoji nove profesionalne kompetencije učiniti prenosivim, prepoznatljivim i primjenjivim u stvarnim muzejskim kontekstima.',
+        'RE-MIND Pametni ekosistem za učenje digitalno je okruženje za učenje osmišljeno za jačanje vještina i kapaciteta muzejskih stručnjaka u oblastima svjesnog uključivanja, digitalne dobrobiti i razvoja međugeneracijske publike.',
+        'Ekosistem će pružati besplatne, personalizirane i pristupačne mogućnosti učenja putem interaktivne online platforme. Objedinit će pet modula za učenje vlastitim tempom, multimedijalne resurse, interaktivne aktivnosti, provjere znanja i praćenje napretka, stvarajući fleksibilno iskustvo učenja koje može odgovoriti različitim profesionalnim ulogama i individualnim potrebama za učenje. Platforma će uključivati videozapise, audio vodiče, kvizove, simulacije i druge interaktivne elemente, a pristupačnost i višejezičnost bit će u njenom središtu.',
+        'Edukativni program pokriva ključne oblasti za kreiranje mindful muzeja, uključujući temeljne principe, tehnike svjesnosti u osmišljavanju aktivnosti muzejske edukacije, digitalno uravnotežena iskustva posjetilaca, svjesnu komunikaciju za raznoliku publiku i liderstvo za svjesne inovacije u muzejima.',
+        'Glavna karakteristika Ekosistema je okvir za mikro-akreditacije i institucionalnu podršku. Muzejski stručnjaci koji uspješno završe obuku moći će steći mikro-akreditacije i individualne značke (badges), dok muzeji koje uspješno integrišu RE-MIND prakse u svoj svakodnevni rad i razvoj osoblja mogu dobiti institucionalno priznanje putem oznake „Svjesni muzej“ (Mindful Museum).',
+        'Kombinacijom učenja, procjene, priznavanja i institucionalne podrške, RE-MIND Pametni ekosistem za učenje ima za cilj da nove profesionalne kompetencije učini prenosivim, prepoznatljivim i primjenjivim u stvarnim muzejskim kontekstima.',
     ],
-    'status' => 'U razvoju: platforma još nije otvorena. Dodatne informacije bit će objavljene ovdje kada se završe prvi moduli učenja, a dugme za pristup pojavit će se čim platforma bude dostupna.',
+    'status' => 'U razvoju: platforma još nije otvorena. Dodatne informacije bit će objavljene ovdje kako se budu dostupni moduli za učenje, a mogućnost pristupa pojavit će se čim platforma bude dostupna.',
     'access_button' => 'Pristupite platformi',
 ];

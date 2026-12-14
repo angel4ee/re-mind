@@ -2,75 +2,75 @@
 
 return [
     're-mind-project-officially-launched' => [
-        'title' => 'Zvanično pokrenut projekat RE-MIND: oblikujemo budućnost muzejskih iskustava u duhu mindfulness',
+        'title' => 'Projekat RE-MIND zvanično pokrenut: oblikovanje budućnosti mindful muzejskih iskustava',
         'category' => 'POKRETANJE PROJEKTA',
         'date' => '16–17. april 2026.',
-        'excerpt' => 'Sa zadovoljstvom objavljujemo zvanično pokretanje projekta RE-MIND – Model izgradnje kapaciteta zasnovan na konceptu mindfulness za digitalnu dobrobit i međugeneracijsko uključivanje publike u muzejima.',
+        'excerpt' => 'S radošću najavljujemo zvanično pokretanje projekta RE-MIND – Model izgradnje kapaciteta zasnovan na mindfulness pristupu za digitalno blagostanje i međugeneracijsko angažovanje publike u muzejima.',
         'body' => <<<'HTML'
-<p>Sa zadovoljstvom objavljujemo zvanično pokretanje projekta RE-MIND – Model izgradnje kapaciteta zasnovan na konceptu mindfulness za digitalnu dobrobit i međugeneracijsko uključivanje publike u muzejima.</p>
-<p>Projekat je zvanično počeo uvodnim sastankom (kick-off) održanim u Rimu, u Italiji, 16–17. aprila, na kojem su se okupili predstavnici 11 partnerskih organizacija iz Italije, Srbije, Slovenije, Hrvatske, Severne Makedonije, Bosne i Hercegovine i Poljske. Sastanak je označio početak zajedničke evropske inicijative posvećene preispitivanju načina na koji muzeji uspostavljaju odnos sa publikom u sve digitalnijem svetu.</p>
-<p>Tokom dvodnevnog sastanka, partneri projekta razgovarali su o viziji projekta, ciljevima, planiranim aktivnostima, očekivanim rezultatima i vremenskom okviru implementacije. Konzorcijum je takođe definisao uloge i odgovornosti svakog partnera i utvrdio prve korake za uspešnu realizaciju projekta.</p>
-<p>RE-MIND nastoji da razvije inovativan model „Mindful Museum“ koji integriše mindfulness prakse, tehnologiju smirenosti (calm technology) i međugeneracijsko zajedničko kreiranje kako bi unapredio digitalnu dobrobit i podstakao smislenija, inkluzivnija i angažujuća muzejska iskustva. Osnaživanjem muzeja novim metodologijama i alatima, projekat ima za cilj da ojača njihovu sposobnost povezivanja sa raznolikom publikom, uz promovisanje zdravijeg odnosa prema digitalnim tehnologijama.</p>
-<p>Kako projekat napreduje, partnerstvo će blisko sarađivati na razvoju praktičnih resursa, pilotiranju inovativnih pristupa i razmeni znanja širom Evrope, doprinoseći inkluzivnijem, pristupačnijem i digitalno uravnoteženijem kulturnom sektoru.</p>
-<p>Uzbuđeni smo zbog predstojećeg puta i radujemo se što ćemo u narednim mesecima deliti napredak, postignuća i uticaj projekta. Pratite nas za novosti dok RE-MIND počinje da oblikuje budućnost angažujućih muzejskih iskustava u duhu mindfulness širom Evrope.</p>
+<p>S radošću najavljujemo zvanično pokretanje projekta RE-MIND – Model izgradnje kapaciteta zasnovan na mindfulness pristupu za digitalno blagostanje i međugeneracijsko angažovanje publike u muzejima.</p>
+<p>Projekat je zvanično započet uvodnim sastankom održanim u Rimu, u Italiji, 16. i 17. aprila, koji je okupio predstavnike 11 partnerskih organizacija iz Italije, Srbije, Slovenije, Hrvatske, Severne Makedonije, Bosne i Hercegovine i Poljske. Sastanak je označio početak zajedničke evropske inicijative posvećene novom promišljanju načina na koje muzeji komuniciraju sa publikom u sve digitalnijem svetu.</p>
+<p>Tokom dvodnevnog sastanka, partneri na projektu razgovarali su o viziji, ciljevima, planiranim aktivnostima, očekivanim ishodima i vremenskom planu realizacije projekta. Konzorcijum je takođe definisao uloge i odgovornosti svakog partnera i utvrdio prve korake ka uspešnoj realizaciji projekta.</p>
+<p>RE-MIND nastoji da razvije inovativni Model Mindful muzeja koji integriše mindfulness prakse, calm tehnologije i zajedničko stvaranje u kojem učestvuju pripadnici različitih generacija kako bi unapredio digitalno blagostanje i podstakao smislenija, inkluzivnija i podsticajnija muzejska iskustva. Osnažujući muzeje novim metodologijama i alatima, projekat ima za cilj da ojača njihov kapacitet za povezivanje sa raznovrsnom publikom, uz promovisanje zdravijeg i mindful odnosa prema digitalnim tehnologijama.</p>
+<p>Kako projekat bude napredovao, partneri će blisko sarađivati na razvoju praktičnih resursa, probnoj primeni inovativnih pristupa i razmeni znanja širom Evrope, doprinoseći inkluzivnijem, pristupačnijem i digitalno uravnoteženijem sektoru kulture.</p>
+<p>Radujemo se predstojećim aktivnostima i jedva čekamo da u narednim mesecima podelimo sa vama novosti o napretku, postignućima i uticaju projekta. Pratite novosti dok RE-MIND počinje da oblikuje budućnost mindful i podsticajnih muzejskih iskustava širom Evrope.</p>
 HTML,
     ],
 
     'the-mindful-museum-in-practice' => [
-        'title' => 'Mindful Museum u praksi',
-        'category' => 'DOGAĐAJ PARTNERA',
+        'title' => 'Mindful muzej u praksi',
+        'category' => 'Jul 2026. | PARTNERSKI DOGAĐAJ',
         'date' => 'jul 2026.',
-        'excerpt' => 'Šta muzej može postati kada su posetioci pozvani ne samo da gledaju i uče, već i da zastanu, promisle, učestvuju i povežu se?',
+        'excerpt' => 'Šta muzej može da postane kada posetioce pozovemo ne samo da gledaju i uče, već i da zastanu, razmisle, učestvuju i povežu se?',
         'body' => <<<'HTML'
-<p>Šta muzej može postati kada su posetioci pozvani ne samo da gledaju i uče, već i da zastanu, promisle, učestvuju i povežu se?</p>
-<p>Ovo pitanje je u srcu pristupa Mindful Museum projekta RE-MIND. Model istražuje kako muzeji mogu postati inkluzivniji, angažujući i podržavajući prostori povezivanjem mindfulness pristupa, digitalne dobrobiti i međugeneracijskog angažmana.</p>
-<p>Jedan primer ovog pristupa istražen je u Sarajevu, gde je projekat RE-MIND predstavljen u Nacionalnoj galeriji Bosne i Hercegovine u julu 2026. godine. Događaj je okupio muzejske profesionalce, edukatore, studente, umetnike, radnike u kulturi i turizmu i druge zainteresovane strane kako bi istražili potencijal mindfulness pristupa u muzejskoj praksi.</p>
-<p>Središnji deo diskusije bio je muzejski teatar i njegov potencijal da stvori aktivnije i smislenije odnose između posetilaca i kulturnog nasleđa. Umesto da ostanu pasivni posmatrači, posetioci mogu postati učesnici u tumačenju zbirki, stvaranju značenja i povezivanju nasleđa sa sopstvenim iskustvima.</p>
-<p>Program Omladinski muzejski teatar u Nacionalnoj galeriji Bosne i Hercegovine pružio je posebno relevantan primer. Povezujući umetnička dela iz muzejske zbirke sa savremenim temama koje su važne mladima, učesnici su razvili sopstvene predstave. Kroz telesno učenje, rad na glasu, disanje i tehnike koncentracije, muzej je postao prostor za lično promišljanje, kreativnost, dijalog i kolektivno izražavanje.</p>
-<p>Ovaj primer ilustruje važan princip pristupa Mindful Museum: mindfulness ne mora značiti tiho sedenje ili meditiranje u muzeju. Ona se može izraziti i kroz način na koji se ljudi kreću, posmatraju, tumače, komuniciraju, stvaraju i odnose jedni prema drugima.</p>
-<p>RE-MIND se oslanja na dva komplementarna mindfulness pristupa – meditativni i sociokognitivni. Zajedno podstiču prisutnost i pažnju, a istovremeno podržavaju radoznalost, tumačenje, refleksiju i stvaranje značenja. Ovi principi mogu se integrisati u muzejsko obrazovanje, angažman publike, dopiranje do zajednice, iskustva posetilaca i digitalno uravnotežene interakcije.</p>
-<p>Tokom trajanja projekta, model Mindful Museum biće dodatno razvijan, testiran i validiran u različitim evropskim muzejskim kontekstima. Kroz obuku, eksperimentisanje, međugeneracijske aktivnosti i razmenu znanja, RE-MIND ima za cilj da muzejskim profesionalcima pruži praktične pristupe za stvaranje iskustava koja su refleksivnija, participativnija, inkluzivnija i povezana sa dobrobiti njihove publike.</p>
+<p>Šta muzej može da postane kada posetioce pozovemo ne samo da gledaju i uče, već i da zastanu, razmisle, učestvuju i povežu se?</p>
+<p>Ovo pitanje je u središtu pristupa Mindful muzeja projekta RE-MIND. U okviru modela istražuje se kako muzeji mogu postati inkluzivniji i podsticajniji prostori koji pružaju podršku, spajanjem mindfulness prakse, digitalnog blagostanja i međugeneracijskog angažovanja.</p>
+<p>Jedan primer ovog pristupa istražen je u Sarajevu, gde je projekat RE-MIND predstavljen u Umjetničkoj galeriji Bosne i Hercegovine u julu 2026. godine. Događaj je okupio muzejske stručnjake, edukatore, studente, umetnike, radnike u kulturi i turizmu i druge zainteresovane strane kako bi istražili mogućnosti primene mindfulness prakse u muzejima.</p>
+<p>Centralni deo diskusije bio je posvećen muzejskom pozorištu i njegovom potencijalu da stvori aktivnije i smislenije odnose između posetilaca i kulturnog nasleđa. Umesto da ostanu pasivni posmatrači, posetioci mogu postati učesnici u interpretaciji zbirki, stvaranju značenja i povezivanju nasleđa sa sopstvenim iskustvima.</p>
+<p>Program Omladinsko muzejsko pozorište (Youth Museum Theatre) Umjetničke galerije Bosne i Hercegovine poslužio je kao primer ovog pristupa. Povezujući umetnička dela iz muzejske zbirke sa savremenim temama važnim za mlade, učesnici su razvili sopstvene predstave. Kroz učenje koje uključuje telo i pokret, rad na glasu, vežbe disanja i tehnike koncentracije, muzej je postao prostor za ličnu refleksiju, kreativnost, dijalog i kolektivno izražavanje.</p>
+<p>Ovaj primer ilustruje važan princip Mindful muzeja: mindfulness ne mora da znači tiho sedenje ili meditiranje u muzeju. On se može izraziti i kroz način na koji se ljudi kreću, posmatraju, tumače, komuniciraju, stvaraju i odnose jedni prema drugima.</p>
+<p>RE-MIND se zasniva na dva komplementarna pristupa mindfulness praksi — meditativnom i sociokognitivnom. Zajedno, oni podstiču svesnu prisutnost i pažnju, istovremeno podržavajući radoznalost, interpretaciju, refleksiju i stvaranje značenja. Ovi principi mogu se integrisati u muzejsko obrazovanje, angažovanje publike, dopiranje do publike, osmišljavanje iskustava posetilaca i digitalno uravnoteženih interakcija.</p>
+<p>Tokom trajanja projekta, Model Mindful muzeja biće dalje razvijan, testiran i validiran u različitim evropskim muzejskim kontekstima. Kroz obuke, eksperimentisanje, međugeneracijske aktivnosti i razmenu znanja, RE-MIND ima za cilj da muzejskim stručnjacima ponudi praktične načine za stvaranje inkluzivnijih iskustava koja podstiču promišljanje i aktivno učešće i doprinose blagostanju publike.</p>
 HTML,
     ],
 
     'seven-attitudes-of-mindfulness-in-the-museums' => [
-        'title' => 'Stavovi mindfulness',
+        'title' => 'Stavovi na kojima se zasniva mindfulness praksa',
         'category' => 'MINDFULNESS',
         'date' => 'RE-MIND',
-        'excerpt' => 'Koliko dugo se zadržavamo ispred slike? U studiji sprovedenoj u Muzeju umetnosti Metropoliten, Smith i Smith (2001) posmatrali su 150 posetilaca dok gledaju šest slika. Medijalno vreme posmatranja iznosilo je 17 sekundi.',
+        'excerpt' => 'Koliko vremena provodimo ispred jedne slike? U istraživanju sprovedenom u Metropoliten muzeju umetnosti, Smith i Smith (2001) posmatrali su 150 posetilaca dok su gledali šest slika. Medijana vremena posmatranja iznosila je 17 sekundi.',
         'body' => <<<'HTML'
-<p>Koliko dugo se zadržavamo ispred slike? U studiji sprovedenoj u Muzeju umetnosti Metropoliten, Smith i Smith (2001) posmatrali su 150 posetilaca dok gledaju šest slika. Medijalno vreme posmatranja iznosilo je 17 sekundi. Taj nalaz pripada jednoj konkretnoj studiji, ali otvara korisno pitanje za svaku posetu muzeju: šta bismo mogli da primetimo da smo ostali malo duže?</p>
-<p>Mindfulness podrazumeva namerno usmeravanje pažnje na sadašnje iskustvo, uz otvorenost prema onome što se javlja (Kabat-Zinn, 1994). U knjizi Full Catastrophe Living, Kabat-Zinn (2013) opisuje sedam stavova koji podržavaju mindfulness praksu. Muzejski primeri u nastavku predstavljaju našu primenu tih stavova na susrete sa umetnošću.</p>
+<p>Koliko vremena provodimo ispred jedne slike? U istraživanju sprovedenom u Metropoliten muzeju umetnosti, Smith i Smith (2001) posmatrali su 150 posetilaca dok su gledali šest slika. Medijana vremena posmatranja iznosila je 17 sekundi. Taj nalaz potiče iz jednog konkretnog istraživanja, ali otvara pitanje o kojem vredi razmisliti pri svakoj poseti muzeju: šta bismo mogli da primetimo kada bismo ostali malo duže?</p>
+<p>Mindfulness podrazumeva namerno usmeravanje pažnje na sadašnje iskustvo, uz otvorenost prema onome što se javlja (Kabat-Zinn, 1994). U knjizi Full Catastrophe Living, Kabat-Zinn (2013) opisuje sedam stavova koji podržavaju ovu praksu. Primeri koji slede pokazuju kako se, prema našem tumačenju, ti stavovi mogu primeniti pri susretu sa umetnošću.</p>
 
-<h2>1. Nesuđenje</h2>
-<p>Primetite prvu reakciju, a da ona ne odlučuje o celom susretu. Možda ćete se uhvatiti kako mislite: „Ne razumem savremenu umetnost.“ Prepoznavanje te misli daje vam priliku da pogledate ponovo. Koje boje zadržavaju vašu pažnju? Kuda vodi linija? Delo možete istraživati čak i dok priznajete da vam se naročito ne sviđa.</p>
+<h2>1. Neosuđivanje</h2>
+<p>Primetite svoju prvu reakciju, ali joj ne dozvolite da odredi ceo susret sa delom. Možda ćete pomisliti: „Ne razumem modernu umetnost.“ Kada prepoznate tu misao, dobijate priliku da ponovo pogledate. Koje boje zadržavaju vašu pažnju? Kuda vodi neka linija? Delo možete istraživati čak i kada priznajete sebi da vam se baš i ne dopada.</p>
 
 <h2>2. Strpljenje</h2>
-<p>Dozvolite iskustvu da se razvije bez zahtevanja trenutnog rezultata. Slika na prvi pogled može ponuditi malo, a zatim usmeriti vašu pažnju na detalj koji ste propustili. Zadržavanje nekoliko minuta omogućava tu mogućnost. Ne postoji idealno vreme posmatranja koje treba postići; poziv je da svoj susret prepustite razvoju u prijatnom tempu.</p>
+<p>Dajte iskustvu vremena da se razvije, bez očekivanja trenutnog rezultata. Slika vam na prvi pogled možda neće delovati zanimljivo, ali vam kasnije pažnju može privući detalj koji ste prevideli. Ako ostanete nekoliko minuta, pružate sebi priliku da ga uočite. Ne postoji idealno trajanje posmatranja kojem treba težiti; dopustite da se vaš susret sa delom razvija tempom koji vam prija.</p>
 
 <h2>3. Um početnika</h2>
-<p>Priđite poznatom sa dovoljno radoznalosti da otkrijete nešto neočekivano. Čak i slika koju poznajete iz reprodukcija može izgledati drugačije u galeriji: njena veličina, površina ili odnos prema susednim delima mogu vas iznenaditi. Muzejsko osoblje to može isprobati na predmetu pored kojeg prolazi svakog dana, pitajući se šta je zbog navike prestalo da primećuje.</p>
+<p>Pristupite poznatom s dovoljno radoznalosti da otkrijete nešto neočekivano. Čak i slika koju poznajete iz reprodukcija može u galeriji izgledati drugačije: njene dimenzije, površina ili odnos prema susednim delima mogu vas iznenaditi. Zaposleni u muzeju ovaj pristup mogu primeniti na predmet pored kojeg prolaze svakog dana, pitajući se šta su, usled navike, prestali da primećuju.</p>
 
 <h2>4. Poverenje</h2>
-<p>Svoje senzacije i reakcije tretirajte kao legitimnu polaznu tačku. Pre nego što potražite objašnjenje, možete primetiti gde se vaš pogled zaustavlja ili da li vas delo ostavlja opuštenim. Legende i stručna tumačenja mogu produbiti razumevanje. Poverenje znači ostaviti prostora za sopstveni odgovor pored njih, bez pretpostavke da on mora biti isti kao tuđi.</p>
+<p>Svoja osećanja i reakcije prihvatite kao polaznu tačku. Pre nego što posegnete za objašnjenjem, možete primetiti gde vam se pogled zaustavlja ili da li vam delo pruža osećaj spokoja. Legende i stručna tumačenja mogu produbiti razumevanje. Poverenje znači da, uz ta tumačenja, uvažite i sopstvenu reakciju, bez očekivanja da se ona mora poklapati sa tuđom.</p>
 
-<h2>5. Neforsiranje</h2>
-<p>Ublažite pritisak da izazovete određeno osećanje ili uvid. Poseta muzeju može postati još jedan zadatak kada osećate obavezu da vidite svaku salu, razumete svako delo ili odete opušteni. Neko vreme dozvolite sebi da jednostavno gledate. Vaš emocionalni odgovor ne mora ispuniti nikakav standard, a običan susret ne mora se pretvarati u dubok.</p>
+<h2>5. Odsustvo težnje</h2>
+<p>Oslobodite se pritiska da osetite određenu emociju ili dođete do nekog uvida. Poseta muzeju može postati još jedan zadatak kada osećate obavezu da vidite svaku salu, razumete svako delo ili odete opušteni. Bar na neko vreme, dozvolite sebi da jednostavno gledate. Vaša osećanja ne moraju da odgovaraju unapred zadatom standardu, a običan susret ne mora da se pretvori u dubok doživljaj.</p>
 
 <h2>6. Prihvatanje</h2>
-<p>Priznajte reakciju koju imate, čak i kada se razlikuje od one kojoj ste se nadali. Delo vas može zanimati, dosađivati ili uznemiravati. Prepoznavanje toga može vam pomoći da odlučite da li ćete ostati, pogledati drugačije ili krenuti dalje. Prihvatanje ne zahteva odobravanje poruke dela, niti vas obavezuje da ostanete u situaciji koja je neprijatna.</p>
+<p>Uvažite svoju reakciju, čak i kada nije onakva kakvoj ste se nadali. Neko delo može u vama izazvati zanimanje, dosadu ili nelagodu. Prepoznavanje toga može vam pomoći da odlučite da li ćete ostati, sagledati delo drugačije ili krenuti dalje. Prihvatanje ne zahteva da odobravate poruku dela, niti vas obavezuje da ostanete u situaciji u kojoj se osećate neprijatno.</p>
 
 <h2>7. Puštanje</h2>
-<p>Dozvolite mislima i osećanjima da se menjaju, bez zadržavanja i bez odguravanja. Ispred slike vam misli mogu odlutati ka nedovršenoj poruci e-pošte. Kada to primetite, možete se vratiti detalju na delu. Isto važi za prijatan trenutak: može se ceniti bez očekivanja da će ostatak posete ponoviti isti doživljaj.</p>
+<p>Dozvolite mislima i osećanjima da se menjaju, bez zadržavanja ili potiskivanja. Dok posmatrate sliku, misli vam mogu odlutati ka nedovršenom imejlu. Kada to primetite, možete ponovo usmeriti pažnju na neki detalj dela. Isto važi i za prijatan trenutak: možete uživati u njemu bez očekivanja da će se ponoviti tokom ostatka posete.</p>
 
-<h2>Room to Breathe u Galeriji umetnosti u Mančesteru</h2>
-<p>Room to Breathe nudi praktičan primer prostora osmišljenog da podstakne sporije susrete sa umetnošću. Razvijen kroz saradnju sa konsultantkinjom za muzeje i dobrobit Louise Thompson i višom kustoskinjom Fionom Corridan, ima domaću atmosferu, sa sedištima, tamnim zidovima i malim izborom slika. U postavci koju opisuje Goldsmiths, umetnička dela bila su izložena bez susednih legendi (Burakowski, 2025).</p>
-<p>Ovi izbori se mogu tumačiti kroz Kabat-Zinnove stavove. Sedišta mogu olakšati vežbanje strpljenja, dok manja postavka može smanjiti pritisak da se vidi sve. Prvi susret bez legende može podstaći lično posmatranje i svež pogled. Ove veze su naše tumačenje, a ne dokaz da je prostor osmišljen oko svih sedam stavova ili testiran u odnosu na njih. Za druge muzeje, interpretacija bi trebalo da ostane dostupna u oblicima koji odgovaraju potrebama posetilaca.</p>
-<p>Igdalova, Humphries i Chamberlain (2025) ispitivali su mindfulness disanje i dizajn galerije u dva eksperimenta. U prvom, u kojem je učestvovalo 202 ispitanika u prostoru Room to Breathe, kratak video o mindfulness disanju nije imao statistički značajan uticaj na raspoloženje ili estetsko iskustvo. Drugi eksperiment u konvencionalnoj galeriji omogućio je poređenje između okruženja. Posetioci u prostoru Room to Breathe izveštavali su o prijatnijim osećanjima, nižoj pobuđenosti, većem angažmanu sa vizuelnim karakteristikama i dužem vremenu posmatranja nego oni u konvencionalnom okruženju.</p>
-<p>Nalazi sugerišu da okruženju vredi posvetiti pažnju kada muzeji planiraju mindfulness aktivnosti posmatranja. Oni ne utvrđuju koja je pojedinačna karakteristika dizajna proizvela razlike, niti dokazuju trajna poboljšanja mentalnog zdravlja. Izostanak značajnog efekta za ovu konkretnu vežbu disanja takođe ne dokazuje da su prakse disanja uopšte neefikasne.</p>
+<h2>Room to Breathe u Umetničkoj galeriji u Mančesteru (Manchester Art Gallery)</h2>
+<p>Room to Breathe nudi praktičan primer prostora osmišljenog da podstakne posetioce da umetnost dožive bez žurbe. U njegovom osmišljavanju učestvovale su konsultantkinja za muzeje i blagostanje Louise Thompson i viša kustoskinja Fiona Corridan. Prostor odiše toplinom doma, ima mesta za sedenje, tamne zidove i manji broj slika. U postavci koju opisuje Goldsmiths, umetnička dela bila su izložena bez legendi pored njih (Burakowski, 2025).</p>
+<p>Ova rešenja u uređenju prostora mogu se tumačiti kroz stavove koje opisuje Kabat-Zinn. Mesta za sedenje mogu podstaći posetioce da se duže zadrže pred delom, dok manja postavka može smanjiti pritisak da se vidi sve. Prvi susret sa delom bez legende može podstaći samostalno posmatranje i sagledavanje dela iz novog ugla. Ove veze predstavljaju naše tumačenje, a ne dokaz da je prostor osmišljen u skladu sa svih sedam stavova ili testiran u odnosu na njih. Kada je reč o drugim muzejima, tumačenja treba da ostanu dostupna u oblicima koji odgovaraju potrebama posetilaca.</p>
+<p>Igdalova, Humphries i Chamberlain (2025) ispitivali su mindful disanje i dizajn galerije u dva eksperimenta. U prvom eksperimentu, sa 202 učesnika u prostoru Room to Breathe, kratak video o mindful disanju nije imao statistički značajan efekat na raspoloženje ili estetski doživljaj. Drugi eksperiment, sproveden u konvencionalnoj galeriji, omogućio je poređenje između okruženja. Posetioci u prostoru Room to Breathe prijavili su prijatnija osećanja, nižu pobuđenost, veću usredsređenost na vizuelne karakteristike dela i duže vreme posmatranja u poređenju sa posetiocima u konvencionalnom okruženju.</p>
+<p>Nalazi ukazuju na to da okruženju treba posvetiti pažnju kada muzeji planiraju aktivnosti mindful posmatranja. Na osnovu njih se ne može utvrditi koja je pojedinačna karakteristika dizajna dovela do razlika. Ovi nalazi ne dokazuju ni trajna poboljšanja mentalnog zdravlja. Izostanak značajnog efekta ove konkretne vežbe disanja takođe ne znači da vežbe disanja nisu delotvorne.</p>
 
-<h2>Isprobajte na sledećoj poseti</h2>
-<p>Izaberite jedno delo i pronađite udobno mesto za predah. Ako vam odgovara, provedite nekoliko minuta gledajući pre nego što pročitate legendu. Primetite neki detalj, svoju reakciju na njega i svaki poriv da krenete dalje. Kada vam pažnja odluta, nežno se vratite delu. Čitajte dalje ili odlazite kada budete spremni.</p>
+<h2>Isprobajte prilikom sledeće posete</h2>
+<p>Izaberite jedno delo i pronađite prijatno mesto na kojem ćete se zadržati. Ako vam odgovara, provedite nekoliko minuta posmatrajući ga pre nego što pročitate legendu. Primetite neki detalj, svoju reakciju na njega i svaki poriv da krenete dalje. Kada vam pažnja odluta, polako je vratite na delo. Pročitajte legendu ili krenite dalje kada budete spremni.</p>
 
 <h2>Izvori</h2>
 <ul>
@@ -84,24 +84,24 @@ HTML,
     ],
 
     're-mind-at-creative-europe-grant-holders-meeting-brussels' => [
-        'title' => 'RE-MIND na sastanku korisnika grantova Creative Europe Cooperation u Briselu',
+        'title' => 'RE-MIND na Sastanku korisnika grantova za projekte saradnje programa Kreativna Evropa u Briselu',
         'category' => 'DOGAĐAJ PARTNERA',
         'date' => 'jun 2026.',
-        'excerpt' => 'Dr Milica Solarević, koordinatorka projekta RE-MIND, učestvovala je na sastanku korisnika grantova Creative Europe Cooperation održanom u Briselu u junu 2026. Događaj je okupio kulturne profesionalce, koordinatore projekata i predstavnike kreativnih organizacija iz cele Evrope radi razmene iskustava, jačanja saradnje i diskusije o budućnosti evropskih kulturnih inicijativa.',
+        'excerpt' => 'Dr Milica Solarević, koordinatorka projekta RE-MIND, učestvovala je na Sastanku korisnika grantova za projekte saradnje programa Kreativna Evropa, održanom u Briselu u junu 2026. godine. Događaj je okupio stručnjake iz oblasti kulture, koordinatore projekata i predstavnike kreativnih organizacija iz cele Evrope radi razmene iskustava, jačanja saradnje i razgovora o budućnosti evropskih kulturnih inicijativa.',
         'body' => <<<'HTML'
-<p>Dr Milica Solarević, koordinatorka projekta RE-MIND, učestvovala je na sastanku korisnika grantova Creative Europe Cooperation održanom u Briselu u junu 2026. Događaj je okupio kulturne profesionalce, koordinatore projekata i predstavnike kreativnih organizacija iz cele Evrope radi razmene iskustava, jačanja saradnje i diskusije o budućnosti evropskih kulturnih inicijativa.</p>
-<p>Tokom dva dana učesnici su se uključivali u diskusije, aktivnosti učenja među kolegama i razmene o politikama kroz Open Space Technology, tematske klaster sesije i direktan dijalog sa Evropskom izvršnom agencijom za obrazovanje i kulturu (EACEA).</p>
-<p>Sastanak je pružio vredne prilike za istraživanje zajedničkih izazova i razmenu dobrih praksi vezanih za održivost projekata, diseminaciju, upravljanje partnerstvima i prekograničnu kulturnu saradnju.</p>
-<p>Ključne tačke sastanka uključivale su:</p>
+<p>Dr Milica Solarević, koordinatorka projekta RE-MIND, učestvovala je na Sastanku korisnika grantova za projekte saradnje programa Kreativna Evropa, održanom u Briselu u junu 2026. godine. Događaj je okupio stručnjake iz oblasti kulture, koordinatore projekata i predstavnike kreativnih organizacija iz cele Evrope radi razmene iskustava, jačanja saradnje i razgovora o budućnosti evropskih kulturnih inicijativa.</p>
+<p>Tokom dva dana, učesnici su učili jedni od drugih, diskutovali i razmenjivali mišljenja o javnim politikama. Rad se odvijao prema metodologiji otvorenog prostora (Open Space Technology), kroz tematske radne sesije i neposredan dijalog sa Evropskom izvršnom agencijom za obrazovanje i kulturu (EACEA).</p>
+<p>Sastanak je pružio dragocene prilike za sagledavanje zajedničkih izazova i razmenu dobrih praksi u vezi sa održivošću projekata, diseminacijom, upravljanjem partnerstvima i prekograničnom kulturnom saradnjom.</p>
+<p>Najvažnije aktivnosti na sastanku obuhvatile su:</p>
 <ul>
-<li>Mapiranje evropskog kreativnog ekosistema i prepoznavanje veza među projektima saradnje Creative Europe.</li>
-<li>Razmenu iskustava i praktičnih pristupa održivosti, diseminaciji i upravljanju partnerstvima.</li>
-<li>Diskusiju o razvoju politika i prioritetima naredne generacije programa Creative Europe.</li>
-<li>Istraživanje mogućnosti umrežavanja i saradnje sa mrežama i platformama Creative Europe.</li>
+<li>Mapiranje evropskog kreativnog ekosistema i identifikovanje veza među projektima saradnje programa Kreativna Evropa.</li>
+<li>Razmenu iskustava i praktičnih pristupa u oblasti održivosti, diseminacije i upravljanja partnerstvima.</li>
+<li>Diskusiju o razvoju javnih politika i prioritetima za sledeću generaciju programa Kreativna Evropa.</li>
+<li>Istraživanje mogućnosti za umrežavanje i saradnju sa mrežama i platformama programa Kreativna Evropa.</li>
 </ul>
-<p>Za RE-MIND je učešće na sastanku bilo prilika za povezivanje sa drugim evropskim inicijativama i razmenu perspektiva relevantnih za ciljeve projekta. Diskusije su potvrdile važnost razvoja inovativnih, inkluzivnih i održivih pristupa kulturnoj participaciji i angažmanu publike.</p>
-<p>Iskustvo je takođe istaklo ulogu kulture u povezivanju generacija, disciplina i državnih granica, što odražava posvećenost projekta RE-MIND promociji svesnosti, digitalne dobrobiti i međugeneracijskog angažmana u muzejima.</p>
-<p>Kontinuiranim učešćem u evropskim kulturnim mrežama i inicijativama za razmenu znanja RE-MIND nastoji da ojača saradnju, razmenjuje dobre prakse i doprinese inkluzivnijem i povezanijem evropskom kulturnom sektoru.</p>
+<p>Za RE-MIND je učešće na sastanku bilo prilika za povezivanje sa drugim evropskim inicijativama i razmenu gledišta važnih za ciljeve projekta. Diskusije su potvrdile značaj razvoja inovativnih, inkluzivnih i održivih pristupa učešću u kulturi i angažovanju publike.</p>
+<p>Ovo iskustvo je takođe ukazalo na ulogu kulture u povezivanju ljudi različitih generacija, iz različitih disciplina i zemalja. To je u skladu sa posvećenošću projekta RE-MIND promovisanju mindfulness prakse, digitalnog blagostanja i međugeneracijskog angažovanja u muzejima.</p>
+<p>Kroz kontinuirano učešće u evropskim kulturnim mrežama i inicijativama za razmenu znanja, RE-MIND nastoji da ojača saradnju, podstakne razmenu dobrih praksi i doprinese inkluzivnijem i povezanijem evropskom sektoru kulture.</p>
 HTML,
     ],
 ];

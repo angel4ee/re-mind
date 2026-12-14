@@ -1,16 +1,16 @@
 <?php
 
 return [
-    'hero_eyebrow' => 'STUPITE U KONTAKT SA RE-MIND',
+    'hero_eyebrow' => 'KONTAKTIRAJTE RE-MIND',
     'hero_title' => 'KONTAKTIRAJTE NAS',
     'coordination_title' => 'KOORDINACIJA PROJEKTA',
-    'communication_title' => 'KOMUNIKACIJA PROJEKTA',
+    'communication_title' => 'KOMUNIKACIJA O PROJEKTU',
     'form_name_label' => 'Ime',
     'form_email_label' => 'Imejl adresa',
     'form_message_label' => 'Poruka',
     'form_agreement_label' => 'Saglasnost',
-    'form_agreement_text' => 'Označavanjem ovoga slažete se sa našom :link.',
+    'form_agreement_text' => 'Označavanjem ovog polja saglasni ste sa našom :link.',
     'submit_button' => 'POŠALJI',
-    'subtitle' => 'VAŠA PORUKA JE VAŽNA',
-    'paragraph' => 'Imate pitanje, predlog ili želite da saznate više o RE-MIND-u? Pošaljite nam poruku koristeći ovaj obrazac, a naš tim će razmotriti vaš upit i odgovoriti vam u najkraćem mogućem roku. Zahvaljujemo se na interesovanju i odgovorićemo blagovremeno čim vaša poruka bude primljena i obrađena.',
+    'subtitle' => 'VAŠA PORUKA NAM JE VAŽNA',
+    'paragraph' => 'Imate li pitanje ili predlog? Želite li da saznate više o projektu RE-MIND? Pošaljite nam poruku putem ovog obrasca, a naš tim će razmotriti vaš upit i odgovoriti vam u najkraćem mogućem roku. Hvala vam na interesovanju.',
 ];
