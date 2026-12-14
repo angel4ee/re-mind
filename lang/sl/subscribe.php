@@ -16,6 +16,8 @@ return array (
   'back' => 'Nazaj na stran e-novic',
   'unsub_link' => 'Odjava',
   'mail_signature' => 'Ekipa RE-MIND',
+  'welcome_mail_subject' => 'Dobrodošli v e-novicah RE-MIND',
+  'welcome_mail_body' => 'Hvala za prijavo! Odslej boste prejemali novice o projektu RE-MIND. Če se želite kdaj odjaviti, uporabite povezavo spodaj.',
   'unsub_mail_subject' => 'Odjava od e-novic RE-MIND',
   'unsub_mail_body' => 'Prejeli smo zahtevo za odjavo tega naslova od e-novic RE-MIND. Če ste to bili vi, uporabite spodnji gumb. Če ne, to sporočilo prezrite.',
   'unsub_mail_action' => 'Odjavi me',

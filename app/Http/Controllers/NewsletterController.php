@@ -3,7 +3,9 @@
 namespace App\Http\Controllers;
 
 use App\Mail\NewsletterSubscribedNotification;
+use App\Mail\NewsletterUnsubscribedNotification;
 use App\Mail\NewsletterUnsubscribeLink;
+use App\Mail\NewsletterWelcome;
 use App\Models\NewsletterSubscriber;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -33,8 +35,10 @@ class NewsletterController extends Controller
 
         [$subscriber, $wasActive] = NewsletterSubscriber::subscribe($data['email'], app()->getLocale());
 
-        // Only the project inbox is notified; a repeat sign-up sends nothing.
+        // New (or returning) subscribers get a welcome mail and the project inbox a notice;
+        // a repeat sign-up sends nothing.
         if (! $wasActive) {
+            $this->send($subscriber->email, new NewsletterWelcome($subscriber));
             $this->send(config('newsletter.notify_email'), new NewsletterSubscribedNotification($subscriber));
         }
 
@@ -80,7 +84,11 @@ class NewsletterController extends Controller
     public function unsubscribeConfirm(string $locale, string $token): View
     {
         $subscriber = $this->byToken($token);
-        $subscriber?->unsubscribe();
+
+        if ($subscriber?->isSubscribed()) {
+            $subscriber->unsubscribe();
+            $this->send(config('newsletter.notify_email'), new NewsletterUnsubscribedNotification($subscriber));
+        }
 
         return view('newsletter-unsubscribe', ['mode' => $subscriber ? 'done' : 'invalid']);
     }

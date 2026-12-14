@@ -16,6 +16,8 @@ return array (
   'back' => 'Wróć do strony newslettera',
   'unsub_link' => 'Wypisz się',
   'mail_signature' => 'Zespół RE-MIND',
+  'welcome_mail_subject' => 'Witamy w newsletterze RE-MIND',
+  'welcome_mail_body' => 'Dziękujemy za zapisanie się! Od teraz będziesz otrzymywać nowości o projekcie RE-MIND. Jeśli kiedykolwiek zechcesz się wypisać, skorzystaj z linku poniżej.',
   'unsub_mail_subject' => 'Wypisanie z newslettera RE-MIND',
   'unsub_mail_body' => 'Otrzymaliśmy prośbę o wypisanie tego adresu z newslettera RE-MIND. Jeśli to Ty, użyj przycisku poniżej. Jeśli nie, zignoruj tę wiadomość.',
   'unsub_mail_action' => 'Wypisz mnie',

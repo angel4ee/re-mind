@@ -16,6 +16,8 @@ return array (
   'back' => 'Back to the newsletter page',
   'unsub_link' => 'Unsubscribe',
   'mail_signature' => 'The RE-MIND team',
+  'welcome_mail_subject' => 'Welcome to the RE-MIND newsletter',
+  'welcome_mail_body' => 'Thank you for subscribing! You will now receive news and updates from the RE-MIND project. If you ever want to stop, use the link below.',
   'unsub_mail_subject' => 'Unsubscribe from the RE-MIND newsletter',
   'unsub_mail_body' => 'We received a request to unsubscribe this address from the RE-MIND newsletter. If it was you, use the button below. If not, you can ignore this e-mail.',
   'unsub_mail_action' => 'Unsubscribe',

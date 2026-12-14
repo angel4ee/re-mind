@@ -16,6 +16,8 @@ return array (
   'back' => 'Torna alla pagina della newsletter',
   'unsub_link' => 'Annulla l\'iscrizione',
   'mail_signature' => 'Il team RE-MIND',
+  'welcome_mail_subject' => 'Benvenuto nella newsletter di RE-MIND',
+  'welcome_mail_body' => 'Grazie per l\'iscrizione! Da ora riceverai novità e aggiornamenti sul progetto RE-MIND. Se vorrai annullare l\'iscrizione, usa il link qui sotto.',
   'unsub_mail_subject' => 'Annulla l\'iscrizione alla newsletter di RE-MIND',
   'unsub_mail_body' => 'Abbiamo ricevuto una richiesta di disiscrizione di questo indirizzo dalla newsletter di RE-MIND. Se sei stato tu, usa il pulsante qui sotto. In caso contrario, ignora questa e-mail.',
   'unsub_mail_action' => 'Annulla l\'iscrizione',
