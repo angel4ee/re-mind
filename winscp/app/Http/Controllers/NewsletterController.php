@@ -4,7 +4,6 @@ namespace App\Http\Controllers;
 
 use App\Mail\NewsletterSubscribedNotification;
 use App\Mail\NewsletterUnsubscribeLink;
-use App\Mail\NewsletterWelcome;
 use App\Models\NewsletterSubscriber;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -34,9 +33,8 @@ class NewsletterController extends Controller
 
         [$subscriber, $wasActive] = NewsletterSubscriber::subscribe($data['email'], app()->getLocale());
 
-        // Already-subscribed addresses get no mail, so the form cannot be used to spam someone.
+        // Only the project inbox is notified; a repeat sign-up sends nothing.
         if (! $wasActive) {
-            $this->send($subscriber->email, new NewsletterWelcome($subscriber));
             $this->send(config('newsletter.notify_email'), new NewsletterSubscribedNotification($subscriber));
         }
 

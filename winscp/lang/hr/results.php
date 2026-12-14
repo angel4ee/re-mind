@@ -1,7 +1,7 @@
 <?php
 
 return [
-    'eyebrow' => 'Pružamo alate, znanje i trajni učinak',
+    'eyebrow' => 'Pružanje alata, znanja i trajnog učinka',
     'title' => 'AKTIVNOSTI I REZULTATI',
     'intro' => 'Tijekom svoje trogodišnje provedbe, RE-MIND će razviti i validirati inovativan skup alata, metodologija i resursa koji omogućuju muzejima diljem Europe da postanu uključiviji, svjesniji i digitalno uravnoteženiji kulturni prostori.',
     'intro_title' => 'REZULTATI PROJEKTA',
@@ -10,7 +10,7 @@ return [
     'blueprint_status' => 'Dovršeno',
     'items' => [
         'blueprint' => [
-            'title' => 'D2.2 Obrazovni model i model rada s publikom Mindful muzeja: Nacrt za Mindful muzej',
+            'title' => 'D2.2 Obrazovni model i model rada u zajednici (outreach) Usredotočenog muzeja: Nacrt za Usredotočeni muzej',
             'body' => 'Dovršen. Blueprint postavlja konceptualne i praktične temelje pristupa RE-MIND, na temelju istraživanja, analize politika, postojećih muzejskih praksi i potreba dionika. Polazište je za cjeloviti model Mindful Museum, koji će se razviti i validirati kasnije u projektu.',
         ],
         'model' => [

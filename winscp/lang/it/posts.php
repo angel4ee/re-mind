@@ -8,7 +8,7 @@ return [
     'back_to_news' => 'Torna alle Notizie',
     'back_to_events' => 'Torna agli Eventi',
     'back_to_blogs' => 'Torna ai Blog',
-    'no_news' => 'Nessuna notizia al momento. Torna presto a trovarci.',
+    'no_news' => 'Non ci sono ancora notizie. Torna a trovarci per gli aggiornamenti.',
     'no_events' => 'Nessun evento al momento. Torna presto a trovarci.',
     'no_news_events' => 'Nessuna notizia o evento al momento. Torna presto a trovarci.',
     'no_blogs' => 'Nessun articolo del blog al momento. Torna presto a trovarci.',

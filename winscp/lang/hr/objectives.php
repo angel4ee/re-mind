@@ -5,11 +5,11 @@ return [
     'title' => 'CILJEVI',
 
     'items' => [
-        'so1' => 'Razviti koncept i materijale za obuku za model muzejskog iskustva temeljenog na konceptu mindfulness, namijenjen različitim generacijama: djeci, Generaciji Z i starijim odraslim osobama.',
-        'so2' => 'Izgraditi kapacitete muzejskih stručnjaka putem prenosivih mindfulness tehnika, kao i vještina i kompetencija digitalne dobrobiti, prilagođenih međugeneracijskom uključivanju publike i integriranih u Smart Learning Ecosystem.',
-        'so3' => 'Educirati i osnažiti međugeneracijsku publiku za svjesno sudjelovanje i prakse digitalne dobrobiti u muzejima.',
-        'so4' => 'Provesti i validirati model izgradnje kapaciteta Mindful Museum – uspostaviti prenosivi model koji muzejima omogućuje održivu integraciju svjesnog muzejskog iskustva i unapređenje međugeneracijskog uključivanja publike.',
-        'so5' => 'Održivo diseminirati RE-MIND model i alate na europskoj razini, ciljajući muzejske mreže, kreatore politika, kulturne institucije i širu javnost.',
-        'so6' => 'Poticati međugeneracijsku solidarnost i društveno sudjelovanje ugrađivanjem suradničkih aktivnosti u muzejska iskustva.',
+        'so1' => 'Razviti koncept i materijale za osposobljavanje za model iskustva u muzejima temeljen na usredotočenoj svjesnosti radi dopiranja do različitih generacija: djece, generacije Z i osoba starije životne dobi.',
+        'so2' => 'Ojačati kapacitete muzejskih stručnjaka prenosivim tehnikama usredotočene svjesnosti te vještinama i kompetencijama digitalne dobrobiti prilagođenima međugeneracijskom uključivanju publike i integriranima u Pametni ekosustav za učenje.',
+        'so3' => 'Educirati i osnažiti međugeneracijsku publiku o praksama usredotočenog uključivanja i digitalne dobrobiti u muzejima.',
+        'so4' => 'Provesti i validirati model jačanja kapaciteta Usredotočenog muzeja – uspostaviti prenosiv model jačanja kapaciteta koji muzejima omogućuje održivu integraciju usredotočenog muzejskog iskustva i osnaživanje međugeneracijskog uključivanja publike.',
+        'so5' => 'Održivo širiti model i alate projekta RE-MIND na europskoj razini, usmjeravajući se na muzejske mreže, donositelje politika, kulturne institucije i opću javnost.',
+        'so6' => 'Poticati međugeneracijsku solidarnost i društveno sudjelovanje ugradnjom suradničkih aktivnosti u muzejska iskustva.',
     ],
 ];

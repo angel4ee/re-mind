@@ -1,8 +1,8 @@
 <?php
 
 return [
-    'eyebrow' => 'Dostarczamy narzędzia, wiedzę i trwały wpływ',
-    'title' => 'DZIAŁANIA I REZULTATY',
+    'eyebrow' => 'Dostarczamy narzędzia, wiedzę i zapewniamy trwałe efekty',
+    'title' => 'AKTYWNOŚCI I REZULTATY',
     'intro' => 'W trakcie trzyletniej realizacji, RE-MIND opracuje i zwaliduje innowacyjny zestaw narzędzi, metodologii i zasobów, które umożliwią muzeom w całej Europie stanie się bardziej inkluzywnymi, uważnymi i zrównoważonymi cyfrowo przestrzeniami kulturalnymi.',
     'intro_title' => 'REZULTATY PROJEKTU',
     'intro_paragraph' => 'W trakcie trzyletniej realizacji, RE-MIND opracuje i zwaliduje innowacyjny zestaw narzędzi, metodologii i zasobów, które umożliwią muzeom w całej Europie stanie się bardziej inkluzywnymi, uważnymi i zrównoważonymi cyfrowo przestrzeniami kulturalnymi.',
@@ -11,7 +11,7 @@ return [
     'model_status' => 'W opracowaniu',
     'items' => [
         'blueprint' => [
-            'title' => 'D2.2 Model edukacyjny i model pracy z publicznością muzeum Mindful: Plan muzeum Mindful',
+            'title' => 'D2.2 Model edukacyjny i upowszechniający „Mindful Museum”: Plan działania dla „Mindful Museum”',
             'body' => 'Ukończony. Blueprint określa koncepcyjne i praktyczne podstawy podejścia RE-MIND, opierając się na badaniach, analizie polityk, istniejących praktykach muzealnych i potrzebach interesariuszy. Jest punktem wyjścia dla pełnego Modelu Mindful Museum, który zostanie opracowany i zwalidowany w dalszej fazie projektu.',
         ],
         'model' => [

@@ -3,74 +3,74 @@
 return [
     'title' => 'Polityka prywatności',
     'last_updated' => 'Ostatnia aktualizacja: 14 października 2026',
-    'intro' => 'Projekt RE-MIND dokłada starań, aby chronić Twoją prywatność i przetwarzać dane osobowe zgodnie z Ogólnym rozporządzeniem o ochronie danych (UE) 2016/679 (RODO).',
+    'intro' => 'Projekt RE-MIND zobowiązuje się do ochrony prywatności użytkowników oraz przetwarzania danych osobowych zgodnie z przepisami ogólnego rozporządzenia o ochronie danych (UE) 2016/679 (RODO).',
 
     'sections' => [
         'data_we_collect' => [
-            'title' => '1. Dane, które zbieramy',
+            'title' => '1. Gromadzone dane',
             'blocks' => [
-                'Strona internetowa RE-MIND nie zbiera automatycznie danych osobowych.',
-                'Zbieramy Twój adres e-mail tylko wtedy, gdy dobrowolnie podasz go za pośrednictwem formularza kontaktowego na stronie internetowej, gdy zapiszesz się do newslettera RE-MIND lub gdy skontaktujesz się z nami bezpośrednio drogą e-mailową. W przypadku subskrypcji newslettera przechowujemy również język strony, z której dokonano zapisu, oraz datę zapisu lub rezygnacji z subskrypcji.',
+                'Na stronie internetowej projektu RE-MIND dane osobowe nie są gromadzone automatycznie.',
+                'Adresy e-mail są gromadzone wyłącznie w przypadku ich dobrowolnego udostępnienia za pośrednictwem formularza kontaktowego dostępnego na stronie internetowej, zapisu do newslettera projektu RE-MIND lub bezpośredniego kontaktu za pośrednictwem poczty elektronicznej. W przypadku subskrypcji newslettera przechowywane są również informacje o wersji językowej strony internetowej, za pośrednictwem której dokonano zapisu, oraz o dacie rozpoczęcia lub zakończenia subskrypcji.',
             ],
         ],
         'purpose' => [
-            'title' => '2. Cel przetwarzania',
+            'title' => '2. Cel przetwarzania danych',
             'blocks' => [
-                'Twój adres e-mail jest przetwarzany wyłącznie w następujących celach:',
+                'Adresy e-mail są przetwarzane wyłącznie w następujących celach:',
                 [
-                    'udzielenia odpowiedzi na Twoje pytanie lub prośbę;',
-                    'wysyłania Ci newslettera RE-MIND, jeśli się na niego zapisano;',
-                    'komunikowania się z Tobą w sprawie projektu RE-MIND, gdy jest to stosowne.',
+                    'udzielania odpowiedzi na otrzymane pytania lub prośby;',
+                    'przesyłania newslettera projektu RE-MIND w przypadku jego subskrypcji;',
+                    'prowadzenia komunikacji związanej z projektem RE-MIND, w uzasadnionych przypadkach.',
                 ],
-                'Subskrybenci newslettera mogą zrezygnować z subskrypcji w dowolnym momencie, korzystając z odnośnika zawartego w każdym wydaniu lub pisząc na adres hello@remind-project.com. Twoje dane osobowe nie będą wykorzystywane do celów reklamowych ani udostępniane osobom trzecim bez Twojej zgody, chyba że wymaga tego prawo.',
+                'Rezygnacja z subskrypcji newslettera jest możliwa w dowolnym momencie za pośrednictwem linku zamieszczonego w każdym wydaniu newslettera lub poprzez przesłanie wiadomości na adres hello@remind-project.com. Dane osobowe nie będą wykorzystywane w celach reklamowych ani udostępniane podmiotom trzecim bez zgody osoby, której dane dotyczą, chyba że obowiązek ich udostępnienia wynika z przepisów prawa.',
             ],
         ],
         'legal_basis' => [
-            'title' => '3. Podstawa prawna przetwarzania',
+            'title' => '3. Podstawa prawna przetwarzania danych',
             'blocks' => [
-                'Twoje dane osobowe są przetwarzane na podstawie Twojej zgody, wyrażonej poprzez dobrowolne podanie adresu e-mail za pośrednictwem formularza kontaktowego na stronie internetowej lub formularza zapisu do newslettera.',
+                'Dane osobowe są przetwarzane na podstawie zgody osoby, której dane dotyczą, wyrażonej poprzez dobrowolne udostępnienie adresu e-mail za pośrednictwem formularza kontaktowego dostępnego na stronie internetowej lub formularza subskrypcji newslettera.',
             ],
         ],
         'retention' => [
-            'title' => '4. Przechowywanie i okres retencji',
+            'title' => '4. Przechowywanie danych',
             'blocks' => [
-                'Twój adres e-mail jest przechowywany w bezpieczny sposób i dostępny wyłącznie dla upoważnionych członków konsorcjum projektu RE-MIND odpowiedzialnych za komunikację za pośrednictwem strony internetowej.',
-                'Dane osobowe będą przechowywane wyłącznie tak długo, jak jest to konieczne do udzielenia odpowiedzi na Twoją prośbę lub realizacji celu, dla którego zostały zebrane. Po zrealizowaniu tego celu dane zostaną bezpiecznie usunięte, chyba że dłuższy okres przechowywania jest wymagany przez prawo.',
+                'Adresy e-mail są przechowywane w sposób zapewniający ich bezpieczeństwo, a dostęp do nich mają wyłącznie upoważnieni członkowie konsorcjum projektu RE-MIND, odpowiedzialni za komunikację za pośrednictwem strony internetowej.',
+                'Dane osobowe są przechowywane wyłącznie przez okres niezbędny do udzielenia odpowiedzi na otrzymane zapytanie lub realizacji celu, w którym zostały zgromadzone. Po osiągnięciu tego celu dane są usuwane w sposób bezpieczny, chyba że obowiązujące przepisy prawa wymagają ich dłuższego przechowywania.',
             ],
         ],
         'controller' => [
-            'title' => '5. Administrator danych',
+            'title' => '5. Administrator danych osobowych',
             'blocks' => [
-                'Stroną internetową projektu RE-MIND zarządza Brainster CBC Collective DOO Skopje, partner odpowiedzialny za komunikację i rozpowszechnianie w ramach projektu RE-MIND, w imieniu konsorcjum projektu.',
-                'W przypadku jakichkolwiek pytań dotyczących przetwarzania Twoich danych osobowych prosimy o kontakt pod adresem: hello@remind-project.com',
+                'Strona internetowa projektu RE-MIND jest zarządzana w imieniu konsorcjum projektowego przez firmę Brainster CBC Collective DOO z siedzibą w Skopje, będącą partnerem odpowiedzialnym za komunikację i upowszechnianie wyników projektu.',
+                'Wszelkie pytania dotyczące przetwarzania danych osobowych można kierować na adres e-mail: hello@remind-project.com.',
             ],
         ],
         'your_rights' => [
-            'title' => '6. Twoje prawa',
+            'title' => '6. Prawa w zakresie ochrony danych osobowych',
             'blocks' => [
-                'Zgodnie z RODO masz prawo do:',
+                'Zgodnie z przepisami RODO osobom, których dane dotyczą, przysługuje prawo do:',
                 [
-                    'dostępu do swoich danych osobowych;',
-                    'sprostowania niedokładnych lub niekompletnych danych;',
-                    'usunięcia swoich danych osobowych ("prawo do bycia zapomnianym");',
-                    'ograniczenia przetwarzania swoich danych;',
-                    'sprzeciwu wobec przetwarzania swoich danych osobowych, w stosownych przypadkach;',
-                    'wycofania swojej zgody w dowolnym momencie, bez wpływu na zgodność z prawem przetwarzania dokonanego przed jej wycofaniem;',
-                    'wniesienia skargi do właściwego organu nadzorczego ds. ochrony danych.',
+                    'dostępu do danych osobowych;',
+                    'sprostowania nieprawidłowych lub uzupełnienia niekompletnych danych osobowych;',
+                    'usunięcia danych osobowych („prawo do bycia zapomnianym”);',
+                    'ograniczenia przetwarzania danych osobowych;',
+                    'wniesienia sprzeciwu wobec przetwarzania danych osobowych, w przypadkach przewidzianych przepisami prawa;',
+                    'wycofania zgody w dowolnym momencie, bez wpływu na zgodność z prawem przetwarzania dokonanego na podstawie zgody przed jej wycofaniem;',
+                    'wniesienia skargi do właściwego organu nadzorczego do spraw ochrony danych osobowych.',
                 ],
-                'Aby skorzystać z któregokolwiek z tych praw, prosimy o kontakt pod powyższym adresem e-mail.',
+                'W celu skorzystania z któregokolwiek z powyższych praw należy skontaktować się za pośrednictwem wskazanego wcześniej adresu e-mail.',
             ],
         ],
         'security' => [
-            'title' => '7. Bezpieczeństwo danych',
+            'title' => '7. Bezpieczeństwo danych osobowych',
             'blocks' => [
-                'Stosowane są odpowiednie środki techniczne i organizacyjne w celu ochrony Twoich danych osobowych przed nieuprawnionym dostępem, ujawnieniem, zmianą lub zniszczeniem.',
+                'W celu zapewnienia bezpieczeństwa danych osobowych stosowane są odpowiednie środki techniczne i organizacyjne, chroniące dane przed nieuprawnionym dostępem, ujawnieniem, modyfikacją lub zniszczeniem.',
             ],
         ],
         'changes' => [
-            'title' => '8. Zmiany niniejszej Polityki prywatności',
+            'title' => '8. Zmiany w niniejszej polityce prywatności',
             'blocks' => [
-                'Niniejsza Polityka prywatności może być okresowo aktualizowana w celu odzwierciedlenia zmian prawnych, technicznych lub operacyjnych. Każda zmiana zostanie opublikowana na tej stronie wraz z datą ostatniej aktualizacji.',
+                'Niniejsza Polityka prywatności może być aktualizowana w celu uwzględnienia zmian w obowiązujących przepisach prawa, stosowanych rozwiązaniach technicznych lub sposobie funkcjonowania strony internetowej. Wszelkie zmiany będą publikowane na niniejszej stronie wraz z informacją o dacie ostatniej aktualizacji.',
             ],
         ],
     ],

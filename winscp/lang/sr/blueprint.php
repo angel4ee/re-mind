@@ -1,7 +1,7 @@
 <?php
 
 return [
-    'title' => 'D2.2 Obrazovni model i model rada sa publikom Mindful muzeja: Nacrt Mindful muzeja',
+    'title' => 'D2.2 Model obrazovanja i dopiranja do publike Mindful muzeja: Nacrt za Mindful muzej',
     'intro' => [
         'Model Mindful Museum Blueprint predstavlja konceptualni i praktični temelj pristupa RE-MIND. Razvijen kroz istraživanje, analizu politika, postojeće muzejske prakse i potrebe zainteresovanih strana, on muzejima nudi okvir zasnovan na dokazima za integrisanje *mindfulness* pristupa, digitalne dobrobiti i međugeneracijskog angažmana u edukativne programe, iskustva posetilaca, razvoj publike i aktivnosti dopiranja do zajednice.',
         'Blueprint odgovara na savremene izazove kao što su digitalno preopterećenje, promene u obrascima pažnje, društvena izolacija i potreba za inkluzivnijim i smislenijim oblicima kulturnog učešća. On istražuje kako muzeji mogu postati prostori koji podržavaju dobrobit, refleksivno učenje, radoznalost i društvenu povezanost, uz nastavak ispunjavanja svoje obrazovne i kulturne misije.',
@@ -9,22 +9,22 @@ return [
     ],
     // Approved text: Executive summary of the D2.2 deliverable (SR DOCX). A nested array is a bullet list.
     'summary' => [
-        'Rezultat D2.2, Obrazovni model i model rada sa publikom Mindful muzeja: Nacrt Mindful muzeja (u daljem tekstu D2.2), predstavlja konceptualni i operativni okvir modela Mindful muzeja projekta RE-MIND. Razvijen u okviru Radnog paketa 2 (RP2) (Work Package 2), ovaj rezultat pruža muzejima inovativan pristup zasnovan na činjenicama za integraciju mindfulness-a, digitalnog blagostanja i međugeneracijskog angažovanja u obrazovne programe, razvoj publike i aktivnosti rada sa publikom.',
-        'Nacrt odgovara na savremene izazove koji pogađaju i muzeje i njihovu publiku, uključujući digitalno preopterećenje, opadanje pažnje, socijalnu izolaciju, probleme mentalnog zdravlja i potrebu za inkluzivnijim i smislenijim oblicima kulturnog učešća. On pozicionira muzeje kao prostore koji mogu aktivno podržati blagostanje, reflektivno učenje i socijalnu povezanost, uz očuvanje svoje obrazovne i kulturne misije. Model je razvijen kombinacijom istraživačkih činjenica, analize politika, postojećih muzejskih praksi i potreba zainteresovanih strana.',
-        'Centralni doprinos D2.2 jeste razvoj RE-MIND dvojnog pristupa mindfulness-u. Model integriše dve komplementarne tradicije mindfulness-a: meditativni i na blagostanje usmeren mindfulness, koji podržava prisutnost, regulaciju pažnje i emocionalnu svesnost, i socio-kognitivni mindfulness, koji podstiče radoznalost, aktivno tumačenje i stvaranje značenja. Unutar okvira Mindful muzeja, ovi pristupi deluju sekvencijalno i sinergijski: mindful prisutnost postaje osnova za dublje angažovanje, refleksiju, dijalog i učešće.',
-        'Rezultat uvodi arhitekturu modela Mindful muzeja, strukturiranu oko tri međusobno povezane dimenzije: obrazovne dimenzije, usmerene na reflektivno i iskustveno učenje; dimenzije rada sa publikom, koja promoviše inkluzivno, participativno i međugeneracijsko angažovanje; i dimenzije digitalnog blagostanja, koja podržava uravnoteženu i svrsishodnu upotrebu tehnologije kroz principe calm tehnologije i dizajna svesne pažnje. Model se zasniva na osnovnim principima prisutnosti, radoznalosti, refleksije, inkluzivnosti, međugeneracijskog dijaloga, emocionalne svesnosti i digitalne ravnoteže, prevodeći ove principe u praktične smernice za osmišljavanje mindful iskustava posetilaca, obrazovnih aktivnosti, programa rada sa publikom i digitalno uravnoteženih muzejskih tura.',
-        'Ključna komponenta ovog rezultata jeste razvoj strukturiranog programa izgradnje kapaciteta koji se sastoji od pet međusobno povezanih modula obuke osmišljenih da podrže praktičnu primenu modela. Moduli su razvijeni prvenstveno za muzejske edukatore, kustose, muzejske vodiče, stručnjake za iskustvo posetilaca, osoblje za rad sa publikom i angažovanje zajednice, specijaliste za digitalnu interpretaciju i tehnologiju, kao i za muzejske menadžere i rukovodioce odgovorne za organizacioni razvoj i strategije publike. Zajedno, oni obuhvataju kompetencije potrebne za primenu mindful muzejskih praksi na individualnom i institucionalnom nivou.',
-        'Pet modula obuhvata: (1) Osnovne principe Mindful muzeja; (2) Tehnike i alate mindfulness-a u obrazovnom programiranju; (3) Osmišljavanje digitalno uravnoteženih tura posetilaca; (4) Mindful komunikaciju za raznoliku publiku; i (5) Liderstvo za mindful inovacije u muzejima. Program kombinuje konceptualno razumevanje sa praktičnim alatima i metodologijama za olakšavanje reflektivnog učenja, promociju inkluzije i međugeneracijskog angažovanja, integraciju principa digitalnog blagostanja i ugrađivanje mindful praksi u organizacione strategije. Ovaj dokument obuhvata:',
+        'Rezultat (Deliverable) D2.2, Model obrazovanja i dopiranja do publike Mindful muzeja: Nacrt za Mindful muzej (u daljem tekstu: D2.2), predstavlja konceptualni i operativni okvir Modela Mindful muzeja projekta RE-MIND. Razvijen u okviru RP2, ovaj rezultat muzejima pruža inovativan pristup zasnovan na dokazima za integrisanje mindfulness prakse, digitalnog blagostanja i međugeneracijskog angažovanja u obrazovne programe, razvoj publike i aktivnosti dopiranja do publike.',
+        'Nacrt odgovara na savremene izazove koji pogađaju i muzeje i njihovu publiku, uključujući digitalno preopterećenje, sve kraći raspon pažnje, socijalnu izolaciju, probleme sa mentalnim zdravljem i potrebu za inkluzivnijim i smislenijim oblicima učešća u kulturi. On sagledava muzeje kao prostore koji mogu aktivno da podržavaju blagostanje, refleksivno učenje i društvenu povezanost, uz očuvanje svoje obrazovne i kulturne misije. Model je razvijen kombinovanjem naučnih dokaza, analize javnih politika, postojećih muzejskih praksi i potreba zainteresovanih strana.',
+        'Ključni doprinos D2.2 jeste razvoj dvojnog pristupa mindfulness praksi u okviru projekta RE-MIND. Model integriše dve komplementarne tradicije mindfulness prakse: meditativni mindfulness, usmeren na blagostanje, koji podržava prisutnost, regulaciju pažnje i emocionalnu svesnost, i sociokognitivni mindfulness, koji podstiče radoznalost, aktivnu interpretaciju i stvaranje značenja. U okviru Modela Mindful muzeja, ovi pristupi se nadovezuju jedan na drugi i uzajamno dopunjuju: mindful prisutnost postaje temelj za dublje angažovanje, refleksiju, dijalog i učešće.',
+        'Rezultat predstavlja strukturu Modela Mindful muzeja, zasnovanu na tri međusobno povezane dimenzije: obrazovnoj dimenziji, usmerenoj na refleksivno i iskustveno učenje; dimenziji dopiranja do publike, koja promoviše inkluzivno, participativno i međugeneracijsko angažovanje; i dimenziji digitalnog blagostanja, koja podržava uravnoteženu i promišljenu upotrebu tehnologije kroz principe calm tehnologije i dizajna koji uvažava pažnju korisnika. Model počiva na osnovnim principima prisutnosti, radoznalosti, refleksije, inkluzivnosti, međugeneracijskog dijaloga, emocionalne svesnosti i digitalne ravnoteže, pretačući ih u praktične smernice za osmišljavanje mindful iskustava posetilaca, obrazovnih aktivnosti, programa dopiranja do publike i digitalno uravnoteženih putanja kroz muzej.',
+        'Ključna komponenta rezultata jeste razvoj strukturisanog programa izgradnje kapaciteta, koji se sastoji od pet međusobno povezanih modula obuke osmišljenih da podrže praktičnu primenu modela. Moduli su razvijeni prvenstveno za muzejske edukatore, kustose, muzejske vodiče, stručnjake za iskustvo posetilaca, zaposlene koji rade na dopiranju do publike i uključivanju zajednice, stručnjake za digitalnu interpretaciju i tehnologiju, kao i za rukovodioce muzeja odgovorne za organizacioni razvoj i strategije razvoja publike. Zajedno, moduli omogućavaju razvoj kompetencija potrebnih za primenu mindful muzejskih praksi na individualnom i institucionalnom nivou.',
+        'Program obuhvata pet modula: (1) Osnovni principi Mindful muzeja; (2) Mindfulness tehnike i alati u kreiranju obrazovnih programa; (3) Osmišljavanje digitalno uravnoteženih putanja posetilaca; (4) Mindful komunikacija za raznovrsnu publiku; i (5) Liderstvo za mindful inovacije u muzejima. Program kombinuje konceptualno razumevanje sa praktičnim alatima i metodologijama za podsticanje refleksivnog učenja, promovisanje inkluzije i međugeneracijskog angažovanja, integrisanje principa digitalnog blagostanja i ugrađivanje mindful praksi u organizacione strategije. Ovi moduli povezuju konceptualni okvir razvijen u RP2 sa njegovom praktičnom primenom kroz obuku zaposlenih, pilot-aktivnosti i institucionalno eksperimentisanje u narednim radnim paketima. Ovaj dokument obuhvata:',
         [
-            'Obrazovni model i model rada sa publikom Mindful muzeja (Nacrt);',
-            'konceptualni okvir koji integriše mindfulness i digitalno blagostanje u muzejima;',
+            'Model obrazovanja i dopiranja do publike Mindful muzeja (Nacrt);',
+            'konceptualni okvir koji integriše mindfulness i digitalno blagostanje u muzejsku praksu;',
             'principe dizajna za mindful muzejska iskustva;',
-            'strategije angažovanja publike i rada sa publikom;',
-            'rezultat od pet modula obuke za muzejske stručnjake;',
-            'smernice za implementaciju i praktične alate za planiranje;',
-            'okvir za praćenje, evaluaciju i validaciju koji će podržati pilotiranje i unapređenje modela u narednim fazama projekta.',
+            'strategije angažovanja publike i dopiranja do nje;',
+            'rezultate pet modula obuke za muzejske stručnjake;',
+            'smernice za primenu i praktične alate za planiranje;',
+            'okvir za praćenje, evaluaciju i validaciju koji će podržati pilot-primenu i unapređenje modela u narednim fazama projekta.',
         ],
-        'Zajedno, ovi rezultati uspostavljaju konceptualnu i praktičnu osnovu projekta RE-MIND i pružaju muzejima fleksibilan, skalabilan i prenosiv okvir za stvaranje inkluzivnijih, reflektivnijih i digitalno uravnoteženih oblika kulturnog učešća. Kombinujući konceptualni okvir zasnovan na činjenicama sa praktičnim programom obuke i alatima za implementaciju, D2.2 pruža muzejima i stratešku viziju i profesionalne kapacitete potrebne za primenu, prilagođavanje i održavanje pristupa Mindful muzeja u različitim institucionalnim i kulturnim kontekstima.',
+        'Zajedno, ovi rezultati postavljaju konceptualne i praktične temelje projekta RE-MIND i pružaju muzejima fleksibilan okvir za stvaranje inkluzivnijih, refleksivnijih i digitalno uravnoteženijih oblika učešća u kulturi. Taj okvir može se proširivati i primenjivati u različitim sredinama. Kombinovanjem konceptualnog okvira zasnovanog na dokazima sa praktičnim programom obuke i alatima za implementaciju, D2.2 muzejima pruža i stratešku viziju i profesionalne kapacitete potrebne za dugoročnu primenu i prilagođavanje pristupa Mindful muzeja u različitim institucionalnim i kulturnim kontekstima.',
     ],
     'dimensions_intro' => 'Model Mindful Museum strukturisan je oko tri međusobno povezane dimenzije:',
     'dimensions' => [
@@ -47,7 +47,7 @@ return [
         'Povezivanjem istraživanja, izgradnje kapaciteta, implementacije i validacije, Mindful Museum Blueprint pruža muzejima fleksibilan, skalabilan i prenosiv okvir za stvaranje inkluzivnijih, refleksivnijih i digitalno uravnoteženijih kulturnih iskustava.',
     ],
     'download' => 'PREUZMITE DOKUMENT',
-    'status' => 'Završeno – potpuni model Mindful Museum biće validiran kasnije u projektu',
+    'status' => 'Završeno – celokupan Model Mindful muzeja biće validiran u kasnijoj fazi projekta',
     'figure' => 'Slika',
     'figure_titles' => [
         1 => 'Osnovni principi modela Svesnog muzeja',
@@ -62,6 +62,6 @@ return [
         'dimensions' => 'Tri dimenzije i osnovni principi',
         'modules' => 'Program izgradnje kapaciteta',
         'audience' => 'Kome je namenjen i kako će se koristiti',
-        'graphics' => 'Grafike Blueprint-a',
+        'graphics' => 'Grafički prikazi Nacrta',
     ],
 ];

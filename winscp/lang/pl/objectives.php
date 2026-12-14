@@ -5,11 +5,11 @@ return [
     'title' => 'CELE',
 
     'items' => [
-        'so1' => 'Opracowanie koncepcji i materiałów szkoleniowych dla modelu doświadczenia muzealnego opartego na uważności (mindfulness), skierowanego do różnych pokoleń: dzieci, pokolenia Z oraz osób starszych.',
-        'so2' => 'Budowanie potencjału pracowników muzeów poprzez transferowalne techniki uważności oraz umiejętności i kompetencje związane z dobrostanem cyfrowym, dostosowane do międzypokoleniowego zaangażowania odbiorców i zintegrowane ze Smart Learning Ecosystem.',
-        'so3' => 'Edukowanie i wzmacnianie międzypokoleniowej publiczności w zakresie świadomego uczestnictwa oraz praktyk dobrostanu cyfrowego w muzeach.',
-        'so4' => 'Wdrożenie i walidacja modelu budowania potencjału Mindful Museum – ustanowienie transferowalnego modelu, który umożliwia muzeom trwałe wdrożenie uważnego doświadczenia muzealnego oraz wzmocnienie międzypokoleniowego zaangażowania odbiorców.',
-        'so5' => 'Zrównoważone rozpowszechnianie modelu i narzędzi RE-MIND na poziomie europejskim, skierowane do sieci muzealnych, decydentów politycznych, instytucji kultury oraz szerokiej publiczności.',
-        'so6' => 'Wspieranie solidarności międzypokoleniowej i uczestnictwa społecznego poprzez włączanie wspólnych działań do doświadczeń muzealnych.',
+        'so1' => 'Opracowanie koncepcji i materiałów szkoleniowych dotyczących modelu doświadczeń muzealnych opartych na uważności, skierowanego do różnych pokoleń: dzieci, przedstawicieli pokolenia Z oraz osób starszych.',
+        'so2' => 'Rozwijanie kompetencji pracowników muzeów w zakresie technik uważności i dobrostanu cyfrowego, dostosowanych do potrzeb odbiorców z różnych pokoleń, z wykorzystaniem inteligentnego ekosystemu edukacyjnego (Smart Learning Ecosystem).',
+        'so3' => 'Edukowanie odbiorców z różnych pokoleń oraz rozwijanie ich kompetencji w zakresie praktyk uważności i dobrostanu cyfrowego w przestrzeniach muzealnych.',
+        'so4' => 'Wdrożenie i weryfikacja modelu „Mindful Museum” – opracowanie uniwersalnego modelu rozwoju kompetencji, umożliwiającego muzeom trwałe włączenie praktyk uważności do ich działalności oraz zwiększenie zaangażowania odbiorców z różnych pokoleń.',
+        'so5' => 'Długofalowe upowszechnianie modelu RE-MIND i wypracowanych narzędzi na poziomie europejskim wśród sieci muzealnych, decydentów, instytucji kultury oraz szerokiego grona odbiorców.',
+        'so6' => 'Wzmacnianie solidarności międzypokoleniowej i uczestnictwa w życiu społecznym poprzez włączanie działań opartych na współpracy do oferty muzealnej.',
     ],
 ];

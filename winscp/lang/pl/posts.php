@@ -8,7 +8,7 @@ return [
     'back_to_news' => 'Powrót do Aktualności',
     'back_to_events' => 'Powrót do Wydarzeń',
     'back_to_blogs' => 'Powrót do Blogów',
-    'no_news' => 'Brak aktualności. Zajrzyj tu wkrótce.',
+    'no_news' => 'Na razie brak aktualności. Zajrzyj tu wkrótce.',
     'no_events' => 'Brak wydarzeń. Zajrzyj tu wkrótce.',
     'no_news_events' => 'Brak aktualności i wydarzeń. Zajrzyj tu wkrótce.',
     'no_blogs' => 'Brak wpisów na blogu. Zajrzyj tu wkrótce.',

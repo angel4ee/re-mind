@@ -1,8 +1,8 @@
 <?php
 
 return [
-    'eyebrow' => 'Offriamo strumenti, conoscenza e un impatto duraturo',
-    'title' => 'ATTIVITÀ E RISULTATI',
+    'eyebrow' => 'Condividere strumenti e conoscenze per generare un impatto duraturo',
+    'title' => 'ATTIVITÀ & RISULTATI',
     'intro' => "Nel corso della sua attuazione triennale, RE-MIND svilupperà e validerà un insieme innovativo di strumenti, metodologie e risorse che consentiranno ai musei di tutta Europa di diventare spazi culturali più inclusivi, più consapevoli e più equilibrati dal punto di vista digitale.",
     'intro_title' => 'RISULTATI DEL PROGETTO',
     'intro_paragraph' => "Nel corso della sua attuazione triennale, RE-MIND svilupperà e validerà un insieme innovativo di strumenti, metodologie e risorse che consentono ai musei di tutta Europa di diventare spazi culturali più inclusivi, consapevoli ed equilibrati dal punto di vista digitale.",
